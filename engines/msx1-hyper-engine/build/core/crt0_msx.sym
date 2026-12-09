@@ -1,0 +1,30 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.=   00002710 L   |     .__.ABS.=   00000000 G   |     .__.CPU.=   00000000 L
+    .__.H$L.=   00000000 L   |     ENASLT  =   00000024     |     EXPTBL  =   0000FCC1 
+    RSLREG  =   00000138     |     SLTTBL  =   0000FCC5     |   3 _halt_lo    00004047 R
+    _main       ******** GX  |   3 _rom_sta    00004010 R   |   3 _skip_in    00004043 R
+    l__INITI    ******** GX  |     s__INITI    ******** GX  |     s__INITI    ******** GX
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE      size        0   flags    0
+   1 _HEADER    size        0   flags    8
+   2 _HEADER0   size       10   flags    8
+   3 _HEADER1   size       3A   flags    8
+   4 _HOME      size        0   flags    0
+   5 _INITIAL   size        0   flags    0
+   6 _GSINIT    size        0   flags    0
+   7 _GSFINAL   size        0   flags    0
+   8 _DATA      size        0   flags    0
+   9 _INITIAL   size        0   flags    0
+   A _BSEG      size        0   flags    0
+   B _BSS       size        0   flags    0
+   C _HEAP      size        0   flags    0
+

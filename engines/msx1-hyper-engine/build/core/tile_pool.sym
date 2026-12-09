@@ -1,0 +1,60 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+  0 _ASSET_FONT_HUD_PGT                                             00000010 GR
+  7 __xinit__air_control_mode                                       00000005 R
+  7 __xinit__backdrop_color                                         00000006 R
+  7 __xinit__debug_cpu_meter                                        00000004 R
+  7 __xinit__dtq_count                                              00000002 R
+  7 __xinit__dtq_frame_bytes                                        00000007 R
+  7 __xinit__frame_cnt                                              00000000 R
+  7 __xinit__scroll_step_shift                                      00000003 R
+  7 __xinit__vblank_flag                                            00000001 R
+  2 _air_control_mode                                               00000005 GR
+  2 _backdrop_color                                                 00000006 GR
+  2 _debug_cpu_meter                                                00000004 GR
+    _dtq                                                        =   0000C480 G
+  2 _dtq_count                                                      00000002 GR
+  0 _dtq_enqueue                                                    00000510 GR
+  2 _dtq_frame_bytes                                                00000007 R
+  2 _frame_cnt                                                      00000000 GR
+    _logical_sprites                                            =   0000C380 G
+    _pool_state                                                 =   0000C680 G
+    _ram_pnt                                                    =   0000C000 G
+    _ram_sat                                                    =   0000C300 G
+  2 _scroll_step_shift                                              00000003 GR
+  0 _tile_pool_alloc                                                000003E5 GR
+  0 _tile_pool_blit_preshifted                                      000005CB GR
+  0 _tile_pool_init                                                 00000373 GR
+  0 _tile_pool_reset_frame                                          000003BC GR
+  2 _vblank_flag                                                    00000001 GR
+  0 _vdp_blit_vshifted                                              00000739 GR
+  0 _vdp_clear_pnt                                                  00000000 GR
+  0 _vdp_clear_sprites                                              00000210 GR
+    _vdp_fill_vram                                                  ******** GX
+  0 _vdp_load_hud_font                                              0000026F GR
+  0 _vdp_print_hud                                                  000002C2 GR
+  0 _vdp_set_sprite                                                 00000229 GR
+    _vdp_write_vram                                                 ******** GX
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      7CE   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        9   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        9   flags    0
+   8 _CABS                                      size        0   flags    8
+

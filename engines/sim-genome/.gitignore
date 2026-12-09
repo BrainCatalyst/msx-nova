@@ -1,0 +1,20 @@
+# Build outputs
+build/*
+!build/.gitkeep
+*.bin
+*.com
+*.rom
+*.dsk
+*.lst
+*.sym
+*.map
+*.rel
+*.ihx
+*.lk
+*.noi
+
+# macOS / Editor files
+.DS_Store
+*.swp
+*~
+.vscode/

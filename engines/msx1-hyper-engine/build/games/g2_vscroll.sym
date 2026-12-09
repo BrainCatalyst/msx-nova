@@ -1,0 +1,72 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _BGM_G2_A                                                       ******** GX
+  0 _G2_FLOOR_CT                                                    000002B7 R
+  0 _G2_FLOOR_PGT                                                   000002A7 R
+  0 _G2_TOPI_CT                                                     00000277 GR
+  0 _G2_TOPI_PGT_S0                                                 000000F7 GR
+  0 _G2_TOPI_PGT_S1                                                 00000127 GR
+  0 _G2_TOPI_PGT_S2                                                 00000157 GR
+  0 _G2_TOPI_PGT_S3                                                 00000187 GR
+  0 _G2_TOPI_PGT_S4                                                 000001B7 GR
+  0 _G2_TOPI_PGT_S5                                                 000001E7 GR
+  0 _G2_TOPI_PGT_S6                                                 00000217 GR
+  0 _G2_TOPI_PGT_S7                                                 00000247 GR
+  0 _TOPI_BG_SPR                                                    000002C7 R
+    ___sdcc_enter_ix                                                ******** GX
+  0 ___str_0                                                        000002E9 R
+  0 ___str_1                                                        000002EE R
+  0 ___str_2                                                        000002F3 R
+    __divsint                                                       ******** GX
+    __divuint                                                       ******** GX
+    __divulong                                                      ******** GX
+    __modsint                                                       ******** GX
+    __moduchar                                                      ******** GX
+    __modulong                                                      ******** GX
+    _air_control_mode                                               ******** GX
+    _backdrop_color                                                 ******** GX
+    _frame_cnt                                                      ******** GX
+  0 _g2_draw                                                        00001260 R
+  0 _g2_draw_side_hud                                               00000000 R
+  0 _g2_init                                                        000002F8 R
+  0 _g2_init_veg_pts_10000_42                                       000008E0 R
+  0 _g2_module                                                      00001547 GR
+  0 _g2_update                                                      000008F0 R
+    _input                                                          ******** GX
+    _input_consume_buffer                                           ******** GX
+    _psg_play_bgm                                                   ******** GX
+    _psg_play_sfx                                                   ******** GX
+    _ram_pnt                                                        ******** GX
+    _tile_pool_blit_preshifted                                      ******** GX
+    _vdp_blit_vshifted                                              ******** GX
+    _vdp_clear_pnt                                                  ******** GX
+    _vdp_clear_sprites                                              ******** GX
+    _vdp_load_hud_font                                              ******** GX
+    _vdp_print_hud                                                  ******** GX
+    _vdp_set_sprite                                                 ******** GX
+    _vdp_write_reg                                                  ******** GX
+    _ws                                                             ******** GX
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size     154D   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        0   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        0   flags    0
+   8 _CABS                                      size        0   flags    8
+

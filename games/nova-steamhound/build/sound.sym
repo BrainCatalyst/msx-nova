@@ -1,0 +1,103 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    ___sdcc_enter_ix                                                ******** GX
+  7 __xinit__s_cur_track                                            00000000 R
+  7 __xinit__s_drm_env                                              0000000B R
+  7 __xinit__s_drm_type                                             0000000A R
+  7 __xinit__s_env_a                                                00000005 R
+  7 __xinit__s_env_b                                                00000007 R
+  7 __xinit__s_env_c                                                00000009 R
+  7 __xinit__s_note_a                                               00000004 R
+  7 __xinit__s_note_b                                               00000006 R
+  7 __xinit__s_note_c                                               00000008 R
+  7 __xinit__s_playing                                              00000001 R
+  7 __xinit__s_se_id                                                0000000C R
+  7 __xinit__s_se_tick                                              0000000D R
+  7 __xinit__s_step_idx                                             00000002 R
+  7 __xinit__s_sub_tick                                             00000003 R
+  0 _g_psg_periods                                                  00000034 R
+  0 _g_tracks                                                       0000054E R
+    _msx_gicini                                                     ******** GX
+  0 _p1_bass                                                        0000012E R
+  0 _p1_drums                                                       0000016E R
+  0 _p1_harm                                                        000000EE R
+  0 _p1_lead                                                        000000AE R
+  0 _p2_bass                                                        0000022E R
+  0 _p2_drums                                                       0000026E R
+  0 _p2_harm                                                        000001EE R
+  0 _p2_lead                                                        000001AE R
+  0 _p3_bass                                                        0000032E R
+  0 _p3_drums                                                       0000036E R
+  0 _p3_harm                                                        000002EE R
+  0 _p3_lead                                                        000002AE R
+  0 _p4_bass                                                        0000042E R
+  0 _p4_drums                                                       0000046E R
+  0 _p4_harm                                                        000003EE R
+  0 _p4_lead                                                        000003AE R
+  0 _p5_bass                                                        000004CE R
+  0 _p5_drums                                                       000004DE R
+  0 _p5_harm                                                        000004BE R
+  0 _p5_lead                                                        000004AE R
+  0 _p6_bass                                                        000004FE R
+  0 _p6_drums                                                       00000506 R
+  0 _p6_harm                                                        000004F6 R
+  0 _p6_lead                                                        000004EE R
+  0 _p7_bass                                                        0000052E R
+  0 _p7_drums                                                       0000053E R
+  0 _p7_harm                                                        0000051E R
+  0 _p7_lead                                                        0000050E R
+    _psg_data_read                                              =   000000A2 
+    _psg_data_write                                             =   000000A1 
+    _psg_reg_select                                             =   000000A0 
+  0 _psg_write                                                      00000000 R
+  0 _psg_write_per                                                  00000008 R
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+  2 _s_cur_track                                                    00000000 R
+  2 _s_drm_env                                                      0000000B R
+  2 _s_drm_type                                                     0000000A R
+  2 _s_env_a                                                        00000005 R
+  2 _s_env_b                                                        00000007 R
+  2 _s_env_c                                                        00000009 R
+  2 _s_note_a                                                       00000004 R
+  2 _s_note_b                                                       00000006 R
+  2 _s_note_c                                                       00000008 R
+  2 _s_playing                                                      00000001 R
+  2 _s_se_id                                                        0000000C R
+  2 _s_se_tick                                                      0000000D R
+  2 _s_step_idx                                                     00000002 R
+  2 _s_sub_tick                                                     00000003 R
+  0 _sound_get_bgm                                                  0000061F GR
+  0 _sound_init                                                     000005AE GR
+  0 _sound_play_se                                                  0000001B GR
+  0 _sound_set_bgm                                                  000005F5 GR
+  0 _sound_stop                                                     000005D5 GR
+  0 _sound_update                                                   00000631 GR
+  0 _step_note                                                      00000623 R
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      E8A   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        E   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        E   flags    0
+   8 _CABS                                      size        0   flags    8
+

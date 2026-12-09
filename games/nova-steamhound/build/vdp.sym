@@ -1,0 +1,41 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+  7 __xinit__s_dirty_max_y                                          00000001 R
+  7 __xinit__s_dirty_min_y                                          00000000 R
+  1 _g_screen_buf                                                   00000000 GR
+  2 _s_dirty_max_y                                                  00000001 R
+  2 _s_dirty_min_y                                                  00000000 R
+    _vdp_fill                                                       ******** GX
+  0 _vdp_flush_screen                                               00000129 GR
+  0 _vdp_init_screen2                                               0000001B GR
+    _vdp_port_addr                                              =   00000099 
+  0 _vdp_put_block                                                  000000E4 GR
+  0 _vdp_put_char                                                   00000091 GR
+  0 _vdp_set_register                                               00000000 GR
+  0 _vdp_update_sprites                                             0000016F GR
+  0 _vdp_wait_vsync                                                 00000082 GR
+    _vdp_write_data                                                 ******** GX
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      1C1   flags    0
+   1 _DATA                                      size      300   flags    0
+   2 _INITIALIZED                               size        2   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        2   flags    0
+   8 _CABS                                      size        0   flags    8
+

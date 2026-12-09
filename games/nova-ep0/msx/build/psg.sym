@@ -1,0 +1,94 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+  0 _EN_BAS                                                         0000080A R
+  0 _EN_HARM                                                        000007EA R
+  0 _EN_MEL                                                         000007CA R
+  0 _NOTE_P                                                         0000004A R
+  0 _PL1_BAS                                                        000000EA R
+  0 _PL1_HARM                                                       000000CA R
+  0 _PL1_MEL                                                        000000AA R
+  0 _PL2_BAS                                                        0000018A R
+  0 _PL2_HARM                                                       0000014A R
+  0 _PL2_MEL                                                        0000010A R
+  0 _PL3_BAS                                                        0000024A R
+  0 _PL3_HARM                                                       0000020A R
+  0 _PL3_MEL                                                        000001CA R
+  0 _PL4_BAS                                                        0000030A R
+  0 _PL4_HARM                                                       000002CA R
+  0 _PL4_MEL                                                        0000028A R
+  0 _PL5_BAS                                                        000003CA R
+  0 _PL5_HARM                                                       0000038A R
+  0 _PL5_MEL                                                        0000034A R
+  0 _PL6_BAS                                                        0000048A R
+  0 _PL6_HARM                                                       0000044A R
+  0 _PL6_MEL                                                        0000040A R
+  0 _PL7_BAS                                                        0000054A R
+  0 _PL7_HARM                                                       0000050A R
+  0 _PL7_MEL                                                        000004CA R
+  0 _PL8_BAS                                                        0000060A R
+  0 _PL8_HARM                                                       000005CA R
+  0 _PL8_MEL                                                        0000058A R
+  0 _PL9_BAS                                                        000006CA R
+  0 _PL9_HARM                                                       0000068A R
+  0 _PL9_MEL                                                        0000064A R
+  0 _PL_CHINA_BAS                                                   0000078A R
+  0 _PL_CHINA_HARM                                                  0000074A R
+  0 _PL_CHINA_MEL                                                   0000070A R
+    _PSG_DATA                                                   =   000000A1 
+    _PSG_REG                                                    =   000000A0 
+  0 _TRACKS                                                         0000082A R
+    ___sdcc_enter_ix                                                ******** GX
+  7 __xinit__g_bas_note                                             00000008 R
+  7 __xinit__g_bgm_id                                               00000001 R
+  7 __xinit__g_bgm_on                                               00000000 R
+  7 __xinit__g_bgm_step                                             00000002 R
+  7 __xinit__g_bgm_tick                                             00000003 R
+  7 __xinit__g_harm_note                                            00000007 R
+  7 __xinit__g_mel_note                                             00000006 R
+  7 __xinit__g_sfx_id                                               00000004 R
+  7 __xinit__g_sfx_tick                                             00000005 R
+  2 _g_bas_note                                                     00000008 R
+  2 _g_bgm_id                                                       00000001 R
+  2 _g_bgm_on                                                       00000000 R
+  2 _g_bgm_step                                                     00000002 R
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+  2 _g_bgm_tick                                                     00000003 R
+  2 _g_harm_note                                                    00000007 R
+  2 _g_mel_note                                                     00000006 R
+  2 _g_sfx_id                                                       00000004 R
+  2 _g_sfx_tick                                                     00000005 R
+  0 _psg_init                                                       00000008 GR
+  0 _psg_play_sfx                                                   000008EA GR
+  0 _psg_set_bgm                                                    0000088A GR
+  0 _psg_toggle_bgm                                                 000008C2 GR
+  0 _psg_update                                                     00000CA9 GR
+  0 _psg_write                                                      00000000 R
+  0 _update_sfx                                                     000008F2 R
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      F01   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        9   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        9   flags    0
+   8 _CABS                                      size        0   flags    8
+

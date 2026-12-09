@@ -1,0 +1,45 @@
+SpriteFoundry - Top-Down 16 Chars Starter (Animated Characters), version 0.1
+LICENSE
+=====================================================================
+
+In plain English:
+
+  * You CAN use this pack in personal, free and commercial projects.
+  * You CAN modify, recolour, edit and build on the assets.
+  * You do NOT have to credit SpriteFoundry (but it is appreciated).
+  * You CANNOT redistribute or resell the assets themselves, modified or
+    unmodified, on their own or as part of another asset pack, template,
+    or asset store upload.
+  * You CANNOT claim authorship of the original assets.
+
+Allowed (examples)
+------------------
+  - Using the tiles and props in a game you sell on itch.io, Steam, mobile
+    stores or anywhere else.
+  - Using them in a client project, in streams, videos, jam entries and
+    mock-ups.
+  - Editing them, recolouring them, slicing them and mixing them with your
+    own art.
+  - Including them inside your compiled/exported game build.
+
+Not allowed (examples)
+----------------------
+  - Selling, sharing or uploading this pack, or any part of it, as an asset
+    pack, template, PNG collection or texture library - free or paid.
+  - Uploading the files to another marketplace or asset store.
+  - Using the assets as the basis of an AI/ML training dataset.
+  - Redistributing the pack as part of a course, bundle or "starter kit"
+    where the assets themselves are a downloadable deliverable.
+
+Attribution (optional)
+----------------------
+  "Art by SpriteFoundry" - a link to the itch.io page is appreciated.
+
+No warranty
+-----------
+The assets are provided "as is", without warranty of any kind. SpriteFoundry
+is not liable for any damages arising from their use.
+
+This is the whole licence: no other rights are granted, implied or
+transferred. Purchasing this pack gives you the rights above, not ownership
+of the artwork. For any use not covered here, ask first.

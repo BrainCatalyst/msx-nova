@@ -1,0 +1,42 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _PPI_PORT_B                                                 =   000000A9 
+    _PPI_PORT_C                                                 =   000000AA 
+    _PSG_REG_RD                                                 =   000000A2 
+    _PSG_REG_SEL                                                =   000000A0 
+    _PSG_REG_WR                                                 =   000000A1 
+  0 _SCALE_LUT256                                                   00000050 GR
+  0 _SIN_LUT64                                                      00000010 GR
+    ___sdcc_enter_ix                                                ******** GX
+  7 __xinit__rng_state                                              00000000 R
+  0 _fast_rand8                                                     000002B5 GR
+    _input                                                      =   0000C880 G
+  0 _input_consume_buffer                                           00000285 GR
+  0 _input_init                                                     00000160 GR
+  0 _input_update                                                   00000194 GR
+  0 _read_joy1                                                      00000150 R
+  0 _read_kbd_row                                                   00000000 R
+  2 _rng_state                                                      00000000 R
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      2D9   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        1   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        1   flags    0
+   8 _CABS                                      size        0   flags    8
+

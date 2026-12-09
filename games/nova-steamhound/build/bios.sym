@@ -1,0 +1,20 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.=   00002710 L   |     .__.ABS.=   00000000 G   |     .__.CPU.=   00000000 L
+    .__.H$L.=   00000000 L   |     BIOS_CHG=   0000005F     |     BIOS_GIC=   00000090 
+    BIOS_GTS=   000000D5     |     BIOS_GTT=   000000D8     |     BIOS_RDP=   00000096 
+    BIOS_SNS=   00000141     |     BIOS_WRT=   00000093     |     BIOS_WRT=   00000047 
+  0 _msx_chg    00000000 GR  |   0 _msx_get    0000001D GR  |   0 _msx_get    0000002B GR
+  0 _msx_gic    00000047 GR  |   0 _msx_rdp    0000005B GR  |   0 _msx_sns    00000039 GR
+  0 _msx_wrt    0000004B GR  |   0 _msx_wrt    0000000D GR
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE      size       69   flags    0
+

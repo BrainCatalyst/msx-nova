@@ -1,0 +1,154 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+  0 _BIT_MASK                                                       00000066 R
+  0 _CHARGE_FAC                                                     00000060 R
+    _COS_LUT                                                        ******** GX
+    _SIN_LUT                                                        ******** GX
+    _STAGE1_MAP                                                     ******** GX
+  0 _WIND_DX                                                        00000050 R
+  0 _WIND_DY                                                        00000058 R
+    ___muluint2ulong                                                ******** GX
+    ___sdcc_enter_ix                                                ******** GX
+  0 ___str_0                                                        00000A75 R
+  0 ___str_1                                                        00000A88 R
+  0 ___str_10                                                       00000ABA R
+  0 ___str_11                                                       00000ABE R
+  0 ___str_12                                                       00000AC2 R
+  0 ___str_13                                                       00000AC5 R
+  0 ___str_14                                                       00000ACC R
+  0 ___str_15                                                       00001DB7 R
+  0 ___str_16                                                       00001DCC R
+  0 ___str_17                                                       00001DDF R
+  0 ___str_18                                                       00001DEF R
+  0 ___str_19                                                       00001F50 R
+  0 ___str_2                                                        00000A8F R
+  0 ___str_20                                                       00001F68 R
+  0 ___str_21                                                       0000204B R
+  0 ___str_22                                                       00002059 R
+  0 ___str_23                                                       00002066 R
+  0 ___str_24                                                       0000207C R
+  0 ___str_25                                                       00002088 R
+  0 ___str_26                                                       00002094 R
+  0 ___str_27                                                       0000209F R
+  0 ___str_28                                                       000020AA R
+  0 ___str_29                                                       000023EB R
+  0 ___str_3                                                        00000A97 R
+  0 ___str_30                                                       00002408 R
+  0 ___str_31                                                       0000241C R
+  0 ___str_32                                                       00002430 R
+  0 ___str_33                                                       00002446 R
+  0 ___str_34                                                       00002457 R
+  0 ___str_35                                                       0000246B R
+  0 ___str_36                                                       00002482 R
+  0 ___str_4                                                        00000A9F R
+  0 ___str_5                                                        00000AA7 R
+  0 ___str_6                                                        00000AAC R
+  0 ___str_7                                                        00000AB0 R
+  0 ___str_8                                                        00000AB3 R
+  0 ___str_9                                                        00000AB7 R
+    __divuint                                                       ******** GX
+    __divulong                                                      ******** GX
+    __mulint                                                        ******** GX
+  7 __xinit__g_rng                                                  00000000 R
+  0 _capture_territory                                              000014AA R
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+  0 _cross2                                                         00000E8F R
+  0 _draw_hud                                                       0000069B R
+  0 _draw_hud_charge                                                00000616 R
+  0 _draw_machine_and_chain                                         00000AD3 R
+  0 _draw_machine_and_chain_DIST_30000_151                          00000E8C R
+  0 _draw_title_screen                                              00001F79 R
+  0 _enemy_cell                                                     00000134 R
+  0 _find_start_perimeter                                           000001BB R
+  0 _flood_outside_from                                             00001283 R
+  1 _g_aim_dir                                                      00001B53 R
+  1 _g_charge                                                       00001B54 R
+  1 _g_mach_x                                                       00001B51 R
+  1 _g_mach_y                                                       00001B52 R
+  1 _g_map                                                          00000000 R
+  1 _g_p1_pct                                                       00001B4F R
+  1 _g_p2_pct                                                       00001B50 R
+  1 _g_pt_x                                                         00001B40 R
+  1 _g_pt_y                                                         00001B44 R
+  2 _g_rng                                                          00000000 R
+  1 _g_row12                                                        00001C15 R
+  1 _g_row48                                                        00001B55 R
+  1 _g_rowbuf0                                                      00001A80 R
+  1 _g_rowbuf1                                                      00001AE0 R
+  1 _g_shot_idx                                                     00001B48 R
+  1 _g_state                                                        00001B49 R
+  1 _g_sx                                                           00001680 R
+  1 _g_sy                                                           00001880 R
+  1 _g_turn_num                                                     00001B4C R
+  1 _g_turn_player                                                  00001B4B R
+  1 _g_vis                                                          00001200 R
+  1 _g_vs_cpu                                                       00001B4A R
+  1 _g_wind_dir                                                     00001B4D R
+  1 _g_wind_str                                                     00001B4E R
+  0 _game_init                                                      000020BF GR
+  0 _game_loop                                                      0000211B GR
+  0 _get_cell                                                       00000090 R
+  0 _init_row_tables                                                00000000 R
+    _input_stick                                                    ******** GX
+    _input_trig_a                                                   ******** GX
+  0 _is_perimeter                                                   0000013B R
+  0 _own_cell                                                       0000012D R
+  0 _raster_wall_seg                                                00001064 R
+  0 _recalc_percentages                                             00000204 R
+  0 _render_field_rows                                              00000373 R
+  0 _render_field_rows_CELL_PAIR_10000_99                           000005D0 R
+  0 _render_full_field                                              000005D8 R
+  0 _restore_field_snapshot                                         000005DE R
+  0 _rng_next                                                       0000006E R
+  0 _run_cpu_turn                                                   00001E07 R
+  0 _segs_cross                                                     00000EE4 R
+  0 _set_cell                                                       000000DE R
+  0 _set_status                                                     000005F0 R
+  0 _simulate_shot                                                  00001979 R
+  0 _start_next_turn                                                00001D15 R
+    _vdp_draw_char                                                  ******** GX
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    _vdp_draw_text                                                  ******** GX
+    _vdp_draw_u8_2d                                                 ******** GX
+    _vdp_hmmm                                                       ******** GX
+    _vdp_hmmv                                                       ******** GX
+    _vdp_line                                                       ******** GX
+    _vdp_pset                                                       ******** GX
+    _vdp_rect_box                                                   ******** GX
+    _vdp_set_vram_write                                             ******** GX
+    _vdp_wait_vsync                                                 ******** GX
+    _vdp_write_bytes                                                ******** GX
+  0 _vis_get                                                        00001010 R
+  0 _vis_set                                                        0000103B R
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 4
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size     2499   flags    0
+   1 _DATA                                      size     1CD5   flags    0
+   2 _INITIALIZED                               size        2   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        2   flags    0
+   8 _CABS                                      size        0   flags    8
+

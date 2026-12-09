@@ -1,0 +1,90 @@
+========================================================================
+  MSXdev26 (MSXdev2026) ENTRY SUBMISSION GUIDE & EMAIL TEMPLATE
+  (Matched to "TRESURE CHEST" / MSXdev26 #18 email format)
+========================================================================
+
+[1. SUBMISSION DESTINATION & SCHEDULE]
+- Send To          : info@msxdev.org
+- Planned Send Date: December 2-3, 2026 (1 month after TRESURE CHEST)
+- Deadline         : March 14, 2027 (Submissions open Sept 14, 2026)
+- Official         : https://www.msxdev.org
+
+[2. STEAM HOUND SUBMISSION PACKAGE]
+Already bundled in dist/steamhound_msxdev26.zip:
+  [x] steamhound.rom             (32KB Plain ROM, 0x4000-0xBFFF)
+  [x] STEAM_HOUND_Manual_EN.pdf  (English Manual PDF)
+  [x] MANUAL_EN.txt              (English Manual TXT)
+  [x] MANUAL_EN.html             (English Manual HTML)
+  [x] steamhound_title.png       (Title Screen screenshot)
+  [x] steamhound_stage01.png     (Gameplay screenshot)
+
+Additional Strategy Guide PDF:
+  [x] docs/MSX_MAGAZINE_GUIDE.pdf (2-page Feature & 16-Stage Strategy Guide)
+
+Still needed from Adventures of NOVA side:
+  [ ] Adventures of NOVA: Arcadia Ruins submission ZIP + Strategy Guide PDF
+
+[3. EMAIL TEMPLATE]
+------------------------------------------------------------------------
+To: info@msxdev.org
+Subject: MSXdev26 Entry - STEAM HOUND & Adventures of NOVA: Arcadia Ruins
+
+Dear MSXdev26 Organization Team,
+
+Following our previous entry "TRESURE CHEST" (MSXdev26 #18), please find
+enclosed two new MSX1 entries for the MSXdev26 competition:
+
+========================================
+ENTRY 1: STEAM HOUND
+========================================
+- Game Title       : STEAM HOUND
+- Version          : 1.0
+- Genre            : Action / Platformer
+- Author / Group   : TAK.H & MSX-MAGAZINE.COM Team
+- Contact Email    : has1632@icloud.com
+- File Format      : 32KB Plain ROM (steamhound.rom, 0x4000-0xBFFF)
+- Hardware Target  : Bare MSX1, 16KB RAM (no hardware extensions)
+- Video / Audio    : TMS9918A SCREEN 2 (16KB VRAM) / AY-3-8910 PSG
+- Controls         : Cursor Keys or Joystick 1 + SPACE (Jump) + Z/M/Trigger B (Steam Breath)
+                     (R: Restart Stage, ESC: Debug / Stage Select Menu)
+
+Description:
+STEAM HOUND is a 32KB cartridge ROM fixed-screen action game for MSX1.
+Guide the steam-powered hound across 16 stages in EASY or HARD mode.
+Fire Steam Breath to trap enemies inside Steam Balls, then kick and roll
+them into other enemies for chain score bonuses while collecting all
+Fuel Drums (F) to clear each stage.
+
+Attached for STEAM HOUND:
+- steamhound_msxdev26.zip (steamhound.rom, English Manuals, Screenshots)
+- MSX_MAGAZINE_GUIDE.pdf (2-page Feature & 16-Stage Strategy Guide)
+
+========================================
+ENTRY 2: Adventures of NOVA: Arcadia Ruins
+========================================
+- Game Title       : Adventures of NOVA: Arcadia Ruins
+- Version          : 1.0
+- Genre            : Puzzle-Tactics
+- Author / Group   : TAK.H & MSX-MAGAZINE.COM Team
+- Contact Email    : has1632@icloud.com
+- File Format      : 32KB Plain ROM
+- Hardware Target  : Bare MSX1, 16KB RAM (no hardware extensions)
+- Controls         : Arrow Keys + SPACE/Z + ESC Menu
+
+Description:
+Zero-luck tactical puzzles in 16KB RAM! Guide Nova and three loyal beasts
+across a 9x5 grid to reclaim 12 curated stages (2x5+2).
+
+Attached for Adventures of NOVA: Arcadia Ruins:
+- <NOVA submission ZIP / ROM + Manual + Strategy Guide PDF + Screenshots>
+
+========================================
+EXCLUSIVITY & LICENSE CONFIRMATION
+========================================
+- Both games are original MSX1 productions never previously published on MSX.
+- We confirm that both entries will remain MSXdev26 exclusive and freeware
+  for the duration of the competition.
+
+Best regards,
+TAK.H & MSX-MAGAZINE.COM Team
+------------------------------------------------------------------------

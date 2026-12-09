@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アルカディアの聖域（仮）— MSX1 プロトタイプ &amp; 16x16 ドット検証</title>
+  <style>
+    :root {
+      --bg: #0f121c;
+      --panel: #181c2b;
+      --border: #2c334d;
+      --text: #e6e9f5;
+      --muted: #9aa3c2;
+      --accent: #42ebf5;
+      --gold: #e6ce80;
+      --danger: #fc5554;
+      --green: #5edc78;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 16px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      max-width: 1120px;
+      margin: 0 auto 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    header h1 {
+      font-size: 18px;
+      margin: 0;
+      color: var(--gold);
+      letter-spacing: 0.03em;
+    }
+    .tabs {
+      display: flex;
+      gap: 8px;
+    }
+    .tab-btn {
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .tab-btn.active {
+      background: #232a42;
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+    .tab-panel {
+      display: none;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: 768px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 1100px) {
+      .layout { grid-template-columns: 1fr; }
+    }
+    canvas.pixelated {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      border: 2px solid var(--border);
+      border-radius: 6px;
+      background: #000;
+    }
+    #msxScreen {
+      width: 768px;
+      height: 576px;
+      max-width: 100%;
+      height: auto;
+      cursor: pointer;
+    }
+    .side-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .side-card h2 {
+      margin: 0 0 10px;
+      font-size: 13px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    select, button, textarea {
+      font-family: inherit;
+      font-size: 13px;
+    }
+    select {
+      width: 100%;
+      padding: 7px 10px;
+      background: #101421;
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+    }
+    .cmd-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    button.cmd {
+      padding: 8px 10px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #22283d;
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+    }
+    button.cmd:hover:not(:disabled) {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    button.cmd:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+    button.cmd.active-cmd {
+      background: #1d3b2b;
+      border-color: var(--green);
+      color: var(--green);
+    }
+    button.cmd.danger {
+      border-color: #59292b;
+      color: #ff9a99;
+    }
+    #selectedInfo {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--muted);
+    }
+    #selectedInfo strong {
+      color: var(--text);
+      font-size: 13px;
+    }
+    #battleLog {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--muted);
+      max-height: 170px;
+      overflow-y: auto;
+    }
+    #battleLog div:first-child {
+      color: var(--text);
+    }
+
+    /* Sprite Lab */
+    .lab-grid {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 16px;
+    }
+    .lab-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .lab-sprite-btn {
+      text-align: left;
+      padding: 8px 10px;
+      background: var(--panel);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .lab-sprite-btn.active {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: #20273f;
+      font-weight: 600;
+    }
+    .lab-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .lab-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    textarea#labExportCode {
+      width: 100%;
+      height: 220px;
+      background: #0b0e17;
+      color: #9be9a8;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      resize: vertical;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>アルカディアの聖域（仮）— MSX1 256×192 Webプロトタイプ</h1>
+    <div class="tabs">
+      <button class="tab-btn active" data-target="panelGame">🎮 盤面テスト (9×5)</button>
+      <button class="tab-btn" data-target="panelLab">🎨 16×16 ドット &amp; 歩行アニメ検証</button>
+    </div>
+  </header>
+
+  <!-- Tab 1: Playable Board Game -->
+  <section id="panelGame" class="tab-panel active">
+    <div class="layout">
+      <div>
+        <canvas id="msxScreen" class="pixelated" width="256" height="192"></canvas>
+      </div>
+      <div>
+        <div class="side-card">
+          <h2>ステージ &amp; 駒表示</h2>
+          <select id="stageSelect" style="margin-bottom:8px;"></select>
+          <div class="cmd-grid">
+            <button id="btnPieceStyle" class="cmd active-cmd">🎭 駒: 顔アイコン</button>
+            <button id="btnPreviewEvolve" class="cmd">✨ 進化表示テスト</button>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h2>操作コマンド</h2>
+          <div class="cmd-grid">
+            <button id="btnSwap" class="cmd">🔄 SWAP (入替)</button>
+            <button id="btnWait" class="cmd">⏸ WAIT (待機)</button>
+            <button id="btnUndo" class="cmd">↩ UNDO (1手戻す)</button>
+            <button id="btnEndTurn" class="cmd">⏭ END TURN</button>
+            <button id="btnReset" class="cmd danger" style="grid-column: span 2;">↺ ステージやり直し</button>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h2>選択ユニット</h2>
+          <div id="selectedInfo">自軍ユニットをクリックして選択してください。</div>
+        </div>
+
+        <div class="side-card">
+          <h2>バトルログ</h2>
+          <div id="battleLog"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tab 2: 16x16 Sprite & Walk Animation Lab -->
+  <section id="panelLab" class="tab-panel">
+    <div class="lab-grid">
+      <div class="lab-list" id="labSpriteList"></div>
+      <div>
+        <div class="side-card">
+          <h2>歩行アニメーション検証 (4ステップ ピンポン再生: A → 中間 → B → 中間)</h2>
+          <div id="labAnimNote" style="font-size:12px; color:var(--gold); margin-bottom:10px;"></div>
+          <div class="lab-controls">
+            <button id="labDirBtn" class="cmd">向き: 右 (原画)</button>
+            <button id="labPauseBtn" class="cmd">⏸ 一時停止</button>
+            <label style="font-size:12px; color:var(--muted);">
+              速度: <input id="labFps" type="range" min="3" max="15" value="8" />
+              <span id="labFpsVal">8 fps</span>
+            </label>
+          </div>
+          <div class="lab-row">
+            <div>
+              <div style="font-size:11px; color:var(--muted); margin-bottom:4px;">4倍拡大 + 原寸(1x)</div>
+              <canvas id="labAnimCanvas" class="pixelated" width="128" height="96"></canvas>
+            </div>
+            <div>
+              <div style="font-size:11px; color:var(--muted); margin-bottom:4px;">3コマ一覧 (A / Mid / B)</div>
+              <canvas id="labStripCanvas" class="pixelated" width="180" height="64"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <h2>16×16 ドット編集（水色縦線＝24×24配置時の8px境界）＆ 書き出し</h2>
+          <div id="labPaletteBar" class="lab-controls" style="margin-bottom:8px;">
+            <button class="cmd active-cmd" data-brush="#"># メイン色</button>
+            <button class="cmd" data-brush="2">2 白 (15)</button>
+            <button class="cmd" data-brush="3">3 黄 (11)</button>
+            <button class="cmd" data-brush=".">. 黒/消去</button>
+            <span id="labScreen2Status" style="font-size:12px; font-weight:600; margin-left:8px;">✅ SCREEN 2 OK</span>
+          </div>
+          <div class="lab-row">
+            <div>
+              <div style="margin-bottom:8px;">
+                <label style="font-size:12px; color:var(--muted);">編集コマ:</label>
+                <select id="labEditFrame" style="width:auto; display:inline-block;">
+                  <option value="0">Frame 0 (開脚 A / 静止)</option>
+                  <option value="1">Frame 1 (中間 Mid)</option>
+                  <option value="2">Frame 2 (開脚 B)</option>
+                </select>
+              </div>
+              <canvas id="labEditorCanvas" class="pixelated" width="256" height="256" style="cursor:crosshair;"></canvas>
+            </div>
+            <div style="flex:1; min-width:260px;">
+              <div style="margin-bottom:8px; display:flex; align-items:center; gap:8px;">
+                <label style="font-size:12px; color:var(--muted);">出力形式:</label>
+                <select id="labExportFmt" style="width:auto;">
+                  <option value="js">sprites.js 形式 (そのまま貼付)</option>
+                  <option value="z80">Z80 ASM (DB $XX)</option>
+                  <option value="c">C配列 (const uint8_t)</option>
+                </select>
+              </div>
+              <textarea id="labExportCode" readonly></textarea>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

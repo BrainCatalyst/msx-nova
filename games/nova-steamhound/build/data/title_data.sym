@@ -1,0 +1,54 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    ___sdcc_enter_ix                                                ******** GX
+  7 __xinit__s_title_tick                                           00000000 R
+  0 _decompress_to_vram                                             00000000 R
+    _g_ctx                                                          ******** GX
+    _g_screen_buf                                                   ******** GX
+  0 _g_title_nt_lz                                                  00000581 R
+  0 _g_title_z0_col_a                                               0000021A R
+  0 _g_title_z0_col_b                                               00000293 R
+  0 _g_title_z0_pat_a                                               00000144 R
+  0 _g_title_z0_pat_b                                               00000218 R
+  0 _g_title_z1_col_a                                               00000364 R
+  0 _g_title_z1_col_b                                               000003C8 R
+  0 _g_title_z1_pat_a                                               00000295 R
+  0 _g_title_z1_pat_b                                               00000362 R
+  0 _g_title_z2_col_a                                               0000052F R
+  0 _g_title_z2_col_b                                               0000057F R
+  0 _g_title_z2_pat_a                                               000003CA R
+  0 _g_title_z2_pat_b                                               0000052D R
+    _graphics_load_sprites                                          ******** GX
+  0 _s_title_chunks                                                 000006DF R
+  2 _s_title_tick                                                   00000000 R
+    _title_draw_mode                                                ******** GX
+  0 _title_render_mascot_sprites                                    000006FB R
+  0 _title_show                                                     000007FA GR
+  0 _title_update                                                   0000083C GR
+    _vdp_init_screen2                                               ******** GX
+    _vdp_set_register                                               ******** GX
+    _vdp_update_sprites                                             ******** GX
+    _vdp_write_data                                                 ******** GX
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      843   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        1   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        1   flags    0
+   8 _CABS                                      size        0   flags    8
+

@@ -1,0 +1,154 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    ___sdcc_enter_ix                                                ******** GX
+  0 ___str_1                                                        00001232 R
+  0 ___str_10                                                       00001E41 R
+  0 ___str_2                                                        00001245 R
+  0 ___str_3                                                        00001258 R
+  0 ___str_4                                                        000014B0 R
+  0 ___str_5                                                        000014C3 R
+  0 ___str_6                                                        00001DF5 R
+  0 ___str_7                                                        00001E08 R
+  0 ___str_8                                                        00001E1B R
+  0 ___str_9                                                        00001E2E R
+    __modsint                                                       ******** GX
+    __moduchar                                                      ******** GX
+  7 __xinit__s_debug_stage                                          00000007 R
+  7 __xinit__s_prev_c_key                                           00000003 R
+  7 __xinit__s_prev_esc_key                                         00000001 R
+  7 __xinit__s_prev_jiffy                                           00000009 R
+  7 __xinit__s_prev_l_key                                           00000002 R
+  7 __xinit__s_prev_retry_key                                       00000000 R
+  7 __xinit__s_prev_s_key                                           00000004 R
+  7 __xinit__s_prev_space_key                                       00000008 R
+  7 __xinit__s_sound_track                                          00000005 R
+  7 __xinit__s_state_timer                                          00000006 R
+    _bg_enemies_update                                              ******** GX
+  0 _check_enemy_collision                                          00001509 R
+  0 _check_item_pickup                                              000012E0 R
+  0 _draw_popup_box                                                 0000114D R
+  0 _draw_popup_box_s_border_10000_62                               00001178 R
+    _enemies_render_sprites                                         ******** GX
+    _enemies_update_ai                                              ******** GX
+  1 _g_ctx                                                          00000000 GR
+    _g_screen_buf                                                   ******** GX
+  0 _g_stages                                                       000010FA R
+  0 _game_init                                                      0000118B GR
+  0 _game_start_stage                                               000011AF GR
+  0 _game_update_frame                                              0000167C GR
+  1 _game_update_frame_s_prev_left_key_30003_173                    00000288 R
+  1 _game_update_frame_s_prev_lr_30001_134                          00000287 R
+  1 _game_update_frame_s_prev_right_key_30003_173                   00000289 R
+    _graphics_load_all                                              ******** GX
+    _map_clear_breath                                               ******** GX
+    _map_load_stage                                                 ******** GX
+    _map_redraw_cell                                                ******** GX
+    _map_update_animations                                          ******** GX
+    _msx_get_stick                                                  ******** GX
+    _msx_get_trigger                                                ******** GX
+    _msx_snsmat                                                     ******** GX
+  0 _player_hits_box                                                000014D6 R
+    _player_render_sprites                                          ******** GX
+    _player_update_horizontal_push                                  ******** GX
+    _player_update_input_wire                                       ******** GX
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    _player_update_vertical_gravity                                 ******** GX
+  0 _render_all_sprites                                             00000000 R
+  2 _s_debug_stage                                                  00000007 R
+  2 _s_prev_c_key                                                   00000003 R
+  2 _s_prev_esc_key                                                 00000001 R
+  2 _s_prev_jiffy                                                   00000009 R
+  2 _s_prev_l_key                                                   00000002 R
+  2 _s_prev_retry_key                                               00000000 R
+  2 _s_prev_s_key                                                   00000004 R
+  2 _s_prev_space_key                                               00000008 R
+  2 _s_sound_track                                                  00000005 R
+  0 _s_stage_bgms                                                   0000114A R
+  2 _s_state_timer                                                  00000006 R
+    _sound_init                                                     ******** GX
+    _sound_play_se                                                  ******** GX
+    _sound_set_bgm                                                  ******** GX
+    _sound_stop                                                     ******** GX
+    _sound_update                                                   ******** GX
+  0 _stage10_bg                                                     00000967 R
+  0 _stage10_spawn                                                  00000A27 R
+  0 _stage11_bg                                                     00000A74 R
+  0 _stage11_spawn                                                  00000B34 R
+  0 _stage12_bg                                                     00000B85 R
+  0 _stage12_spawn                                                  00000C45 R
+  0 _stage13_bg                                                     00000C96 R
+  0 _stage13_spawn                                                  00000D56 R
+  0 _stage14_bg                                                     00000DAB R
+  0 _stage14_spawn                                                  00000E6B R
+  0 _stage15_bg                                                     00000EC4 R
+  0 _stage15_spawn                                                  00000F84 R
+  0 _stage16_bg                                                     00000FDD R
+  0 _stage16_spawn                                                  0000109D R
+  0 _stage1_bg                                                      0000002E R
+  0 _stage1_spawn                                                   000000EE R
+  0 _stage2_bg                                                      0000012F R
+  0 _stage2_spawn                                                   000001EF R
+  0 _stage3_bg                                                      0000022C R
+  0 _stage3_spawn                                                   000002EC R
+  0 _stage4_bg                                                      00000329 R
+  0 _stage4_spawn                                                   000003E9 R
+  0 _stage5_bg                                                      0000042E R
+  0 _stage5_spawn                                                   000004EE R
+  0 _stage6_bg                                                      0000052F R
+  0 _stage6_spawn                                                   000005EF R
+  0 _stage7_bg                                                      0000063C R
+  0 _stage7_spawn                                                   000006FC R
+  0 _stage8_bg                                                      00000749 R
+  0 _stage8_spawn                                                   00000809 R
+  0 _stage9_bg                                                      0000085A R
+  0 _stage9_spawn                                                   0000091A R
+    _title_draw_mode                                                ******** GX
+    _title_show                                                     ******** GX
+    _title_update                                                   ******** GX
+  0 _trigger_player_hit                                             00001457 R
+    _ui_draw_debug_menu                                             ******** GX
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    _ui_erase_debug_menu                                            ******** GX
+    _ui_init_panel                                                  ******** GX
+    _ui_print_num                                                   ******** GX
+    _ui_print_text                                                  ******** GX
+    _ui_update_status                                               ******** GX
+  0 _update_stage_timer                                             0000126B R
+    _vdp_flush_screen                                               ******** GX
+    _vdp_init_screen2                                               ******** GX
+    _vdp_set_register                                               ******** GX
+    _vdp_update_sprites                                             ******** GX
+    _vdp_wait_vsync                                                 ******** GX
+    _vdp_write_data                                                 ******** GX
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 4
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size     1E54   flags    0
+   1 _DATA                                      size      28A   flags    0
+   2 _INITIALIZED                               size        B   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        C   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        B   flags    0
+   8 _CABS                                      size        0   flags    8
+

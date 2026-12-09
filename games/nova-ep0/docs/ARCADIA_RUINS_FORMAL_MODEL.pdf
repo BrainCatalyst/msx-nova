@@ -1,0 +1,741 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+5 0 obj
+<< /Type /Pages /Count 3 /Kids [7 0 R 9 0 R 11 0 R] >>
+endobj
+6 0 obj
+<< /Length 18585 >>
+stream
+BT /F1 8.5 Tf 0.400 0.400 0.420 rg 1 0 0 1 287.01 26.00 Tm (- 1 -) Tj ET
+BT /F2 15.5 Tf 0.060 0.100 0.160 rg 1 0 0 1 10.89 787.89 Tm (A Graph-Theoretic and State-Space Formalization of Asymmetric Grid Tactics) Tj ET
+BT /F3 10.5 Tf 0.220 0.280 0.360 rg 1 0 0 1 134.89 769.89 Tm (Case Study: Adventures of Nova - Arcadia Ruins \(MSX1 32KB ROM\)) Tj ET
+BT /F1 9.0 Tf 0.350 0.350 0.380 rg 1 0 0 1 137.89 753.89 Tm (TAK.H / MSX-MAGAZINE.COM  |  Formal Specification & Solver Verification) Tj ET
+1.00 w 0.200 0.250 0.320 RG
+50.00 743.89 m 545.28 743.89 l S
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 721.89 Tm (Abstract) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 717.89 m 545.28 717.89 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 704.89 Tm (We present a rigorous mathematical formulation of 'Adventures of Nova: Arcadia Ruins', a deterministic,) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 692.09 Tm (perfect-information, asymmetric tactical puzzle game designed for 8-bit MSX1 hardware \(16KB RAM / 32KB ROM\).) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 679.29 Tm (Unlike classical zero-sum board games \(Chess, Shogi\) with adversarial search opponents, the enemy faction) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 666.49 Tm (executes a deterministic potential-based reaction function over a multi-layer terrain grid. Consequently,) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 653.69 Tm (each stage reduces to a deterministic shortest-path planning problem in a finite state space, enabling exact) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 640.89 Tm (PAR turn certification via informed state-space search across all 30 curated stages.) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 619.09 Tm (1. Introduction & Combinatorial Game Taxonomy) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 615.09 m 545.28 615.09 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 602.09 Tm (In classical combinatorial game theory, Chess problems \(Mate-in-N\) and Japanese Tsume-shogi restrict victory) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 589.29 Tm (to capturing or trapping the opponent's king under adversarial best-response assumptions. In contrast, modern) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 576.49 Tm (puzzle-tactics games introduce asymmetric unit kinematics \(ground, aerial, wall-phasing, obstacle-leaping\),) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 563.69 Tm (directional line-of-sight ranged projection, non-monotonic turn-extension resources \(evolution Orbs\), and) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 550.89 Tm (two-vertex transposition operators \(Nova's SWAP\).) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 535.09 Tm (Because the enemy reaction policy delta_enemy\(S\) is fully deterministic and observable, the player solves a) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 522.29 Tm (single-agent deterministic planning problem over a coupled multi-agent configuration space. Quiet tactical) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 509.49 Tm (moves \(repositioning, shielding, baiting, or swapping\) are first-class transitions alongside captures.) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 487.69 Tm (2. Multi-Layer Grid Graph & Terrain Semantics) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 483.69 m 545.28 483.69 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 470.69 Tm (The arena is a finite 2D integer lattice V = {0,...,W-1} x {0,...,H-1} with W = 9, H = 5 \(|V| = 45 vertices\)) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 457.89 Tm (and standard 4-neighbor adjacency E_4 = {\(u,v\) in V x V : ||u - v||_1 = 1}. Each vertex v in V carries a) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 445.09 Tm (static terrain label tau\(v\) in {FLOOR, PIT, WALL}, where WALL encompasses slim barriers {#,-,L,J,r,7}.) Tj ET
+0.60 w
+0.950 0.960 0.980 rg
+0.760 0.800 0.860 RG
+60.00 386.29 475.28 51.00 re B
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 425.29 Tm (V = {0..8} x {0..4},   d_1\(u, v\) = |u_x - v_x| + |u_y - v_y|) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 412.29 Tm (tau: V -> {FLOOR, PIT, WALL},   A\(v\) = {w in V : d_1\(v, w\) = 1}) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 399.29 Tm (Each unit type u induces a distinct traversable edge set E_u over V x V.) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 46.20 347.79 Tm (0) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 69.20 363.29 Tm (0) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+58.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 64.00 347.79 Tm (\(0,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 95.20 363.29 Tm (1) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+84.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 90.00 347.79 Tm (\(1,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 121.20 363.29 Tm (2) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+110.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 116.00 347.79 Tm (\(2,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 147.20 363.29 Tm (3) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+136.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 142.00 347.79 Tm (\(3,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 173.20 363.29 Tm (4) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+162.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 168.00 347.79 Tm (\(4,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 199.20 363.29 Tm (5) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+188.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 194.00 347.79 Tm (\(5,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 225.20 363.29 Tm (6) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+214.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 220.00 347.79 Tm (\(6,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 251.20 363.29 Tm (7) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+240.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 246.00 347.79 Tm (\(7,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 277.20 363.29 Tm (8) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+266.00 342.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 272.00 347.79 Tm (\(8,0\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 46.20 330.79 Tm (1) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+58.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 64.00 330.79 Tm (\(0,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+84.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 90.00 330.79 Tm (\(1,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+110.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 116.00 330.79 Tm (\(2,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+136.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 142.00 330.79 Tm (\(3,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+162.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 168.00 330.79 Tm (\(4,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+188.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 194.00 330.79 Tm (\(5,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+214.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 220.00 330.79 Tm (\(6,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+240.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 246.00 330.79 Tm (\(7,1\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+266.00 325.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 272.00 330.79 Tm (\(8,1\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 46.20 313.79 Tm (2) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+58.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 64.00 313.79 Tm (\(0,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+84.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 90.00 313.79 Tm (\(1,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+110.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 116.00 313.79 Tm (\(2,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+136.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 142.00 313.79 Tm (\(3,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+162.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 168.00 313.79 Tm (\(4,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+188.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 194.00 313.79 Tm (\(5,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+214.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 220.00 313.79 Tm (\(6,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+240.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 246.00 313.79 Tm (\(7,2\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+266.00 308.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 272.00 313.79 Tm (\(8,2\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 46.20 296.79 Tm (3) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+58.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 64.00 296.79 Tm (\(0,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+84.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 90.00 296.79 Tm (\(1,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+110.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 116.00 296.79 Tm (\(2,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+136.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 142.00 296.79 Tm (\(3,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+162.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 168.00 296.79 Tm (\(4,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+188.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 194.00 296.79 Tm (\(5,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+214.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 220.00 296.79 Tm (\(6,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+240.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 246.00 296.79 Tm (\(7,3\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+266.00 291.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 272.00 296.79 Tm (\(8,3\)) Tj ET
+BT /F2 7.2 Tf 0.300 0.300 0.350 rg 1 0 0 1 46.20 279.79 Tm (4) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+58.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 64.00 279.79 Tm (\(0,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+84.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 90.00 279.79 Tm (\(1,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+110.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 116.00 279.79 Tm (\(2,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+136.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 142.00 279.79 Tm (\(3,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+162.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 168.00 279.79 Tm (\(4,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+188.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 194.00 279.79 Tm (\(5,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+214.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 220.00 279.79 Tm (\(6,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+240.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 246.00 279.79 Tm (\(7,4\)) Tj ET
+0.50 w
+0.970 0.980 0.990 rg
+0.680 0.720 0.780 RG
+266.00 274.29 26.00 17.00 re B
+BT /F4 5.6 Tf 0.480 0.500 0.560 rg 1 0 0 1 272.00 279.79 Tm (\(8,4\)) Tj ET
+BT /F2 8.0 Tf 0.150 0.200 0.280 rg 1 0 0 1 310.00 362.29 Tm (Terrain Primitives:) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+310.00 342.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+316.50 342.29 3.00 14.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 330.00 346.29 Tm (#: Vert Wall) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+426.00 342.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+426.00 347.79 16.00 3.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 446.00 346.29 Tm (-: Horiz Wall) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+310.00 322.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+316.50 327.79 3.00 8.50 re f
+0.60 w
+0.350 0.380 0.420 rg
+316.50 327.79 9.50 3.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 330.00 326.29 Tm (L: Up+Right) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+426.00 322.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+432.50 327.79 3.00 8.50 re f
+0.60 w
+0.350 0.380 0.420 rg
+426.00 327.79 9.50 3.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 446.00 326.29 Tm (J: Up+Left) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+310.00 302.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+316.50 302.29 3.00 8.50 re f
+0.60 w
+0.350 0.380 0.420 rg
+316.50 307.79 9.50 3.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 330.00 306.29 Tm (r: Dn+Right) Tj ET
+0.50 w
+0.950 0.960 0.970 rg
+0.550 0.580 0.620 RG
+426.00 302.29 16.00 14.00 re B
+0.60 w
+0.350 0.380 0.420 rg
+432.50 302.29 3.00 8.50 re f
+0.60 w
+0.350 0.380 0.420 rg
+426.00 307.79 9.50 3.00 re f
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 446.00 306.29 Tm (7: Dn+Left) Tj ET
+0.50 w
+0.820 0.890 0.980 rg
+0.550 0.580 0.620 RG
+310.00 282.29 16.00 14.00 re B
+BT /F2 7.5 Tf 0.150 0.300 0.700 rg 1 0 0 1 316.12 286.29 Tm (O) Tj ET
+BT /F1 7.4 Tf 0.150 0.150 0.180 rg 1 0 0 1 330.00 286.29 Tm (O: Pit \(Fly\)) Tj ET
+BT /F3 8.0 Tf 0.300 0.320 0.360 rg 1 0 0 1 117.64 260.29 Tm (Figure 1: 9x5 Grid Coordinate System V = {0..8}x{0..4} and Slim Wall / Pit Terrain Labels.) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 238.29 Tm (3. Asymmetric Unit Kinematics & Directional Attack Operators) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 234.29 m 545.28 234.29 l S
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 218.29 Tm (3.1 Reachability Subgraphs \(Movement\)) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 205.29 Tm (Let U be the set of active units. For ally unit u at position p_u with movement budget m_u, unit u computes) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 192.49 Tm (single-source shortest paths over its unit-specific transition graph G_u:) Tj ET
+0.60 w
+0.140 0.180 0.260 rg
+50.00 165.69 495.00 15.00 re f
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.00 169.69 Tm (Unit Class) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 189.00 169.69 Tm (Budget m_u) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 247.00 169.69 Tm (Passable Intermediate) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 357.00 169.69 Tm (Valid Landing) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 459.00 169.69 Tm (Special Edge) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 150.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 154.69 Tm (NOVA / WOLF / LIZARD) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 154.69 Tm (2 / 3 / 2) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 154.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 154.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 154.69 Tm (None) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 135.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 139.69 Tm (HAWK \(Griffon\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 139.69 Tm (3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 139.69 Tm (FLOOR, PIT) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 139.69 Tm (FLOOR, PIT) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 139.69 Tm (Ignores PIT) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 120.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 124.69 Tm (PHOENIX \(Evolved\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 124.69 Tm (3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 124.69 Tm (FLOOR, PIT, WALL) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 124.69 Tm (FLOOR, PIT) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 124.69 Tm (Crosses WALL) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 105.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 109.69 Tm (FENRIR \(Evolved\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 109.69 Tm (4) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 109.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 109.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 109.69 Tm (LEAP cost-2) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 90.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 94.69 Tm (GOBLIN / GARGOYLE / REAPER) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 94.69 Tm (1) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 94.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 94.69 Tm (FLOOR \(unoccupied\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 94.69 Tm (AI-driven) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 75.69 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 79.69 Tm (GHOST \(Enemy\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 189.00 79.69 Tm (1) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 247.00 79.69 Tm (FLOOR, PIT, WALL) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 357.00 79.69 Tm (FLOOR, PIT, WALL) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 459.00 79.69 Tm (Phases all) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 63.69 Tm (For FENRIR \(leap = 1\), if neighbor w in A\(v\) is blocked by WALL, PIT, or any unit, and the collinear vertex y) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 8928 >>
+stream
+BT /F1 7.5 Tf 0.450 0.450 0.480 rg 1 0 0 1 50.00 809.89 Tm (ADVENTURES OF NOVA: ARCADIA RUINS - FORMAL MATHEMATICAL MODEL) Tj ET
+0.50 w 0.800 0.820 0.850 RG
+50.00 804.89 m 545.28 804.89 l S
+BT /F1 8.5 Tf 0.400 0.400 0.420 rg 1 0 0 1 287.01 26.00 Tm (- 2 -) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 787.89 Tm (= 2w - v satisfies y in V and tau\(y\) = FLOOR, then a cost-2 leap edge \(v -> y\) is added \(reaching enemy units) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 775.09 Tm (at y as melee targets or unoccupied FLOOR tiles as valid landings\).) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 756.29 Tm (3.2 Attack Operators & Directional Shielding) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 743.29 Tm (Combat resolution distinguishes melee adjacency, forward horizontal breath, and frontal directional armor:) Tj ET
+0.60 w
+0.950 0.960 0.980 rg
+0.760 0.800 0.860 RG
+60.00 671.49 475.28 64.00 re B
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 723.49 Tm (Melee\(u\)  = { w in A\(v\) : team\(w\) = ENEMY }   \(all combat allies, including LIZARD/DRAGON flanks\)) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 710.49 Tm (Breath\(u\) = { p_u + \(k, 0\) : 1 <= k <= r_u }  \(LIZARD r=2 non-piercing; DRAGON r=3 piercing\)) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 697.49 Tm (Shield\(e, u\) = \(type\(e\) in {GARGOYLE, REAPER}\) AND \(evolved\(u\) = 0\) AND \(p_u.x != p_e.x\)) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 684.49 Tm (If Shield\(e, u\) holds, frontal attack is negated \(no damage\); else unit e is removed from V.) Tj ET
+BT /F2 8.0 Tf 0.080 0.350 0.550 rg 1 0 0 1 60.00 645.49 Tm (\(a\) FENRIR Cost-2 LEAP Edge:) Tj ET
+0.50 w
+0.820 0.940 0.980 rg
+0.450 0.480 0.520 RG
+60.00 613.49 48.00 22.00 re B
+BT /F2 6.8 Tf 0.100 0.100 0.100 rg 1 0 0 1 73.80 621.49 Tm (FENRIR) Tj ET
+0.50 w
+0.780 0.800 0.840 rg
+0.450 0.480 0.520 RG
+112.00 613.49 48.00 22.00 re B
+BT /F2 6.8 Tf 0.100 0.100 0.100 rg 1 0 0 1 122.40 621.49 Tm (WALL/PIT) Tj ET
+0.50 w
+0.820 0.940 0.980 rg
+0.450 0.480 0.520 RG
+164.00 613.49 48.00 22.00 re B
+BT /F2 6.8 Tf 0.100 0.100 0.100 rg 1 0 0 1 174.40 621.49 Tm (LAND/ATK) Tj ET
+1.30 w 0.050 0.550 0.780 RG
+84.00 635.49 m 188.00 635.49 l S
+1.30 w 0.050 0.550 0.780 RG
+188.00 635.49 m 184.03 637.61 l S
+1.30 w 0.050 0.550 0.780 RG
+188.00 635.49 m 184.03 633.37 l S
+BT /F2 6.8 Tf 0.050 0.550 0.780 rg 1 0 0 1 120.70 638.49 Tm (LEAP \(+2\)) Tj ET
+BT /F2 8.0 Tf 0.550 0.150 0.620 rg 1 0 0 1 285.00 645.49 Tm (\(b\) DRAGON Forward Breath \(+X, r=3\) & Shield:) Tj ET
+0.50 w
+0.920 0.820 0.960 rg
+0.450 0.480 0.520 RG
+285.00 613.49 52.00 22.00 re B
+BT /F2 6.6 Tf 0.100 0.100 0.100 rg 1 0 0 1 301.10 621.49 Tm (DRAGON) Tj ET
+0.50 w
+0.960 0.840 0.820 rg
+0.450 0.480 0.520 RG
+341.00 613.49 52.00 22.00 re B
+BT /F2 6.6 Tf 0.100 0.100 0.100 rg 1 0 0 1 357.10 621.49 Tm (GOBLIN) Tj ET
+0.50 w
+0.960 0.840 0.820 rg
+0.450 0.480 0.520 RG
+397.00 613.49 52.00 22.00 re B
+BT /F2 6.6 Tf 0.100 0.100 0.100 rg 1 0 0 1 411.45 621.49 Tm (GARGOYL) Tj ET
+0.50 w
+0.960 0.800 0.760 rg
+0.450 0.480 0.520 RG
+453.00 613.49 52.00 22.00 re B
+BT /F2 6.6 Tf 0.100 0.100 0.100 rg 1 0 0 1 469.10 621.49 Tm (REAPER) Tj ET
+1.30 w 0.680 0.160 0.720 RG
+311.00 635.49 m 479.00 635.49 l S
+1.30 w 0.680 0.160 0.720 RG
+479.00 635.49 m 475.03 637.61 l S
+1.30 w 0.680 0.160 0.720 RG
+479.00 635.49 m 475.03 633.37 l S
+BT /F2 6.8 Tf 0.680 0.160 0.720 rg 1 0 0 1 357.60 638.49 Tm (PIERCE BREATH \(r=1..3\)) Tj ET
+BT /F3 8.0 Tf 0.300 0.320 0.360 rg 1 0 0 1 105.64 601.49 Tm (Figure 2: \(a\) Non-adjacent LEAP edge bypassing obstacles; \(b\) Forward-only piercing breath \(+X\).) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 579.49 Tm (4. State Space, Turn Transitions & Deterministic Enemy AI) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 575.49 m 545.28 575.49 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 562.49 Tm (A complete game state is a tuple S = \(U, O, t\), where U tracks each active unit's \(type, team, pos, evolved,) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 549.69 Tm (acted, swapped\) tuple, O subset V is the set of remaining Yellow Orbs, and t >= 1 is the turn index.) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 530.89 Tm (4.1 Non-Monotonic Action Reset \(Orb Evolution\) & SWAP) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 517.89 Tm (1\) Orb Evolution: Whenever a non-leader normal beast u lands on v in O \(via movement or melee advance\), O <-) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 505.09 Tm (O \\ {v}, type\(u\) <- evolve\(type\(u\)\), evolved\(u\) <- 1, and acted\(u\) <- 0 \(granting an immediate extra action) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 492.29 Tm (within the same player turn\). This introduces a non-monotonic turn-extension operator.) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 476.49 Tm (2\) SWAP Transposition: Once per turn \(swapped\(NOVA\) = 0\), NOVA may select any adjacent vertex w in A\(p_NOVA\)) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 463.69 Tm (occupied by an ally unit or Orb and apply the 2-element permutation sigma = \(p_NOVA, w\) without consuming) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 450.89 Tm (acted\(NOVA\).) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 432.09 Tm (4.2 Deterministic Enemy Reaction Function delta_enemy\(S\)) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 419.09 Tm (When the player ends their turn, active enemies execute sequentially in fixed roster order i = 0..|U|-1:) Tj ET
+0.60 w
+0.950 0.960 0.980 rg
+0.760 0.800 0.860 RG
+60.00 269.29 475.28 142.00 re B
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 399.29 Tm (Let a*\(e\) = argmin_{a in Allies} \(d_1\(p_e, p_a\), index\(a\)\).) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 386.29 Tm (1\) Attack: If d_1\(p_e, p_a*\) = 1, enemy e attacks a*:) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 373.29 Tm (   - EASY mode & evolved\(a*\) = 1: devolve\(a*\)  [evolved <- 0, revert to Normal]) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 360.29 Tm (   - Otherwise: remove a* from U  [Defeat if type\(a*\) = NOVA]) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 347.29 Tm (2\) Move \(if d_1\(p_e, p_a*\) > 1\):) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 334.29 Tm (   - REAPER:   Hold position \(p_e unchanged\).) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 321.29 Tm (   - GARGOYLE: Let g* be nearest REAPER. Target T = \(g*.x - 1, g*.y\). Step to w in A\(p_e\)) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 308.29 Tm (               minimizing d_1\(w, T\) < d_1\(p_e, T\) on unoccupied FLOOR.) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 295.29 Tm (   - GOBLIN:   Step to w in A\(p_e\) minimizing d_1\(w, p_a*\) < d_1\(p_e, p_a*\) on FLOOR.) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 282.29 Tm (   - GHOST:    Step to w in A\(p_e\) minimizing d_1\(w, p_a*\) < d_1\(p_e, p_a*\) ignoring WALL/PIT.) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 249.29 Tm (5. Victory Semantics, PAR Optimality & Solver Verification) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 245.29 m 545.28 245.29 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 232.29 Tm (Let G = { S : NOVA in U\(S\) AND count\(REAPER in U\(S\)\) = 0 } be the goal state set. Under HARD mode, a plan pi) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 219.49 Tm (= \(a_1, ..., a_k\) is valid iff S_k in G and t\(S_k\) <= PAR and no evolved unit survives a hit. Under EASY) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 206.69 Tm (mode, t\(S_k\) may exceed PAR and evolved units absorb one hit by devolving.) Tj ET
+0.60 w
+0.950 0.960 0.980 rg
+0.760 0.800 0.860 RG
+60.00 147.89 475.28 51.00 re B
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 186.89 Tm (PAR\(S_0\) = min { t\(S\) : S_0 ->* S in G }   \(minimum-turn reachability\)) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 173.89 Tm (Generalization to W x H grids with bounded-turn horizon is PSPACE-complete via reduction) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 160.89 Tm (from bounded-horizon deterministic multi-agent planning with push/swap preconditions.) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 133.89 Tm (To guarantee correctness across all 30 stages \(60 effective puzzles across EASY/HARD\), the build pipeline) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 121.09 Tm (\(msx/gen_stages.py\) executes a best-first heuristic state-space search over the exact rules above. All 29) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 108.29 Tm (puzzle stages \(Stages 02-30, with Stage 01 serving as an interactive normal-vs-evolved showcase\) were) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 95.49 Tm (verified solvable within 2 to 4 turns against their assigned PAR bounds \(4 to 6 turns\).) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 11620 >>
+stream
+BT /F1 7.5 Tf 0.450 0.450 0.480 rg 1 0 0 1 50.00 809.89 Tm (ADVENTURES OF NOVA: ARCADIA RUINS - FORMAL MATHEMATICAL MODEL) Tj ET
+0.50 w 0.800 0.820 0.850 RG
+50.00 804.89 m 545.28 804.89 l S
+BT /F1 8.5 Tf 0.400 0.400 0.420 rg 1 0 0 1 287.01 26.00 Tm (- 3 -) Tj ET
+BT /F2 11.5 Tf 0.080 0.180 0.350 rg 1 0 0 1 50.00 781.89 Tm (6. Systematic Stage Construction, PAR Calibration & Difficulty Design) Tj ET
+0.60 w 0.720 0.760 0.820 RG
+50.00 777.89 m 545.28 777.89 l S
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 764.89 Tm (Rather than relying on manual trial-and-error playtesting, stage authoring follows a formal) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 752.09 Tm (construct-and-verify pipeline integrated directly into the ROM build system \(Makefile -> gen_stages.py ->) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 739.29 Tm (stages_data.h\):) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 720.49 Tm (6.1 Mechanic-First Structural Synthesis) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 707.49 Tm (Each stage is designed around an explicit algebraic/topological constraint: \(1\) SWAP-enabled Orb alignment) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 694.69 Tm (\(Stages 04, 05, 13, 21\), \(2\) Gargoyle frontal-shield bypassing via flanking or evolution \(Stages 10, 14, 24\),) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 681.89 Tm (\(3\) Ghost wall-phasing interception races \(Stages 11, 15, 20, 27\), and \(4\) L-wall sanctuary infiltration) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 669.09 Tm (using Phoenix wall-flight or Dragon horizontal piercing breath \(Stages 09, 12, 15, 18, 29\).) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 650.29 Tm (6.2 Build-Time Constructive Proof & PAR Determination) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 637.29 Tm (The solver explores canonicalized state tuples \(O, U\) using an informed best-first priority queue weighted by) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 624.49 Tm (remaining Reaper count, enemy proximity, minimum Manhattan distance to targets, and evolution state \(up to) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 611.69 Tm (400,000 visited states per stage\). A stage is accepted into the ROM only if the solver outputs a valid) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 598.89 Tm (constructive witness plan pi within the turn budget; otherwise the build aborts with an error.) Tj ET
+0.60 w
+0.950 0.960 0.980 rg
+0.760 0.800 0.860 RG
+60.00 540.09 475.28 51.00 re B
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 579.09 Tm (Build Gate:  solve_stage\(S_0, max_turns\) -> \(t*, witness_pi\)   [FAIL BUILD if None]) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 566.09 Tm (h\(S\) = 6*|Reapers| + 6*|Enemies| + min_{a,e} d_1\(a,e\) - 2*|EvolvedAllies|) Tj ET
+BT /F4 8.6 Tf 0.100 0.140 0.220 rg 1 0 0 1 70.00 553.09 Tm (Assigned PAR = t* + margin  \(typically t* in {2,3,4}, PAR in {4,5,6}\)) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 523.09 Tm (6.3 Difficulty Curve & Dual-Mode Stratification) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 510.09 Tm (Difficulty scales systematically across the 6 areas \(5 stages each\): Area 1 \(01-05\) isolates single mechanics) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 497.29 Tm (\(Orb, SWAP, Pierce\); Area 2 \(06-10\) introduces Pit islands, Twin Reapers, and Gargoyle shields; Area 3) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 484.49 Tm (\(11-15\) couples Ghost phasing with L-wall hideouts; Areas 4-6 \(16-30\) combine coupled constraints) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 471.69 Tm (\(multi-Gargoyle phalanxes, enclosed sanctuaries, and high branching factor\). Finally, HARD mode enforces the) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 458.89 Tm (verified PAR bound and removes devolution/threat-assist safety nets, transforming the same 30 boards into a) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 446.09 Tm (strict 60-stage challenge.) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 427.29 Tm (6.4 Resource-Action Economy vs. Brute-Force Attrition) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 414.29 Tm (Crucially, Yellow Orbs \(O\), Normal Beasts, and Evolved Mythic Beasts all function as finite tactical) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 401.49 Tm (resources. Without a turn bound \(EASY mode\), a player can often prevail via slow resource attrition?trading) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 388.69 Tm (devolution shields or clearing grunts sequentially. Under PAR-optimal play \(and HARD mode\), however,) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 375.89 Tm (brute-force attrition is infeasible within t <= PAR: victory requires compressing turn count by converting) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 363.09 Tm (Orbs into immediate extra-action tempo \(acted <- 0\), leveraging SWAP transpositions, and routing specialized) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 350.29 Tm (kinematics directly at the Reaper Boss.) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 331.49 Tm (6.5 Worked Numerical Trace \(Stage 04: SWAP + Orb Action Compression\)) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 318.49 Tm (Consider Stage 04 \(PAR = 4, Solver Optimal t* = 2\): PIT rings at x in {1,7} block ground flanking, and a WALL) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 305.69 Tm (# at \(4,2\) separates WOLF \(0,2\) and NOVA \(1,2\) from ORB \(2,2\) and REAPER \(7,2\). Without SWAP, WOLF cannot) Tj ET
+BT /F1 9.2 Tf 0.120 0.120 0.140 rg 1 0 0 1 50.00 292.89 Tm (reach ORB without wasting NOVA's corridor:) Tj ET
+0.60 w
+0.140 0.180 0.260 rg
+50.00 266.09 495.00 15.00 re f
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.00 270.09 Tm (Turn / Action) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 149.00 270.09 Tm (Operator Applied) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 267.00 270.09 Tm (State Transition & Action-Economy Effect) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 251.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 255.09 Tm (T1-a: NOVA SWAP) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 149.00 255.09 Tm (sigma = \(\(1,2\),\(0,2\)\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 267.00 255.09 Tm (NOVA -> \(0,2\), WOLF -> \(1,2\); frees path to ORB.) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 236.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 240.09 Tm (T1-b: WOLF Move) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 149.00 240.09 Tm (p_WOLF <- \(2,2\) in O) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 267.00 240.09 Tm (Consumes ORB -> FENRIR, acted <- 0 \(Extra Action!\).) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 221.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 225.09 Tm (T1-c: FENRIR Leap) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 149.00 225.09 Tm (LEAP over WALL \(4,2\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 267.00 225.09 Tm (FENRIR \(2,2\) -> \(5,2\) in 1 step \(cost 3 <= m=4\).) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 206.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 210.09 Tm (T1-d: Enemy Turn) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 149.00 210.09 Tm (delta_enemy\(S_1\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 267.00 210.09 Tm (REAPER holds \(7,2\); GOBLIN advances \(6,1\)->\(5,1\).) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 191.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 195.09 Tm (T2-a: FENRIR Atk) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 149.00 195.09 Tm (Melee \(5,2\)->\(7,2\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 267.00 195.09 Tm (FENRIR moves to \(6,2\) & defeats REAPER -> WIN \(t*=2\)!) Tj ET
+BT /F2 10.0 Tf 0.150 0.220 0.300 rg 1 0 0 1 50.00 176.09 Tm (6.6 Empirical Solver Calibration Across All 30 Stages) Tj ET
+0.60 w
+0.140 0.180 0.260 rg
+50.00 152.09 495.00 15.00 re f
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 54.00 156.09 Tm (Area \(Stages\)) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 140.00 156.09 Tm (Region / Theme) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 256.00 156.09 Tm (Primary Constraint / Mechanic) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 441.00 156.09 Tm (t* Range) Tj ET
+BT /F2 8.3 Tf 1.000 1.000 1.000 rg 1 0 0 1 499.00 156.09 Tm (PAR) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 137.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 141.09 Tm (Area 1 \(01-05\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 141.09 Tm (Arcadia \(D Dorian\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 141.09 Tm (Showcase, Orb, SWAP, Dragon Pierce) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 141.09 Tm (2 - 4) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 141.09 Tm (4 - 6) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 122.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 126.09 Tm (Area 2 \(06-10\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 126.09 Tm (Egypt \(Dbl Harmonic\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 126.09 Tm (Pit Islands, Twin Reapers, Shield) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 126.09 Tm (2 - 3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 126.09 Tm (4 - 6) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 107.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 111.09 Tm (Area 3 \(11-15\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 111.09 Tm (Japan \(In-sen\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 111.09 Tm (Ghost Phasing, Phoenix, L-Alcove) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 111.09 Tm (2 - 3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 111.09 Tm (4 - 6) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 92.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 96.09 Tm (Area 4 \(16-20\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 96.09 Tm (Persia \(Hijaz Kar\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 96.09 Tm (Citadel Multi-Unit, L-Chambers) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 96.09 Tm (2 - 3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 96.09 Tm (4 - 6) Tj ET
+0.40 w
+0.980 0.980 0.990 rg
+0.820 0.840 0.880 RG
+50.00 77.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 81.09 Tm (Area 5 \(21-25\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 81.09 Tm (Celtic \(G Dorian\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 81.09 Tm (Swap Relay, Sky Fort, Stone Maze) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 81.09 Tm (2 - 3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 81.09 Tm (5 - 6) Tj ET
+0.40 w
+0.930 0.950 0.970 rg
+0.820 0.840 0.880 RG
+50.00 62.09 495.00 15.00 re B
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 54.00 66.09 Tm (Area 6 \(26-30\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 140.00 66.09 Tm (Citadel \(Harm. Minor\)) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 256.00 66.09 Tm (Sanctuary L-Box, Final Citadel) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 441.00 66.09 Tm (2 - 3) Tj ET
+BT /F1 8.0 Tf 0.120 0.120 0.140 rg 1 0 0 1 499.00 66.09 Tm (5 - 6) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R /F3 3 0 R /F4 4 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000000238 00000 n 
+0000000306 00000 n 
+0000000376 00000 n 
+0000019014 00000 n 
+0000019176 00000 n 
+0000028156 00000 n 
+0000028318 00000 n 
+0000039992 00000 n 
+0000040156 00000 n 
+trailer
+<< /Size 13 /Root 12 0 R >>
+startxref
+40206
+%%EOF

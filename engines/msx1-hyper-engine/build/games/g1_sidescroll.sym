@@ -1,0 +1,91 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _BGM_G1_A                                                       ******** GX
+    _BGM_G1_B                                                       ******** GX
+    _BGM_G1_C                                                       ******** GX
+  0 _G1_GOOMBA_CT                                                   000001BB GR
+  0 _G1_GOOMBA_PGT_S0                                               0000003B GR
+  0 _G1_GOOMBA_PGT_S1                                               0000006B GR
+  0 _G1_GOOMBA_PGT_S2                                               0000009B GR
+  0 _G1_GOOMBA_PGT_S3                                               000000CB GR
+  0 _G1_GOOMBA_PGT_S4                                               000000FB GR
+  0 _G1_GOOMBA_PGT_S5                                               0000012B GR
+  0 _G1_GOOMBA_PGT_S6                                               0000015B GR
+  0 _G1_GOOMBA_PGT_S7                                               0000018B GR
+  0 _G1_KOOPA_CT                                                    0000036B GR
+  0 _G1_KOOPA_PGT_S0                                                000001EB GR
+  0 _G1_KOOPA_PGT_S1                                                0000021B GR
+  0 _G1_KOOPA_PGT_S2                                                0000024B GR
+  0 _G1_KOOPA_PGT_S3                                                0000027B GR
+  0 _G1_KOOPA_PGT_S4                                                000002AB GR
+  0 _G1_KOOPA_PGT_S5                                                000002DB GR
+  0 _G1_KOOPA_PGT_S6                                                0000030B GR
+  0 _G1_KOOPA_PGT_S7                                                0000033B GR
+  0 _GOOMBA_BG_SPR                                                  0000039B R
+  0 _KOOPA_BG_SPR                                                   000003BD R
+  0 _PIPE_DATA                                                      000003DF R
+    ___sdcc_enter_ix                                                ******** GX
+    __divuchar                                                      ******** GX
+    __divuint                                                       ******** GX
+    __divulong                                                      ******** GX
+    __moduchar                                                      ******** GX
+    __moduint                                                       ******** GX
+    __modulong                                                      ******** GX
+    _backdrop_color                                                 ******** GX
+    _frame_cnt                                                      ******** GX
+  0 _g1_draw                                                        000018A2 R
+  0 _g1_hit_block                                                   0000083B R
+  0 _g1_init                                                        00000B24 R
+  0 _g1_init_blocks                                                 000003F1 R
+  0 _g1_init_blocks_blk_def_10000_43                                00000471 R
+  0 _g1_init_enemies                                                000004BF R
+  0 _g1_init_enemies_en_def_10000_50                                00000561 R
+  0 _g1_is_solid                                                    00000706 R
+  0 _g1_module                                                      00001EB6 GR
+  0 _g1_spawn_item                                                  00000727 R
+  0 _g1_tile_at                                                     00000594 R
+  0 _g1_update                                                      00000BF7 R
+  0 _g1_update_hud                                                  000009F7 R
+    _input                                                          ******** GX
+    _input_consume_buffer                                           ******** GX
+  0 _is_gap_col                                                     00000000 R
+    _psg_play_bgm                                                   ******** GX
+    _psg_play_sfx                                                   ******** GX
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    _ram_pnt                                                        ******** GX
+    _tile_pool_blit_preshifted                                      ******** GX
+    _vdp_clear_pnt                                                  ******** GX
+    _vdp_clear_sprites                                              ******** GX
+    _vdp_load_hud_font                                              ******** GX
+    _vdp_print_hud                                                  ******** GX
+    _vdp_set_sprite                                                 ******** GX
+    _vdp_write_reg                                                  ******** GX
+    _ws                                                             ******** GX
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size     1EBC   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        0   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        0   flags    0
+   8 _CABS                                      size        0   flags    8
+

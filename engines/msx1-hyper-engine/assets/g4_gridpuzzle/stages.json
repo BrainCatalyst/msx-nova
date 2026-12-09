@@ -1,0 +1,52 @@
+{
+  "grid_cols": 11,
+  "grid_rows": 9,
+  "stages": [
+    {
+      "stage": 1,
+      "shape": "HEART",
+      "ingots": 24,
+      "reversible": false,
+      "holes": 2,
+      "rubber": 0,
+      "unira": 2
+    },
+    {
+      "stage": 2,
+      "shape": "FISH",
+      "ingots": 28,
+      "reversible": false,
+      "holes": 2,
+      "rubber": 4,
+      "unira": 3
+    },
+    {
+      "stage": 3,
+      "shape": "CROWN",
+      "ingots": 30,
+      "reversible": true,
+      "holes": 3,
+      "rubber": 2,
+      "unira": 4
+    },
+    {
+      "stage": 4,
+      "shape": "STAR",
+      "ingots": 32,
+      "reversible": true,
+      "holes": 6,
+      "rubber": 2,
+      "unira": 4
+    },
+    {
+      "stage": 5,
+      "shape": "BONUS",
+      "ingots": 36,
+      "reversible": false,
+      "holes": 0,
+      "rubber": 0,
+      "unira": 0,
+      "time_sec": 30
+    }
+  ]
+}

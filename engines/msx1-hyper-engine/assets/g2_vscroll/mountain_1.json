@@ -1,0 +1,96 @@
+{
+  "max_y": 560,
+  "bonus_time_sec": 40,
+  "floors": [
+    {
+      "floor": 1,
+      "y_px": 0,
+      "type": "ice"
+    },
+    {
+      "floor": 2,
+      "y_px": 40,
+      "type": "ice"
+    },
+    {
+      "floor": 3,
+      "y_px": 80,
+      "type": "hard"
+    },
+    {
+      "floor": 4,
+      "y_px": 120,
+      "type": "hard"
+    },
+    {
+      "floor": 5,
+      "y_px": 160,
+      "type": "conveyor"
+    },
+    {
+      "floor": 6,
+      "y_px": 200,
+      "type": "conveyor"
+    },
+    {
+      "floor": 7,
+      "y_px": 240,
+      "type": "rock"
+    },
+    {
+      "floor": 8,
+      "y_px": 280,
+      "type": "rock"
+    }
+  ],
+  "vegetables": [
+    {
+      "name": "eggplant",
+      "score": 300,
+      "x": 64,
+      "y": 360
+    },
+    {
+      "name": "carrot",
+      "score": 500,
+      "x": 160,
+      "y": 390
+    },
+    {
+      "name": "cabbage",
+      "score": 800,
+      "x": 96,
+      "y": 420
+    },
+    {
+      "name": "corn",
+      "score": 1200,
+      "x": 144,
+      "y": 445
+    },
+    {
+      "name": "turnip",
+      "score": 1500,
+      "x": 80,
+      "y": 470
+    },
+    {
+      "name": "tomato",
+      "score": 2000,
+      "x": 168,
+      "y": 495
+    },
+    {
+      "name": "watermelon",
+      "score": 2500,
+      "x": 112,
+      "y": 515
+    },
+    {
+      "name": "white_turnip",
+      "score": 3000,
+      "x": 128,
+      "y": 535
+    }
+  ]
+}

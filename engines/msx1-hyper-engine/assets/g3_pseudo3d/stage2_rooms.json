@@ -1,0 +1,43 @@
+{
+  "rooms": [
+    {
+      "room": 1,
+      "cores": 1,
+      "turrets": 2,
+      "barrier": false,
+      "roller": false,
+      "time_limit": 0
+    },
+    {
+      "room": 2,
+      "cores": 2,
+      "turrets": 0,
+      "barrier": true,
+      "roller": false,
+      "time_limit": 0
+    },
+    {
+      "room": 3,
+      "cores": 2,
+      "turrets": 0,
+      "barrier": false,
+      "roller": true,
+      "time_limit": 45
+    },
+    {
+      "room": 4,
+      "cores": 3,
+      "turrets": 2,
+      "barrier": true,
+      "roller": false,
+      "time_limit": 0
+    },
+    {
+      "room": 5,
+      "boss": "GARAF",
+      "sensors": 2,
+      "sensor_hp": 24,
+      "core_hp": 48
+    }
+  ]
+}

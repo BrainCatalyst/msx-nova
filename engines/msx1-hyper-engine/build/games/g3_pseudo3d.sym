@@ -1,0 +1,86 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _BGM_G3_A                                                       ******** GX
+  0 _G3_CORRIDOR_PHASE_0                                            0000003F GR
+  0 _G3_CORRIDOR_PHASE_1                                            0000013F GR
+  0 _G3_CORRIDOR_PHASE_2                                            0000023F GR
+  0 _G3_CORRIDOR_PHASE_3                                            0000033F GR
+  0 _G3_CORRIDOR_PHASE_4                                            0000043F GR
+  0 _G3_CORRIDOR_PHASE_5                                            0000053F GR
+  0 _G3_CORRIDOR_PHASE_6                                            0000063F GR
+  0 _G3_CORRIDOR_PHASE_7                                            0000073F GR
+  0 _G3_CORRIDOR_TABLES                                             000009BF R
+  0 _G3_SPRITE0_SZ12                                                0000085F GR
+  0 _G3_SPRITE0_SZ16                                                0000083F GR
+  0 _G3_SPRITE0_SZ8                                                 0000087F GR
+  0 _G3_SPRITE1_SZ12                                                000008BF GR
+  0 _G3_SPRITE1_SZ16                                                0000089F GR
+  0 _G3_SPRITE1_SZ8                                                 000008DF GR
+  0 _G3_SPRITE2_SZ12                                                0000091F GR
+  0 _G3_SPRITE2_SZ16                                                000008FF GR
+  0 _G3_SPRITE2_SZ8                                                 0000093F GR
+  0 _G3_SPRITE3_SZ12                                                0000097F GR
+  0 _G3_SPRITE3_SZ16                                                0000095F GR
+  0 _G3_SPRITE3_SZ8                                                 0000099F GR
+    _SCALE_LUT256                                                   ******** GX
+    _SIN_LUT64                                                      ******** GX
+    ___memcpy                                                       ******** GX
+    ___sdcc_enter_ix                                                ******** GX
+    __moduchar                                                      ******** GX
+    __moduint                                                       ******** GX
+    __mulint                                                        ******** GX
+    _backdrop_color                                                 ******** GX
+    _frame_cnt                                                      ******** GX
+  0 _g3_draw                                                        00001960 R
+  1 _g3_draw_last_phase_20000_159                                   00000000 R
+  0 _g3_fire_weapon                                                 00000F9E R
+  0 _g3_init                                                        00000EF9 R
+  0 _g3_load_3d_sgt                                                 00000E30 R
+  0 _g3_module                                                      00001CEF GR
+  0 _g3_project_x                                                   00000000 R
+  0 _g3_project_y                                                   000009CF R
+  0 _g3_setup_room                                                  00000A31 R
+  0 _g3_update                                                      00001121 R
+  0 _g3_update_hud                                                  00000E7F R
+  0 _g3_update_hud_wpn_ch_10000_57                                  00000EF2 R
+  0 _g3_z_size_pat                                                  00000A16 R
+    _input                                                          ******** GX
+    _psg_play_bgm                                                   ******** GX
+    _psg_play_sfx                                                   ******** GX
+    _ram_pnt                                                        ******** GX
+    _vdp_clear_pnt                                                  ******** GX
+    _vdp_clear_sprites                                              ******** GX
+    _vdp_load_hud_font                                              ******** GX
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    _vdp_print_hud                                                  ******** GX
+    _vdp_set_sprite                                                 ******** GX
+    _vdp_write_reg                                                  ******** GX
+    _vdp_write_vram                                                 ******** GX
+    _ws                                                             ******** GX
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 3
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size     1CF5   flags    0
+   1 _DATA                                      size        1   flags    0
+   2 _INITIALIZED                               size        0   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        5   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        0   flags    0
+   8 _CABS                                      size        0   flags    8
+

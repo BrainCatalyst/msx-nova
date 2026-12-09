@@ -1,0 +1,28 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.=   00002710 L   |     .__.ABS.=   00000000 G   |     .__.CPU.=   00000000 L
+    .__.H$L.=   00000000 L   |     H_TIMI  =   0000FD9F     |     VDP_CTRL=   00000099 
+    VDP_DATA=   00000098     |     _backdro    ******** GX  |     _debug_c    ******** GX
+    _dtq        ******** GX  |     _dtq_cou    ******** GX  |   0 _dtq_don    0000019D R
+  0 _dtq_loo    0000015A R   |   0 _dtq_nex    00000191 R   |     _frame_c    ******** GX
+  0 _htimi_i    000000B5 R   |   1 _htimi_o    00000000 R   |     _logical    ******** GX
+  0 _pnt_out    000001AC R   |     _psg_tic    ******** GX  |     _ram_pnt    ******** GX
+    _ram_sat    ******** GX  |   0 _sat_bui    000000E0 R   |   0 _sat_ina    0000010A R
+  0 _sat_nex    00000115 R   |   0 _sat_out    0000012C R   |   0 _skip_bo    000000CC R
+    _vblank_    ******** GX  |   0 _vdp_fil    00000077 GR  |   0 _vdp_ini    0000001C GR
+  0 _vdp_ins    0000008F GR  |   0 _vdp_set    00000015 GR  |   0 _vdp_set    00000000 R
+  0 _vdp_wai    000000A8 GR  |   0 _vdp_wri    00000009 GR  |   0 _vdp_wri    00000060 GR
+  0 _vfv_don    0000008D R   |   0 _vfv_loo    00000085 R   |   0 _vwv_don    00000075 R
+  0 _vwv_loo    0000006C R   |   0 _vwvb_lo    000000AD R
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE      size      1E2   flags    0
+   1 _DATA      size        5   flags    0
+

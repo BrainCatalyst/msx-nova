@@ -1,0 +1,13 @@
+/* Auto-generated ROBO-DOG Title Screen Data */
+#ifndef TITLE_DATA_H
+#define TITLE_DATA_H
+
+#include <stdint.h>
+
+extern const uint8_t g_title_patterns[];
+extern const uint8_t g_title_colors[];
+extern const uint8_t g_title_name_table[768];
+
+void title_show(void);
+
+#endif /* TITLE_DATA_H */

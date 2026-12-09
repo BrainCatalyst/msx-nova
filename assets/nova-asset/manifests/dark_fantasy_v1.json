@@ -1,0 +1,271 @@
+{
+  "db_root": "msx_gfx_db",
+  "theme": "dark_fantasy",
+  "modes": ["mono", "msx1", "msx2"],
+  "entries": [
+    {
+      "src": "rpg_8x8/individual_8x8/blue_slime_horned.png",
+      "category": "enm", "name": "slime", "act": "walk", "dir": "d", "frame": "01", "color": "c01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/64bm__ember_slime.png",
+      "category": "enm", "name": "slime", "act": "walk", "dir": "d", "frame": "01", "color": "c02",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/bat.png",
+      "category": "enm", "name": "bat", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/chest.png",
+      "category": "obj", "name": "chest", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/runic_key.png",
+      "category": "obj", "name": "key", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/blue_arched_door.png",
+      "category": "obj", "name": "door", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/castle_stairs.png",
+      "category": "obj", "name": "stairs", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/blue_stone_wall_tile.png",
+      "category": "bg", "name": "wall", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/64ba__cloudstone_floor_tile.png",
+      "category": "bg", "name": "floor", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+    {
+      "src": "rpg_8x8/individual_8x8/broken_moon_pillar.png",
+      "category": "bg", "name": "pillar", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[8, 8]]
+    },
+
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 6, "row": 0,
+      "category": "chr", "name": "knight", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 7, "row": 0,
+      "category": "chr", "name": "knight", "act": "walk", "dir": "d", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 18, "row": 0,
+      "category": "npc", "name": "mage", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 12, "row": 2,
+      "category": "enm", "name": "rat", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 14, "row": 6,
+      "category": "obj", "name": "chest", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 4, "row": 6,
+      "category": "obj", "name": "door", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 7, "row": 6,
+      "category": "obj", "name": "stairs", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+    {
+      "src": "urizen/urizen__2bit__free.png",
+      "tile_size": [12, 12], "margin": 1, "spacing": 1, "colorkey": [0, 0, 0],
+      "col": 0, "row": 4,
+      "category": "obj", "name": "potion", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[12, 12]]
+    },
+
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/down/frame_01.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/down/frame_04.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "d", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/up/frame_01.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "u", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/up/frame_04.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "u", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/left/frame_01.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "l", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/left/frame_04.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "l", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/right/frame_01.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "r", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/hero/walk/right/frame_04.png",
+      "category": "chr", "name": "hero", "act": "walk", "dir": "r", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/villager/idle/down/frame_01.png",
+      "category": "npc", "name": "villager", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "spritefoundry-topdown16-chars-starter-v0.1/chars/villager/idle/down/frame_03.png",
+      "category": "npc", "name": "villager", "act": "walk", "dir": "d", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f0.png",
+      "category": "enm", "name": "goblin", "act": "walk", "dir": "d", "frame": "01", "color": "c01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/goblin_run_anim_f2.png",
+      "category": "enm", "name": "goblin", "act": "walk", "dir": "d", "frame": "02", "color": "c01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/skelet_run_anim_f0.png",
+      "category": "enm", "name": "skelet", "act": "walk", "dir": "d", "frame": "01", "color": "c01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/skelet_run_anim_f2.png",
+      "category": "enm", "name": "skelet", "act": "walk", "dir": "d", "frame": "02", "color": "c01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/chest_full_open_anim_f0.png",
+      "category": "obj", "name": "chest", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "2D Pixel Dungeon Asset Pack/items and trap_animation/keys/keys_1_1.png",
+      "category": "obj", "name": "key", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/doors_leaf_closed.png",
+      "category": "obj", "name": "door", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/floor_ladder.png",
+      "category": "obj", "name": "stairs", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/wall_mid.png",
+      "category": "bg", "name": "wall", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/floor_1.png",
+      "category": "bg", "name": "floor", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/column.png",
+      "category": "bg", "name": "pillar", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[16, 16]]
+    },
+
+    {
+      "src": "Enemy_Animations_Set/enemies-skeleton1_movement.png",
+      "tile_size": [32, 32], "col": 0, "row": 0,
+      "category": "enm", "name": "skeleton", "act": "walk", "dir": "r", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "Enemy_Animations_Set/enemies-skeleton1_movement.png",
+      "tile_size": [32, 32], "col": 2, "row": 0,
+      "category": "enm", "name": "skeleton", "act": "walk", "dir": "r", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "Enemy_Animations_Set/enemies-skeleton1_take_damage.png",
+      "tile_size": [32, 32], "col": 2, "row": 0,
+      "category": "enm", "name": "skeleton", "act": "hit", "dir": "r", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "Enemy_Animations_Set/enemies-vampire_movement.png",
+      "tile_size": [32, 32], "col": 0, "row": 0,
+      "category": "enm", "name": "vampire", "act": "walk", "dir": "r", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "Enemy_Animations_Set/enemies-vampire_take_damage.png",
+      "tile_size": [32, 32], "col": 2, "row": 0,
+      "category": "enm", "name": "vampire", "act": "hit", "dir": "r", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "DarkMonsterPack/sprites/sprite1.png",
+      "category": "enm", "name": "shadow", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]]
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/big_demon_idle_anim_f0.png",
+      "category": "boss", "name": "demon", "act": "walk", "dir": "d", "frame": "01",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]], "fit": "nearest"
+    },
+    {
+      "src": "0x72_DungeonTilesetII_v1.7/frames/big_demon_idle_anim_f2.png",
+      "category": "boss", "name": "demon", "act": "walk", "dir": "d", "frame": "02",
+      "enforce_msx1_bg": true, "sizes": [[32, 32]], "fit": "nearest"
+    },
+    {
+      "src": "Hexany's Monster Menagerie/Tiles/Transparent/creature_001.png",
+      "category": "boss", "name": "behemoth", "act": "walk", "dir": "d", "frame": "01",
+      "sizes": [[32, 32]]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "db_root": "msx_gfx_db",
+  "theme": "dark_fantasy",
+  "tile_size": [10, 10],
+  "modes": ["mono", "msx1", "msx2"],
+  "entries": [
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/People.png",
+      "col": 0, "row": 2, "cols": 1, "rows": 1,
+      "category": "chr", "name": "knight", "act": "walk", "dir": "d", "frame": "01",
+      "tint_by_mode": { "msx1": 7, "msx2": 7 },
+      "mono_fg": 15,
+      "sizes": [[10, 10], [16, 16]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 6, "row": 0, "cols": 1, "rows": 1,
+      "category": "enm", "name": "slime", "act": "walk", "dir": "d", "frame": "01", "color": "c01",
+      "sizes": [[10, 10], [16, 16]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 7, "row": 0, "cols": 1, "rows": 1,
+      "category": "enm", "name": "slime", "act": "walk", "dir": "d", "frame": "02", "color": "c01",
+      "sizes": [[10, 10], [16, 16]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 6, "row": 0, "cols": 1, "rows": 1,
+      "category": "enm", "name": "slime", "act": "walk", "dir": "d", "frame": "01", "color": "c02",
+      "tint_by_mode": { "msx1": 8, "msx2": 8 },
+      "sizes": [[10, 10]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 4, "row": 7, "cols": 1, "rows": 1,
+      "category": "enm", "name": "imp", "act": "walk", "dir": "d", "frame": "01",
+      "sizes": [[10, 10]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 8, "row": 7, "cols": 1, "rows": 1,
+      "category": "enm", "name": "goblin", "act": "walk", "dir": "d", "frame": "01",
+      "sizes": [[10, 10]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Environment/Civilized.png",
+      "col": 6, "row": 4, "cols": 1, "rows": 1,
+      "category": "obj", "name": "door", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true,
+      "sizes": [[10, 10], [16, 16]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Environment/Civilized.png",
+      "col": 7, "row": 5, "cols": 1, "rows": 1,
+      "category": "bg", "name": "wall", "act": "idle", "dir": "n", "frame": "01",
+      "enforce_msx1_bg": true,
+      "sizes": [[10, 10], [16, 16]],
+      "fit": "nearest"
+    },
+    {
+      "src": "Bountiful-Bits-10x10/Colored/Characters/Creatures.png",
+      "col": 0, "row": 13, "cols": 3, "rows": 2,
+      "category": "boss", "name": "demon", "act": "walk", "dir": "d", "frame": "01",
+      "sizes": [[20, 20], [32, 32]],
+      "fit": "nearest"
+    }
+  ]
+}

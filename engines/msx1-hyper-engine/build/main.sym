@@ -1,0 +1,54 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    ___sdcc_call_hl                                                 ******** GX
+  7 __xinit__active_mod                                             00000001 R
+  7 __xinit__current_mode                                           00000000 R
+  2 _active_mod                                                     00000001 R
+    _backdrop_color                                                 ******** GX
+  2 _current_mode                                                   00000000 GR
+    _debug_cpu_meter                                                ******** GX
+    _g1_module                                                      ******** GX
+    _g2_module                                                      ******** GX
+    _g3_module                                                      ******** GX
+    _g4_module                                                      ******** GX
+    _input                                                          ******** GX
+    _input_init                                                     ******** GX
+    _input_update                                                   ******** GX
+    _launcher_module                                                ******** GX
+  0 _main                                                           00000051 GR
+    _psg_init                                                       ******** GX
+    _psg_play_sfx                                                   ******** GX
+    _psg_stop_bgm                                                   ******** GX
+  0 _switch_engine_mode                                             00000000 GR
+    _tile_pool_init                                                 ******** GX
+    _tile_pool_reset_frame                                          ******** GX
+    _vdp_clear_sprites                                              ******** GX
+    _vdp_init_screen2                                               ******** GX
+    _vdp_install_htimi                                              ******** GX
+    _vdp_set_border_color                                           ******** GX
+    _vdp_wait_vblank                                                ******** GX
+    _ws                                                         =   0000C900 G
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size       B1   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        3   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        3   flags    0
+   8 _CABS                                      size        0   flags    8
+

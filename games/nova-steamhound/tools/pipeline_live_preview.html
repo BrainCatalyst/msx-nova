@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>ROBO DOG - Steampunk Pipeline & Flywheel Live Simulator</title>
+<style>
+  body {
+    background: #111;
+    color: #eee;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin: 0;
+  }
+  h1 { margin-bottom: 8px; font-size: 20px; color: #fff; }
+  .desc { margin-bottom: 16px; font-size: 13px; color: #aaa; text-align: center; }
+  #screen-container {
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+    border: 3px solid #333;
+    border-radius: 6px;
+    background: #000;
+  }
+  canvas {
+    display: block;
+    image-rendering: pixelated;
+    width: 384px;
+    height: 384px;
+    cursor: pointer;
+  }
+  .controls {
+    margin-top: 16px;
+    display: flex;
+    gap: 12px;
+  }
+  button {
+    background: #252525;
+    color: #fff;
+    border: 1px solid #444;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  button:hover { background: #333; }
+  .btn-blue { border-color: #5555ED; color: #7D76FC; }
+  .btn-red { border-color: #FC5554; color: #FF7978; }
+  .btn-green { border-color: #21B03B; color: #74D07D; }
+  .status-panel {
+    margin-top: 16px;
+    display: flex;
+    gap: 16px;
+    background: #1a1a1a;
+    padding: 10px 20px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    font-family: monospace;
+    font-size: 14px;
+  }
+  .badge { padding: 2px 6px; border-radius: 3px; font-weight: bold; }
+  .badge.on { background: #21B03B; color: #000; }
+  .badge.off { background: #444; color: #888; }
+</style>
+</head>
+<body>
+
+<h1>⚙️ ROBO DOG 実機シミュレーター</h1>
+<div class="desc">画面上のバルブや下のボタンをクリックして、水・ガス・蒸気の流れを切り替えられます。<br>ボイラーが点火すると煙突から煙が吹き出し、蒸気機関の大型フライホイールが勢いよく回転します！</div>
+
+<div id="screen-container">
+  <canvas id="screen" width="192" height="192"></canvas>
+</div>
+
+<div class="controls">
+  <button class="btn-blue" onclick="toggleValve('blue')">💧 青バルブ（水リーク閉/開）</button>
+  <button class="btn-red" onclick="toggleValve('red')">🔥 赤バルブ（燃料ガス開/閉）</button>
+  <button class="btn-green" onclick="toggleValve('green')">💨 緑バルブ（蒸気本管開/閉）</button>
+</div>
+
+<div class="status-panel">
+  <div>WATER: <span id="st-wtr" class="badge off">LEAK</span></div>
+  <div>GAS: <span id="st-gas" class="badge off">OFF</span></div>
+  <div>BOILER: <span id="st-blr" class="badge off">OFF</span></div>
+  <div>ENGINE: <span id="st-eng" class="badge off">STOP</span></div>
+  <div>DOOR: <span id="st-dor" class="badge off">LOCKED</span></div>
+</div>
+
+<script>
+// Valve states:
+// blue: false = closed (no leak, water goes to boiler), true = open (leaking from nozzle!)
+let valveBlueClosed = false; 
+// red: true = open (gas flows to boiler)
+let valveRedOpen = false;
+// green: true = open (steam flows to engine)
+let valveGreenOpen = true;
+
+let tick = 0;
+let dogX = 24;
+
+const cvs = document.getElementById('screen');
+const ctx = cvs.getContext('2d');
+
+function toggleValve(color) {
+  if (color === 'blue') valveBlueClosed = !valveBlueClosed;
+  if (color === 'red') valveRedOpen = !valveRedOpen;
+  if (color === 'green') valveGreenOpen = !valveGreenOpen;
+  updateStatus();
+}
+
+cvs.addEventListener('click', (e) => {
+  const rect = cvs.getBoundingClientRect();
+  const x = (e.clientX - rect.left) * (192 / rect.width);
+  const y = (e.clientY - rect.top) * (192 / rect.height);
+  
+  // Blue valve at (3*16, 9*16) = (48, 144)
+  if (x >= 40 && x <= 64 && y >= 136 && y <= 160) toggleValve('blue');
+  // Red valve at (2*16, 6*16) = (32, 96)
+  else if (x >= 24 && x <= 48 && y >= 88 && y <= 112) toggleValve('red');
+  // Green valve at (6*16, 3*16) = (96, 48)
+  else if (x >= 88 && x <= 112 && y >= 40 && y <= 64) toggleValve('green');
+});
+
+function updateStatus() {
+  const waterOk = valveBlueClosed;
+  const gasOk = valveRedOpen;
+  const boilerOn = waterOk && gasOk;
+  const engineOn = boilerOn && valveGreenOpen;
+
+  const setBadge = (id, on, textOn, textOff) => {
+    const el = document.getElementById(id);
+    el.className = 'badge ' + (on ? 'on' : 'off');
+    el.innerText = on ? textOn : textOff;
+  };
+
+  setBadge('st-wtr', waterOk, 'SUPPLY ON', 'LEAKING');
+  setBadge('st-gas', gasOk, 'ON', 'OFF');
+  setBadge('st-blr', boilerOn, 'IGNITED 🔥', 'OFF');
+  setBadge('st-eng', engineOn, 'RUNNING ⚙️', 'STOP');
+  setBadge('st-dor', engineOn, 'OPEN ✨', 'LOCKED');
+}
+
+// MSX Palette
+const PAL = {
+  0: '#000000', 1: '#000000', 4: '#5455ED', 5: '#7D76FC', 6: '#D4524D', 7: '#42EBF5',
+  8: '#FC5554', 9: '#FF7978', 10: '#D4C154', 11: '#E6CE80', 12: '#21B03B', 14: '#CCCCCC', 15: '#FFFFFF'
+};
+
+function render() {
+  tick++;
+  dogX = (dogX + 0.5) % 150;
+
+  const waterOk = valveBlueClosed;
+  const gasOk = valveRedOpen;
+  const boilerOn = waterOk && gasOk;
+  const engineOn = boilerOn && valveGreenOpen;
+
+  ctx.fillStyle = '#000';
+  ctx.fillRect(0, 0, 192, 192);
+
+  // 1. Bottom Pipe (Water)
+  ctx.fillStyle = PAL[7];
+  ctx.fillRect(16, 178, 160, 4);
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(16, 177, 160, 1);
+
+  // 2. Lower Water Branch (Y=146)
+  ctx.fillStyle = PAL[7];
+  ctx.fillRect(16, 146, 112, 4);
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(16, 145, 112, 1);
+  // Riser at X=64
+  ctx.fillStyle = PAL[7];
+  ctx.fillRect(64, 48, 4, 98);
+
+  // Blue Valve at X=48, Y=146
+  ctx.fillStyle = valveBlueClosed ? PAL[4] : PAL[5];
+  ctx.beginPath(); ctx.arc(52, 148, 5, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(50, 140, 4, 3); // T-handle
+  ctx.fillRect(48, 140, 8, 1);
+
+  // Nozzle at X=128, Y=146
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(128, 144, 4, 8);
+  if (!valveBlueClosed) {
+    // Water Jet spraying!
+    const jf = (Math.floor(tick / 3) % 2);
+    ctx.fillStyle = PAL[7];
+    ctx.fillRect(134, 145 - jf, 10, 2);
+    ctx.fillRect(134, 148 + jf, 8, 2);
+    ctx.fillStyle = PAL[15];
+    ctx.fillRect(135, 147, 12, 2);
+  }
+
+  // U-Hump at X=96
+  ctx.fillStyle = PAL[7];
+  ctx.fillRect(96, 134, 16, 4);
+  ctx.fillRect(96, 134, 4, 12);
+  ctx.fillRect(108, 134, 4, 12);
+
+  // 3. Middle Yellow Gas Pipe (Y=98)
+  ctx.fillStyle = PAL[10];
+  ctx.fillRect(16, 98, 144, 4);
+  ctx.fillStyle = PAL[11];
+  ctx.fillRect(16, 97, 144, 1);
+  // Gas Riser at X=80
+  ctx.fillStyle = PAL[10];
+  ctx.fillRect(80, 48, 4, 50);
+
+  // Red Valve at X=32, Y=98
+  ctx.fillStyle = valveRedOpen ? PAL[8] : PAL[6];
+  ctx.beginPath(); ctx.arc(36, 100, 5, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(34, 92, 4, 3);
+  ctx.fillRect(32, 92, 8, 1);
+
+  // 4. Upper Steam Pipe (Y=50)
+  ctx.fillStyle = PAL[8];
+  ctx.fillRect(32, 50, 140, 4);
+  ctx.fillStyle = PAL[9];
+  ctx.fillRect(32, 49, 140, 1);
+
+  // Green Valve at X=96, Y=50
+  ctx.fillStyle = valveGreenOpen ? PAL[12] : '#1a5c27';
+  ctx.beginPath(); ctx.arc(100, 52, 5, 0, Math.PI*2); ctx.fill();
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(98, 44, 4, 3);
+  ctx.fillRect(96, 44, 8, 1);
+
+  // 5. Large Boiler (32x32 at X=48, Y=18)
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(48, 22, 32, 26); // Drum
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(52, 18, 24, 6); // Dome
+  // Water sight glass
+  ctx.fillStyle = PAL[7];
+  ctx.fillRect(50, 26, 4, 12);
+  // Firebox at bottom
+  if (boilerOn) {
+    // Glowing fire!
+    const flameCol = (Math.floor(tick / 4) % 2 === 0) ? PAL[8] : PAL[10];
+    ctx.fillStyle = flameCol;
+    ctx.fillRect(52, 38, 24, 7);
+    ctx.fillStyle = PAL[15];
+    ctx.fillRect(56, 40, 16, 3);
+  } else {
+    ctx.fillStyle = '#333';
+    ctx.fillRect(52, 38, 24, 7);
+  }
+  // Smokestack (煙突)
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(58, 8, 6, 10);
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(56, 8, 10, 2); // Rim
+
+  // Smoke billowing when Boiler is ON!
+  if (boilerOn) {
+    const sf = (Math.floor(tick / 6) % 2);
+    ctx.fillStyle = PAL[15];
+    if (sf === 0) {
+      ctx.beginPath(); ctx.arc(58, 4, 4, 0, Math.PI*2); ctx.fill();
+      ctx.beginPath(); ctx.arc(53, 2, 3, 0, Math.PI*2); ctx.fill();
+    } else {
+      ctx.beginPath(); ctx.arc(56, 3, 4, 0, Math.PI*2); ctx.fill();
+      ctx.beginPath(); ctx.arc(50, 1, 4, 0, Math.PI*2); ctx.fill();
+    }
+  }
+
+  // 6. Large Steam Engine (32x32 at X=112, Y=18)
+  // Cylinder (Red-Brown)
+  ctx.fillStyle = PAL[8];
+  ctx.fillRect(112, 28, 14, 16);
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(112, 26, 14, 2);
+  // Governor
+  ctx.fillStyle = PAL[15];
+  ctx.fillRect(118, 20, 2, 7);
+  ctx.fillStyle = PAL[11];
+  ctx.beginPath(); ctx.arc(116, 22, 2, 0, Math.PI*2); ctx.fill();
+  ctx.beginPath(); ctx.arc(122, 22, 2, 0, Math.PI*2); ctx.fill();
+  // Bedplate
+  ctx.fillStyle = PAL[14];
+  ctx.fillRect(110, 44, 34, 4);
+
+  // Large Flywheel (Radius 11 at 134, 32)
+  const fcx = 134, fcy = 32, fr = 11;
+  ctx.strokeStyle = PAL[14];
+  ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.arc(fcx, fcy, fr, 0, Math.PI*2); ctx.stroke();
+  ctx.fillStyle = PAL[8];
+  ctx.beginPath(); ctx.arc(fcx, fcy, 3, 0, Math.PI*2); ctx.fill();
+
+  // Spokes
+  let angle = 0;
+  if (engineOn) {
+    // Fast rotation when Engine is ON!
+    angle = (tick * 0.25) % Math.PI;
+  }
+  ctx.lineWidth = 1.5;
+  for (let i = 0; i < 4; i++) {
+    const a = angle + (i * Math.PI / 4);
+    ctx.strokeStyle = engineOn ? PAL[11] : PAL[14];
+    ctx.beginPath();
+    ctx.moveTo(fcx - Math.cos(a)*fr, fcy - Math.sin(a)*fr);
+    ctx.lineTo(fcx + Math.cos(a)*fr, fcy + Math.sin(a)*fr);
+    ctx.stroke();
+  }
+
+  // 7. Exit Door at X=160, Y=160
+  ctx.strokeStyle = PAL[14];
+  ctx.lineWidth = 2;
+  ctx.strokeRect(160, 160, 16, 22);
+  if (engineOn) {
+    // Raised open door
+    ctx.fillStyle = PAL[12];
+    ctx.fillRect(162, 162, 12, 4);
+    ctx.fillStyle = '#000';
+    ctx.fillRect(162, 166, 12, 16);
+  } else {
+    // Shutter closed
+    ctx.fillStyle = PAL[6];
+    for (let r = 162; r < 182; r += 3) {
+      ctx.fillRect(162, r, 12, 2);
+    }
+  }
+
+  // 8. ROBO DOG running
+  const dogY = 168;
+  ctx.fillStyle = PAL[15];
+  // Simple Robodog 16x10
+  ctx.fillRect(dogX + 4, dogY, 8, 7);
+  ctx.fillRect(dogX, dogY + 2, 4, 4);
+  // Wheels (toggle leg)
+  const wf = (Math.floor(tick / 2) % 2);
+  ctx.fillRect(dogX + 2, dogY + 7, 3, 2);
+  ctx.fillRect(dogX + 8, dogY + 7, 3, 2);
+
+  requestAnimationFrame(render);
+}
+
+updateStatus();
+render();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _FONT_8X8                                                       ******** GX
+    _VDP_CTRL                                                   =   00000099 
+    _VDP_DATA                                                   =   00000098 
+    _VDP_IND                                                    =   0000009B 
+    _VDP_PAL                                                    =   0000009A 
+    __divuchar                                                      ******** GX
+    __moduchar                                                      ******** GX
+  0 _bios_gtstck                                                    000005E3 R
+  0 _bios_gttrig                                                    000005E7 R
+  0 _bios_snsmat                                                    000005EB R
+  0 _input_stick                                                    000005EF GR
+  0 _input_trig_a                                                   000005FF GR
+  0 _input_trig_b                                                   00000614 GR
+  0 _vdp_draw_char                                                  00000383 GR
+  0 _vdp_draw_text                                                  00000552 GR
+  0 _vdp_draw_u8_2d                                                 0000058A GR
+  0 _vdp_hmmm                                                       00000189 GR
+  0 _vdp_hmmv                                                       0000012A GR
+  0 _vdp_init_screen5                                               00000036 GR
+  0 _vdp_line                                                       000001FA GR
+  1 _vdp_otir_cnt                                                   00000002 R
+  1 _vdp_otir_src                                                   00000000 R
+  0 _vdp_pset                                                       000000DB GR
+  0 _vdp_read_status                                                0000000C R
+  0 _vdp_rect_box                                                   000002C8 GR
+  0 _vdp_set_palette                                                00000064 GR
+  0 _vdp_set_vram_write                                             0000007E GR
+  0 _vdp_wait_cmd                                                   00000021 GR
+  0 _vdp_wait_vsync                                                 0000002A GR
+  0 _vdp_write_bytes                                                000000AF GR
+  0 _vdp_write_reg                                                  00000000 R
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      62B   flags    0
+   1 _DATA                                      size        3   flags    0
+   2 _INITIALIZED                               size        0   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        0   flags    0
+   8 _CABS                                      size        0   flags    8
+

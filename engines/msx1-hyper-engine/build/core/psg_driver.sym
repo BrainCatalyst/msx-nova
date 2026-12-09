@@ -1,0 +1,45 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+  0 _BGM_G1_A                                                       000005EE GR
+  0 _BGM_G1_B                                                       00000612 GR
+  0 _BGM_G1_C                                                       00000636 GR
+  0 _BGM_G2_A                                                       0000063C GR
+  0 _BGM_G3_A                                                       00000650 GR
+  0 _BGM_G4_A                                                       00000664 GR
+  0 _BGM_LAUNCHER_A                                                 000005DA GR
+  0 _PSG_ENV_TABLE                                                  0000010F R
+  0 _PSG_NOTE_PERIOD                                                00000097 R
+    _PSG_SEL                                                    =   000000A0 
+    _PSG_WR                                                     =   000000A1 
+    ___sdcc_enter_ix                                                ******** GX
+  0 _psg_init                                                       00000006 GR
+  0 _psg_play_bgm                                                   0000012F GR
+  0 _psg_play_sfx                                                   000001BA GR
+  0 _psg_step_bgm_channel                                           0000020A R
+  0 _psg_stop_bgm                                                   000001A0 GR
+  0 _psg_tick_60hz                                                  000003D3 GR
+    _psg_work                                                   =   0000C780 G
+  0 _psg_write_reg                                                  00000000 GR
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      678   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        0   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        0   flags    0
+   8 _CABS                                      size        0   flags    8
+

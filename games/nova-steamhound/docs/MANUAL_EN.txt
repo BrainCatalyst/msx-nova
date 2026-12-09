@@ -1,0 +1,61 @@
+========================================================================
+  STEAM HOUND - MSX1 Action Game Manual (MSXdev2026)
+========================================================================
+
+[1. OVERVIEW]
+STEAM HOUND is a 32KB Cartridge ROM action game for MSX1.
+Guide the steam-powered hound across 16 varied arenas! Collect all
+Fuel Drums (F) while trapping and crushing enemies with your Steam
+Breath and rolling Steam Balls.
+
+[2. SYSTEM REQUIREMENTS]
+- Machine : MSX1 or compatible (MSX2 / MSX2+ / MSX turbo R)
+- RAM     : 16KB or more (uses ~1.4KB RAM at 0xC000-0xC5AF)
+- Video   : TMS9918A SCREEN 2 (16KB VRAM)
+- Audio   : AY-3-8910 PSG (3-channel + Noise)
+- Media   : 32KB Cartridge ROM (steamhound.rom)
+
+[3. CONTROLS]
+Title Screen:
+  LEFT / RIGHT (Cursor or Joystick 1) : Select EASY or HARD
+  SPACE / Trigger A                   : Start Game
+
+In-Game:
+  LEFT / RIGHT (Cursor or Joystick 1) : Walk / Dash
+  SPACE / Trigger A                   : Jump (variable height)
+  Z / M / Trigger B                   : Fire Steam Breath
+  R                                   : Restart Current Stage
+
+[4. GAME MODES (16 STAGES EACH)]
+- EASY : Trapped enemies remain inside Steam Balls.
+         Water (W) 2x Steam Breath lasts for the entire stage.
+- HARD : Trapped enemies break free as fast Armored Cats!
+         Armored Cats deflect Steam Breath in HARD mode.
+         Water (W) 2x Steam Breath has a 15-second time limit.
+
+Clear all 16 stages to see the CONGRATULATIONS! ending.
+
+[5. ITEMS & SCORING]
+- Fuel Drum (F)   : +500 pts. Collect all Fuel Drums to clear the stage!
+- Water Bottle (W): +500 pts. Doubles Steam Breath range (2 -> 4 cells).
+- Steam Ball Chain: Kick a trapped enemy to roll and crush other
+                    enemies in a chain!
+                      1st enemy  :   500 pts (2x)
+                      2nd enemy  : 1,000 pts (4x)
+                      3rd enemy  : 2,000 pts (8x)
+                      4th+ enemy : 4,000 pts (16x)
+- Stage Clear     : +1,000 pts + (Remaining Time x 10) + Item Bonus
+
+[6. 1UP BONUSES (Max 7 Lives)]
+- Score 1UP    : Earn 8,000+ points within a single stage.
+- Pacifist 1UP : Clear a stage by collecting all Fuel Drums without
+                 defeating or trapping any enemy!
+
+[7. STAGE TIMER]
+- 10s left (HURRY!) : Enemies speed up (Tier 1) & BGM changes.
+-  5s left          : Enemies speed up further (Tier 2).
+-  0s left          : Time up — lose 1 life.
+
+[8. CREDITS]
+(C) 2025-2026 MSX-MAGAZINE.COM / TAK.H.
+========================================================================

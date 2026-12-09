@@ -1,0 +1,25 @@
+To: info@msxdev.org
+Subject: [MSXdev26 Entry] ADVENTURES OF NOVA: ARCADIA RUINS
+
+Hello MSXdev26 Team,
+
+Please find attached our entry for MSXdev26.
+
+- Project / Game Name: ADVENTURES OF NOVA: ARCADIA RUINS
+- Target Hardware / RAM: Bare MSX1 (16KB RAM minimum, no hardware extensions)
+- Media / ROM Size: 32KB Cartridge ROM (arcadia.rom, 32,768 bytes)
+- Video / Audio: TMS9918A SCREEN 2 / Internal AY-3-8910 PSG (3ch BGM + SFX)
+- Genre: Asymmetric Tactical Puzzle / Turn-Based Strategy (12 Curated Stages x EASY & HARD Modes)
+- Author / Group: TAK.H / MSX-MAGAZINE.com
+- Contact Email: <YOUR_EMAIL_ADDRESS>
+- Exclusivity & Originality: Original unpublished MSX1 game created for MSXdev26; will remain exclusive to MSXdev during the contest period.
+
+Attached / Included in arcadia_ruins_msxdev2026.zip:
+- arcadia.rom (32KB MSX1 ROM)
+- README.txt (English instructions & controls)
+- MANUAL_EN.pdf (1-page Illustrated English Quick-Reference Manual)
+- STRATEGY_GUIDE_EN.pdf (2-page MSX-MAGAZINE.com Feature & 12-Stage Strategy Guide)
+- screenshots/01_title.png, screenshots/02_gameplay_stage01.png
+
+Best regards,
+TAK.H / MSX-MAGAZINE.com

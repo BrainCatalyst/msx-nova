@@ -1,0 +1,4520 @@
+[
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "bg_floor_idle_n_01.png",
+    "stem": "bg_floor_idle_n_01",
+    "category": "bg",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/bg_floor_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/bg_floor_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/bg_floor_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.797,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "bg_pillar_idle_n_01.png",
+    "stem": "bg_pillar_idle_n_01",
+    "category": "bg",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/bg_pillar_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          5,
+          14
+        ],
+        "used_opaque_colors": [
+          5,
+          14
+        ],
+        "msx1_bg_violations": 5,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/bg_pillar_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          5
+        ],
+        "used_opaque_colors": [
+          5
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/bg_pillar_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "bg_wall_idle_n_01.png",
+    "stem": "bg_wall_idle_n_01",
+    "category": "bg",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/bg_wall_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          4,
+          5
+        ],
+        "used_opaque_colors": [
+          4,
+          5
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/bg_wall_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          4,
+          5
+        ],
+        "used_opaque_colors": [
+          4,
+          5
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/bg_wall_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.25,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "enm_bat_walk_d_01.png",
+    "stem": "enm_bat_walk_d_01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/enm_bat_walk_d_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          1,
+          8
+        ],
+        "used_opaque_colors": [
+          1,
+          8
+        ],
+        "msx1_bg_violations": 2,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/enm_bat_walk_d_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          1,
+          8
+        ],
+        "used_opaque_colors": [
+          1,
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/enm_bat_walk_d_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.203,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "enm_slime_walk_d_01_c01.png",
+    "stem": "enm_slime_walk_d_01_c01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/enm_slime_walk_d_01_c01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.656,
+        "used_colors": [
+          0,
+          1,
+          4,
+          5,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          5,
+          15
+        ],
+        "msx1_bg_violations": 2,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/enm_slime_walk_d_01_c01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.656,
+        "used_colors": [
+          0,
+          1,
+          4,
+          5,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          5,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/enm_slime_walk_d_01_c01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.625,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "enm_slime_walk_d_01_c02.png",
+    "stem": "enm_slime_walk_d_01_c02",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/enm_slime_walk_d_01_c02.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.531,
+        "used_colors": [
+          0,
+          1,
+          8,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          8,
+          11
+        ],
+        "msx1_bg_violations": 4,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/enm_slime_walk_d_01_c02.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.531,
+        "used_colors": [
+          0,
+          1,
+          8,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          8,
+          11
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/enm_slime_walk_d_01_c02.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.469,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "obj_chest_idle_n_01.png",
+    "stem": "obj_chest_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/obj_chest_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.938,
+        "used_colors": [
+          0,
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        "msx1_bg_violations": 2,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/obj_chest_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.938,
+        "used_colors": [
+          0,
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/obj_chest_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "obj_door_idle_n_01.png",
+    "stem": "obj_door_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/obj_door_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.75,
+        "used_colors": [
+          0,
+          1,
+          4,
+          5,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          5,
+          11
+        ],
+        "msx1_bg_violations": 5,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/obj_door_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.75,
+        "used_colors": [
+          0,
+          1,
+          5
+        ],
+        "used_opaque_colors": [
+          1,
+          5
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/obj_door_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "obj_key_idle_n_01.png",
+    "stem": "obj_key_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/obj_key_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.297,
+        "used_colors": [
+          0,
+          4,
+          10,
+          11,
+          13,
+          15
+        ],
+        "used_opaque_colors": [
+          4,
+          10,
+          11,
+          13,
+          15
+        ],
+        "msx1_bg_violations": 5,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/obj_key_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.297,
+        "used_colors": [
+          0,
+          10,
+          11,
+          13
+        ],
+        "used_opaque_colors": [
+          10,
+          11,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/obj_key_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.297,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "08x08",
+    "filename": "obj_stairs_idle_n_01.png",
+    "stem": "obj_stairs_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/08x08/obj_stairs_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          12,
+          14
+        ],
+        "used_opaque_colors": [
+          12,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/08x08/obj_stairs_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          12,
+          14
+        ],
+        "used_opaque_colors": [
+          12,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/08x08/obj_stairs_idle_n_01.png",
+        "width": 8,
+        "height": 8,
+        "fill_ratio": 0.438,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 8,
+        "msx2_bytes": 32,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "bg_wall_idle_n_01.png",
+    "stem": "bg_wall_idle_n_01",
+    "category": "bg",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/bg_wall_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/bg_wall_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/bg_wall_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "chr_knight_walk_d_01.png",
+    "stem": "chr_knight_walk_d_01",
+    "category": "chr",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/chr_knight_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.31,
+        "used_colors": [
+          0,
+          7
+        ],
+        "used_opaque_colors": [
+          7
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/chr_knight_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.31,
+        "used_colors": [
+          0,
+          7
+        ],
+        "used_opaque_colors": [
+          7
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/chr_knight_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.31,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "enm_goblin_walk_d_01.png",
+    "stem": "enm_goblin_walk_d_01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/enm_goblin_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.32,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/enm_goblin_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.32,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/enm_goblin_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.32,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "enm_imp_walk_d_01.png",
+    "stem": "enm_imp_walk_d_01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/enm_imp_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/enm_imp_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/enm_imp_walk_d_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "enm_slime_walk_d_01_c01.png",
+    "stem": "enm_slime_walk_d_01_c01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/enm_slime_walk_d_01_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/enm_slime_walk_d_01_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/enm_slime_walk_d_01_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "enm_slime_walk_d_01_c02.png",
+    "stem": "enm_slime_walk_d_01_c02",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/enm_slime_walk_d_01_c02.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/enm_slime_walk_d_01_c02.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/enm_slime_walk_d_01_c02.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.42,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "enm_slime_walk_d_02_c01.png",
+    "stem": "enm_slime_walk_d_02_c01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/enm_slime_walk_d_02_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/enm_slime_walk_d_02_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/enm_slime_walk_d_02_c01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.29,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "10x10",
+    "filename": "obj_door_idle_n_01.png",
+    "stem": "obj_door_idle_n_01",
+    "category": "obj",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/10x10/obj_door_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.6,
+        "used_colors": [
+          0,
+          10
+        ],
+        "used_opaque_colors": [
+          10
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/10x10/obj_door_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.6,
+        "used_colors": [
+          0,
+          10
+        ],
+        "used_opaque_colors": [
+          10
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/10x10/obj_door_idle_n_01.png",
+        "width": 10,
+        "height": 10,
+        "fill_ratio": 0.6,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 20,
+        "msx2_bytes": 50,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "chr_knight_walk_d_01.png",
+    "stem": "chr_knight_walk_d_01",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/chr_knight_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          6,
+          14
+        ],
+        "used_opaque_colors": [
+          6,
+          14
+        ],
+        "msx1_bg_violations": 5,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/chr_knight_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          6,
+          14
+        ],
+        "used_opaque_colors": [
+          6,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/chr_knight_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "chr_knight_walk_d_02.png",
+    "stem": "chr_knight_walk_d_02",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/chr_knight_walk_d_02.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          6,
+          14
+        ],
+        "used_opaque_colors": [
+          6,
+          14
+        ],
+        "msx1_bg_violations": 3,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/chr_knight_walk_d_02.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          6,
+          14
+        ],
+        "used_opaque_colors": [
+          6,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/chr_knight_walk_d_02.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.229,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "enm_rat_walk_d_01.png",
+    "stem": "enm_rat_walk_d_01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/enm_rat_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.257,
+        "used_colors": [
+          0,
+          6,
+          13
+        ],
+        "used_opaque_colors": [
+          6,
+          13
+        ],
+        "msx1_bg_violations": 1,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/enm_rat_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.257,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/enm_rat_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.257,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "npc_mage_walk_d_01.png",
+    "stem": "npc_mage_walk_d_01",
+    "category": "npc",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/npc_mage_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.306,
+        "used_colors": [
+          0,
+          14
+        ],
+        "used_opaque_colors": [
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/npc_mage_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.306,
+        "used_colors": [
+          0,
+          14
+        ],
+        "used_opaque_colors": [
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/npc_mage_walk_d_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.306,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "obj_chest_idle_n_01.png",
+    "stem": "obj_chest_idle_n_01",
+    "category": "obj",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/obj_chest_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.528,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/obj_chest_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.528,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/obj_chest_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.528,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "obj_door_idle_n_01.png",
+    "stem": "obj_door_idle_n_01",
+    "category": "obj",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/obj_door_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.583,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/obj_door_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.583,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/obj_door_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.583,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "obj_potion_idle_n_01.png",
+    "stem": "obj_potion_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/obj_potion_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.222,
+        "used_colors": [
+          0,
+          6,
+          7
+        ],
+        "used_opaque_colors": [
+          6,
+          7
+        ],
+        "msx1_bg_violations": 2,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/obj_potion_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.222,
+        "used_colors": [
+          0,
+          6,
+          7
+        ],
+        "used_opaque_colors": [
+          6,
+          7
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/obj_potion_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.222,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "12x12",
+    "filename": "obj_stairs_idle_n_01.png",
+    "stem": "obj_stairs_idle_n_01",
+    "category": "obj",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/12x12/obj_stairs_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.451,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/12x12/obj_stairs_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.451,
+        "used_colors": [
+          0,
+          6
+        ],
+        "used_opaque_colors": [
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/12x12/obj_stairs_idle_n_01.png",
+        "width": 12,
+        "height": 12,
+        "fill_ratio": 0.451,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 24,
+        "msx2_bytes": 72,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "bg_floor_idle_n_01.png",
+    "stem": "bg_floor_idle_n_01",
+    "category": "bg",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/bg_floor_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/bg_floor_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/bg_floor_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.086,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "bg_pillar_idle_n_01.png",
+    "stem": "bg_pillar_idle_n_01",
+    "category": "bg",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/bg_pillar_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10,
+          14
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10,
+          14
+        ],
+        "msx1_bg_violations": 8,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/bg_pillar_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.527,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/bg_pillar_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.426,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "bg_wall_idle_n_01.png",
+    "stem": "bg_wall_idle_n_01",
+    "category": "bg",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/bg_wall_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/bg_wall_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/bg_wall_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.207,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_d_01.png",
+    "stem": "chr_hero_walk_d_01",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 7色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 23,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.527,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 7色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.32,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_d_02.png",
+    "stem": "chr_hero_walk_d_02",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 7色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 23,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.527,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 7色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.324,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_l_01.png",
+    "stem": "chr_hero_walk_l_01",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_l_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.484,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 22,
+        "msx1_spr_layers": 6,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_l_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.484,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_l_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.293,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_l_02.png",
+    "stem": "chr_hero_walk_l_02",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_l_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.441,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "msx1_bg_violations": 22,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_l_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.441,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_l_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.273,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_r_01.png",
+    "stem": "chr_hero_walk_r_01",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_r_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.484,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 22,
+        "msx1_spr_layers": 6,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_r_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.484,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_r_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.293,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_r_02.png",
+    "stem": "chr_hero_walk_r_02",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_r_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.441,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "msx1_bg_violations": 22,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_r_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.441,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          11,
+          12
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_r_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.273,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_u_01.png",
+    "stem": "chr_hero_walk_u_01",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_u_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 21,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_u_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_u_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.293,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_hero_walk_u_02.png",
+    "stem": "chr_hero_walk_u_02",
+    "category": "chr",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_hero_walk_u_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          10,
+          11,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 21,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_hero_walk_u_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.52,
+        "used_colors": [
+          0,
+          1,
+          4,
+          6,
+          12,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          4,
+          6,
+          12,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_hero_walk_u_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.297,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "chr_knight_walk_d_01.png",
+    "stem": "chr_knight_walk_d_01",
+    "category": "chr",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/chr_knight_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.332,
+        "used_colors": [
+          0,
+          7
+        ],
+        "used_opaque_colors": [
+          7
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/chr_knight_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.332,
+        "used_colors": [
+          0,
+          7
+        ],
+        "used_opaque_colors": [
+          7
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/chr_knight_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.332,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_goblin_walk_d_01_c01.png",
+    "stem": "enm_goblin_walk_d_01_c01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_goblin_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.328,
+        "used_colors": [
+          0,
+          1,
+          12,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          12,
+          15
+        ],
+        "msx1_bg_violations": 12,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_goblin_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.328,
+        "used_colors": [
+          0,
+          1,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          12
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_goblin_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.305,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_goblin_walk_d_02_c01.png",
+    "stem": "enm_goblin_walk_d_02_c01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_goblin_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.344,
+        "used_colors": [
+          0,
+          1,
+          12,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          12,
+          15
+        ],
+        "msx1_bg_violations": 12,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_goblin_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.344,
+        "used_colors": [
+          0,
+          1,
+          12
+        ],
+        "used_opaque_colors": [
+          1,
+          12
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_goblin_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.32,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_skelet_walk_d_01_c01.png",
+    "stem": "enm_skelet_walk_d_01_c01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_skelet_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.465,
+        "used_colors": [
+          0,
+          1,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 23,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_skelet_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.465,
+        "used_colors": [
+          0,
+          1,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_skelet_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.238,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_skelet_walk_d_02_c01.png",
+    "stem": "enm_skelet_walk_d_02_c01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_skelet_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.461,
+        "used_colors": [
+          0,
+          1,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 23,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_skelet_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.461,
+        "used_colors": [
+          0,
+          1,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_skelet_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.234,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_slime_walk_d_01_c01.png",
+    "stem": "enm_slime_walk_d_01_c01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_slime_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.43,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_slime_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.43,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_slime_walk_d_01_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.43,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "enm_slime_walk_d_02_c01.png",
+    "stem": "enm_slime_walk_d_02_c01",
+    "category": "enm",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/enm_slime_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/enm_slime_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          3
+        ],
+        "used_opaque_colors": [
+          3
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/enm_slime_walk_d_02_c01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "npc_villager_walk_d_01.png",
+    "stem": "npc_villager_walk_d_01",
+    "category": "npc",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/npc_villager_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.586,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "msx1_bg_violations": 26,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/npc_villager_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.586,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10,
+          11,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10,
+          11,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/npc_villager_walk_d_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.391,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "npc_villager_walk_d_02.png",
+    "stem": "npc_villager_walk_d_02",
+    "category": "npc",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/npc_villager_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.547,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10,
+          11,
+          12,
+          13,
+          15
+        ],
+        "msx1_bg_violations": 24,
+        "msx1_spr_layers": 7,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/npc_villager_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.547,
+        "used_colors": [
+          0,
+          1,
+          6,
+          10,
+          11,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          10,
+          11,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/npc_villager_walk_d_02.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.363,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "obj_chest_idle_n_01.png",
+    "stem": "obj_chest_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/obj_chest_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.828,
+        "used_colors": [
+          0,
+          1,
+          6,
+          9,
+          10
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          9,
+          10
+        ],
+        "msx1_bg_violations": 12,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/obj_chest_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.828,
+        "used_colors": [
+          0,
+          1,
+          6,
+          9,
+          10
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          9,
+          10
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/obj_chest_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.391,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "obj_door_idle_n_01.png",
+    "stem": "obj_door_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 5色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/obj_door_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.992,
+        "used_colors": [
+          0,
+          1,
+          6,
+          7,
+          10,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          7,
+          10,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 11,
+        "msx1_spr_layers": 6,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/obj_door_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6,
+          7,
+          10,
+          14
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          7,
+          10,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 5色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/obj_door_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.914,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "obj_key_idle_n_01.png",
+    "stem": "obj_key_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/obj_key_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.219,
+        "used_colors": [
+          0,
+          1,
+          10,
+          11,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          10,
+          11,
+          15
+        ],
+        "msx1_bg_violations": 10,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/obj_key_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.219,
+        "used_colors": [
+          0,
+          1,
+          10
+        ],
+        "used_opaque_colors": [
+          1,
+          10
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/obj_key_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.09,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "16x16",
+    "filename": "obj_stairs_idle_n_01.png",
+    "stem": "obj_stairs_idle_n_01",
+    "category": "obj",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/16x16/obj_stairs_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/16x16/obj_stairs_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 1.0,
+        "used_colors": [
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/16x16/obj_stairs_idle_n_01.png",
+        "width": 16,
+        "height": 16,
+        "fill_ratio": 0.293,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 32,
+        "msx2_bytes": 128,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "20x20",
+    "filename": "boss_demon_walk_d_01.png",
+    "stem": "boss_demon_walk_d_01",
+    "category": "boss",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/20x20/boss_demon_walk_d_01.png",
+        "width": 20,
+        "height": 20,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 60,
+        "msx2_bytes": 200,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/20x20/boss_demon_walk_d_01.png",
+        "width": 20,
+        "height": 20,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          8
+        ],
+        "used_opaque_colors": [
+          8
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 60,
+        "msx2_bytes": 200,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/20x20/boss_demon_walk_d_01.png",
+        "width": 20,
+        "height": 20,
+        "fill_ratio": 0.285,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 60,
+        "msx2_bytes": 200,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "boss_behemoth_walk_d_01.png",
+    "stem": "boss_behemoth_walk_d_01",
+    "category": "boss",
+    "status": "ok",
+    "flags": [],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/boss_behemoth_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.301,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/boss_behemoth_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.301,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/boss_behemoth_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.301,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "boss_demon_walk_d_01.png",
+    "stem": "boss_demon_walk_d_01",
+    "category": "boss",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/boss_demon_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.396,
+        "used_colors": [
+          0,
+          1,
+          6,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          15
+        ],
+        "msx1_bg_violations": 8,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/boss_demon_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.396,
+        "used_colors": [
+          0,
+          1,
+          6,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/boss_demon_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.177,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "boss_demon_walk_d_02.png",
+    "stem": "boss_demon_walk_d_02",
+    "category": "boss",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/boss_demon_walk_d_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.379,
+        "used_colors": [
+          0,
+          1,
+          6,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          15
+        ],
+        "msx1_bg_violations": 3,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/boss_demon_walk_d_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.38,
+        "used_colors": [
+          0,
+          1,
+          6,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/boss_demon_walk_d_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.146,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_shadow_walk_d_01.png",
+    "stem": "enm_shadow_walk_d_01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 2色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_shadow_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.262,
+        "used_colors": [
+          0,
+          1,
+          6,
+          8,
+          11
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          8,
+          11
+        ],
+        "msx1_bg_violations": 8,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_shadow_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.264,
+        "used_colors": [
+          0,
+          1,
+          6
+        ],
+        "used_opaque_colors": [
+          1,
+          6
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 2,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 2色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_shadow_walk_d_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.246,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_skeleton_hit_r_01.png",
+    "stem": "enm_skeleton_hit_r_01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_skeleton_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.149,
+        "used_colors": [
+          0,
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 18,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_skeleton_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.153,
+        "used_colors": [
+          0,
+          1,
+          6,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_skeleton_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.102,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_skeleton_walk_r_01.png",
+    "stem": "enm_skeleton_walk_r_01",
+    "category": "enm",
+    "status": "warn",
+    "flags": [
+      "MSX1 SPR 3色重ね",
+      "MONOドット消失疑い (4%点灯)"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_skeleton_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.108,
+        "used_colors": [
+          0,
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 21,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_skeleton_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.109,
+        "used_colors": [
+          0,
+          1,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_skeleton_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.04,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MONOドット消失疑い (4%点灯)"
+        ]
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_skeleton_walk_r_02.png",
+    "stem": "enm_skeleton_walk_r_02",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_skeleton_walk_r_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.148,
+        "used_colors": [
+          0,
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          13,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 25,
+        "msx1_spr_layers": 5,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_skeleton_walk_r_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.15,
+        "used_colors": [
+          0,
+          1,
+          6,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_skeleton_walk_r_02.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.057,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_vampire_hit_r_01.png",
+    "stem": "enm_vampire_hit_r_01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 3色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_vampire_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.17,
+        "used_colors": [
+          0,
+          1,
+          6,
+          11,
+          13,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          11,
+          13,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 23,
+        "msx1_spr_layers": 6,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_vampire_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.171,
+        "used_colors": [
+          0,
+          1,
+          6,
+          13
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          13
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 3,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 3色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_vampire_hit_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.1,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  },
+  {
+    "theme": "dark_fantasy",
+    "size": "32x32",
+    "filename": "enm_vampire_walk_r_01.png",
+    "stem": "enm_vampire_walk_r_01",
+    "category": "enm",
+    "status": "notice",
+    "flags": [
+      "MSX1 SPR 4色重ね"
+    ],
+    "modes": {
+      "msx2": {
+        "path": "msx_gfx_db/dark_fantasy/msx2/32x32/enm_vampire_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.164,
+        "used_colors": [
+          0,
+          1,
+          6,
+          11,
+          13,
+          14,
+          15
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          11,
+          13,
+          14,
+          15
+        ],
+        "msx1_bg_violations": 29,
+        "msx1_spr_layers": 6,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      },
+      "msx1": {
+        "path": "msx_gfx_db/dark_fantasy/msx1/32x32/enm_vampire_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.167,
+        "used_colors": [
+          0,
+          1,
+          6,
+          13,
+          14
+        ],
+        "used_opaque_colors": [
+          1,
+          6,
+          13,
+          14
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 4,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": [
+          "MSX1 SPR 4色重ね"
+        ]
+      },
+      "mono": {
+        "path": "msx_gfx_db/dark_fantasy/mono/32x32/enm_vampire_walk_r_01.png",
+        "width": 32,
+        "height": 32,
+        "fill_ratio": 0.098,
+        "used_colors": [
+          0,
+          15
+        ],
+        "used_opaque_colors": [
+          15
+        ],
+        "msx1_bg_violations": 0,
+        "msx1_spr_layers": 1,
+        "mono_bytes": 128,
+        "msx2_bytes": 512,
+        "qa_flags": []
+      }
+    }
+  }
+]

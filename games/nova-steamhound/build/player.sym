@@ -1,0 +1,57 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    ___sdcc_enter_ix                                                ******** GX
+  7 __xinit__s_anim_tick                                            00000003 R
+  7 __xinit__s_brake_timer                                          00000004 R
+  7 __xinit__s_is_moving                                            00000005 R
+  7 __xinit__s_prev_down                                            00000000 R
+  7 __xinit__s_prev_trig_a                                          00000001 R
+  7 __xinit__s_prev_trig_b                                          00000002 R
+    _g_ctx                                                          ******** GX
+    _map_clear_breath                                               ******** GX
+    _map_is_solid                                                   ******** GX
+    _map_is_wall                                                    ******** GX
+    _map_redraw_cell                                                ******** GX
+    _msx_get_stick                                                  ******** GX
+    _msx_get_trigger                                                ******** GX
+    _msx_snsmat                                                     ******** GX
+  0 _player_render_sprites                                          00000964 GR
+  0 _player_update_horizontal_push                                  0000077B GR
+  0 _player_update_input_wire                                       00000050 GR
+  1 _player_update_input_wire_s_prev_breath_10003_69                00000001 R
+  1 _player_update_input_wire_s_prev_jump_10002_68                  00000000 R
+  0 _player_update_vertical_gravity                                 000004AB GR
+  0 _read_stick                                                     00000000 R
+  0 _read_trigger_a                                                 00000015 R
+  0 _read_trigger_b                                                 00000032 R
+  2 _s_anim_tick                                                    00000003 R
+  2 _s_brake_timer                                                  00000004 R
+  2 _s_is_moving                                                    00000005 R
+  2 _s_prev_down                                                    00000000 R
+  2 _s_prev_trig_a                                                  00000001 R
+  2 _s_prev_trig_b                                                  00000002 R
+    _sound_play_se                                                  ******** GX
+    _ui_update_status                                               ******** GX
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      BC8   flags    0
+   1 _DATA                                      size        2   flags    0
+   2 _INITIALIZED                               size        6   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        8   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        6   flags    0
+   8 _CABS                                      size        0   flags    8
+

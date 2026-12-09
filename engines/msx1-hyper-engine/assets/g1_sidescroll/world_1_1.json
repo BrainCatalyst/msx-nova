@@ -1,0 +1,271 @@
+{
+  "length_tiles": 212,
+  "underground_tiles": 16,
+  "goal_x": 198,
+  "castle_x": 204,
+  "pipes": [
+    {
+      "x": 28,
+      "h": 2,
+      "warp": false
+    },
+    {
+      "x": 38,
+      "h": 3,
+      "warp": false
+    },
+    {
+      "x": 46,
+      "h": 4,
+      "warp": false
+    },
+    {
+      "x": 57,
+      "h": 4,
+      "warp": true
+    },
+    {
+      "x": 163,
+      "h": 2,
+      "exit": true
+    },
+    {
+      "x": 179,
+      "h": 2,
+      "warp": false
+    }
+  ],
+  "gaps": [
+    [
+      69,
+      70
+    ],
+    [
+      86,
+      88
+    ],
+    [
+      153,
+      154
+    ]
+  ],
+  "blocks": [
+    {
+      "x": 16,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 20,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 21,
+      "y": 9,
+      "type": "q_power"
+    },
+    {
+      "x": 22,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 23,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 24,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 22,
+      "y": 5,
+      "type": "q_coin"
+    },
+    {
+      "x": 64,
+      "y": 8,
+      "type": "hidden_1up"
+    },
+    {
+      "x": 77,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 78,
+      "y": 9,
+      "type": "q_power"
+    },
+    {
+      "x": 79,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 80,
+      "y": 5,
+      "type": "brick"
+    },
+    {
+      "x": 91,
+      "y": 5,
+      "type": "brick"
+    },
+    {
+      "x": 94,
+      "y": 9,
+      "type": "brick_10coin"
+    },
+    {
+      "x": 100,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 101,
+      "y": 9,
+      "type": "brick_star"
+    },
+    {
+      "x": 106,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 109,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 109,
+      "y": 5,
+      "type": "q_power"
+    },
+    {
+      "x": 112,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 129,
+      "y": 5,
+      "type": "q_coin"
+    },
+    {
+      "x": 130,
+      "y": 5,
+      "type": "q_coin"
+    },
+    {
+      "x": 168,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 169,
+      "y": 9,
+      "type": "brick"
+    },
+    {
+      "x": 170,
+      "y": 9,
+      "type": "q_coin"
+    },
+    {
+      "x": 171,
+      "y": 9,
+      "type": "brick"
+    }
+  ],
+  "enemies": [
+    {
+      "x": 22,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 40,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 51,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 52,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 80,
+      "y": 5,
+      "type": "goomba"
+    },
+    {
+      "x": 82,
+      "y": 5,
+      "type": "goomba"
+    },
+    {
+      "x": 97,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 98,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 107,
+      "y": 13,
+      "type": "koopa"
+    },
+    {
+      "x": 114,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 115,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 124,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 125,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 128,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 129,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 174,
+      "y": 13,
+      "type": "goomba"
+    },
+    {
+      "x": 175,
+      "y": 13,
+      "type": "goomba"
+    }
+  ]
+}

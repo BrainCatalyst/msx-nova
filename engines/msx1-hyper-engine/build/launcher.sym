@@ -1,0 +1,71 @@
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 1
+Hexadecimal [32-Bits]
+
+Symbol Table
+
+    .__.$$$.                                                    =   00002710 L
+    .__.ABS.                                                    =   00000000 G
+    .__.CPU.                                                    =   00000000 L
+    .__.H$L.                                                    =   00000000 L
+    _BGM_LAUNCHER_A                                                 ******** GX
+    ___sdcc_enter_ix                                                ******** GX
+  0 ___str_0                                                        000000BD R
+  0 ___str_1                                                        000000DC R
+  0 ___str_10                                                       000001AA R
+  0 ___str_11                                                       000001C4 R
+  0 ___str_12                                                       000001DE R
+  0 ___str_13                                                       000001F8 R
+  0 ___str_14                                                       00000212 R
+  0 ___str_15                                                       0000022C R
+  0 ___str_16                                                       00000246 R
+  0 ___str_17                                                       000002A5 R
+  0 ___str_18                                                       000002C5 R
+  0 ___str_2                                                        000000FB R
+  0 ___str_3                                                        0000011B R
+  0 ___str_4                                                        00000139 R
+  0 ___str_5                                                        00000156 R
+  0 ___str_6                                                        00000171 R
+  0 ___str_7                                                        0000018A R
+  0 ___str_8                                                        000001A6 R
+  0 ___str_9                                                        000001A8 R
+  7 __xinit__menu_cursor                                            00000000 R
+    _air_control_mode                                               ******** GX
+    _backdrop_color                                                 ******** GX
+    _debug_cpu_meter                                                ******** GX
+    _frame_cnt                                                      ******** GX
+    _input                                                          ******** GX
+  0 _launcher_draw                                                  000003DE R
+  0 _launcher_draw_menu                                             00000000 R
+  0 _launcher_draw_menu_tags_10000_33                               000000B5 R
+  0 _launcher_draw_menu_titles_10000_33                             000000AD R
+  0 _launcher_init                                                  00000265 R
+  0 _launcher_module                                                00000402 GR
+  0 _launcher_update                                                000002E1 R
+  2 _menu_cursor                                                    00000000 R
+    _psg_play_bgm                                                   ******** GX
+    _psg_play_sfx                                                   ******** GX
+    _scroll_step_shift                                              ******** GX
+    _switch_engine_mode                                             ******** GX
+    _vdp_clear_pnt                                                  ******** GX
+    _vdp_clear_sprites                                              ******** GX
+    _vdp_load_hud_font                                              ******** GX
+    _vdp_print_hud                                                  ******** GX
+    _vdp_set_sprite                                                 ******** GX
+    _vdp_write_reg                                                  ******** GX
+
+
+ASxxxx Assembler V05.50.4+NoICE+SDCCmods-WIP-R14  (Zilog Z80 / Hitachi HD64180 / ZX-Next / eZ80 / R800)                               Page 2
+Hexadecimal [32-Bits]
+
+Area Table
+
+   0 _CODE                                      size      408   flags    0
+   1 _DATA                                      size        0   flags    0
+   2 _INITIALIZED                               size        1   flags    0
+   3 _DABS                                      size        0   flags    8
+   4 _HOME                                      size        0   flags    0
+   5 _GSINIT                                    size        0   flags    0
+   6 _GSFINAL                                   size        0   flags    0
+   7 _INITIALIZER                               size        1   flags    0
+   8 _CABS                                      size        0   flags    8
+

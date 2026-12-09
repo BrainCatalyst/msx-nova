@@ -1,0 +1,382 @@
+{
+  "note": "Point 'source' to any black-BG BMP/PPM/PNG sheet (or individual image) and run: python3 tools/dq1_asset_pipeline.py --manifest assets/dq1_monsters_manifest.json",
+  "monsters": [
+    {
+      "id": "dq1_mon_slime",
+      "source": "assets/custom/slime.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut00_Slime",
+          "remap": {}
+        },
+        {
+          "label": "Lut01_SlimeBeth",
+          "remap": {
+            "5": 1,
+            "6": 5,
+            "7": 4
+          }
+        },
+        {
+          "label": "Lut02_MetalSlime",
+          "remap": {
+            "5": 2,
+            "6": 13,
+            "7": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_drakee",
+      "source": "assets/custom/drakee.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut03_Drakee",
+          "remap": {}
+        },
+        {
+          "label": "Lut04_MagiDrakee",
+          "remap": {
+            "6": 5,
+            "7": 8,
+            "14": 4
+          }
+        },
+        {
+          "label": "Lut05_Drakeema",
+          "remap": {
+            "4": 5,
+            "6": 14,
+            "7": 15,
+            "14": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_ghost",
+      "source": "assets/custom/ghost.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut06_Ghost",
+          "remap": {}
+        },
+        {
+          "label": "Lut07_MetroGhost",
+          "remap": {
+            "6": 14,
+            "7": 15,
+            "14": 5
+          }
+        },
+        {
+          "label": "Lut08_HellGhost",
+          "remap": {
+            "5": 7,
+            "6": 9,
+            "7": 4,
+            "14": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_wizard",
+      "source": "assets/custom/wizard.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut09_Wizard",
+          "remap": {}
+        },
+        {
+          "label": "Lut10_Warlock",
+          "remap": {
+            "4": 5,
+            "6": 12,
+            "7": 11,
+            "14": 9
+          }
+        },
+        {
+          "label": "Lut11_Archmage",
+          "remap": {
+            "6": 5,
+            "7": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_scorpion",
+      "source": "assets/custom/scorpion.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut12_Scorpion",
+          "remap": {}
+        },
+        {
+          "label": "Lut13_MetalScorp",
+          "remap": {
+            "5": 7,
+            "9": 13,
+            "10": 2
+          }
+        },
+        {
+          "label": "Lut14_RogueScorp",
+          "remap": {
+            "5": 4,
+            "9": 14,
+            "10": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_meda",
+      "source": "assets/custom/meda.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut15_Meda",
+          "remap": {}
+        },
+        {
+          "label": "Lut16_MedaLord",
+          "remap": {
+            "4": 7,
+            "11": 5,
+            "12": 10,
+            "14": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_droll",
+      "source": "assets/custom/droll.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut17_Droll",
+          "remap": {}
+        },
+        {
+          "label": "Lut18_DrollMage",
+          "remap": {
+            "11": 4,
+            "14": 6,
+            "15": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_skel",
+      "source": "assets/custom/skel.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut19_Skeleton",
+          "remap": {}
+        },
+        {
+          "label": "Lut20_Wraith",
+          "remap": {
+            "3": 7,
+            "5": 4,
+            "6": 12
+          }
+        },
+        {
+          "label": "Lut21_WraithKnight",
+          "remap": {
+            "3": 13,
+            "5": 4,
+            "6": 5,
+            "13": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_wolf",
+      "source": "assets/custom/wolf.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut22_Wolf",
+          "remap": {}
+        },
+        {
+          "label": "Lut23_WolfLord",
+          "remap": {
+            "8": 13,
+            "9": 6,
+            "10": 2
+          }
+        },
+        {
+          "label": "Lut24_KillerWolf",
+          "remap": {
+            "8": 4,
+            "9": 5,
+            "10": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_golem",
+      "source": "assets/custom/golem.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut25_Goldman",
+          "remap": {
+            "2": 10,
+            "4": 3,
+            "9": 4,
+            "10": 9
+          }
+        },
+        {
+          "label": "Lut26_Golem",
+          "remap": {}
+        },
+        {
+          "label": "Lut27_Stoneman",
+          "remap": {
+            "4": 5,
+            "9": 13,
+            "10": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_chimera",
+      "source": "assets/custom/chimera.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut28_Chimera",
+          "remap": {}
+        },
+        {
+          "label": "Lut29_MagiChimera",
+          "remap": {
+            "5": 7,
+            "11": 6,
+            "12": 14
+          }
+        },
+        {
+          "label": "Lut30_StarChimera",
+          "remap": {
+            "4": 3,
+            "5": 4,
+            "11": 15,
+            "12": 14
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_knight",
+      "source": "assets/custom/knight.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut31_Knight",
+          "remap": {}
+        },
+        {
+          "label": "Lut32_ShadowKnight",
+          "remap": {
+            "2": 1,
+            "4": 13,
+            "5": 4,
+            "6": 14,
+            "13": 2
+          }
+        },
+        {
+          "label": "Lut33_AxeKnight",
+          "remap": {
+            "2": 6,
+            "6": 5,
+            "13": 14
+          }
+        },
+        {
+          "label": "Lut34_DeathKnight",
+          "remap": {
+            "2": 10,
+            "4": 7,
+            "5": 4,
+            "6": 14,
+            "13": 5
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_dragon",
+      "source": "assets/custom/dragon.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut35_GreenDragon",
+          "remap": {}
+        },
+        {
+          "label": "Lut36_BlueDragon",
+          "remap": {
+            "4": 13,
+            "5": 7,
+            "11": 6,
+            "12": 2
+          }
+        },
+        {
+          "label": "Lut37_RedDragon",
+          "remap": {
+            "4": 8,
+            "5": 4,
+            "11": 5,
+            "12": 10
+          }
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_boss",
+      "source": "assets/custom/boss.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut38_Dragonlord1",
+          "remap": {}
+        }
+      ]
+    },
+    {
+      "id": "dq1_mon_truedl",
+      "source": "assets/custom/truedl.bmp",
+      "size": 64,
+      "variants": [
+        {
+          "label": "Lut39_Dragonlord2",
+          "remap": {}
+        }
+      ]
+    }
+  ]
+}

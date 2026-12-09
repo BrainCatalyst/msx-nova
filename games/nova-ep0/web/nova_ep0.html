@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADVENTURES OF NOVA: EPISODE 0 — MSX2 SCREEN 5 Prototype</title>
+<style>
+  :root {
+    --bg: #090b12;
+    --panel: #131724;
+    --border: #2a334d;
+    --text: #e6ecf5;
+    --muted: #8b96b0;
+    --green: #6dff92;
+    --red: #ff6d6d;
+    --yellow: #ffff6d;
+    --cyan: #49ffff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 14px;
+    min-height: 100vh;
+  }
+  header {
+    width: 100%;
+    max-width: 1140px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+  }
+  .title-block h1 {
+    margin: 0;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: var(--green);
+  }
+  .title-block small {
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  select, button {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button:hover, select:hover { border-color: var(--cyan); }
+  button.active {
+    background: #1f2b45;
+    border-color: var(--yellow);
+    color: var(--yellow);
+  }
+  .main-wrap {
+    width: 100%;
+    max-width: 1140px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: flex-start;
+    justify-content: center;
+  }
+  .screen-frame {
+    background: #000;
+    padding: 10px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.65);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  canvas#msx {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #000;
+    cursor: pointer;
+    display: block;
+  }
+  .status-bar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .badge-ok { color: var(--green); }
+  .side-panel {
+    flex: 1;
+    min-width: 280px;
+    max-width: 340px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .side-panel h2 {
+    margin: 0 0 8px 0;
+    font-size: 13px;
+    color: var(--yellow);
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 4px;
+  }
+  .unit-ref {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 7px;
+    padding-bottom: 7px;
+    border-bottom: 1px dashed #22283a;
+  }
+  .unit-ref:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+  .unit-ref canvas {
+    image-rendering: pixelated;
+    background: #242449;
+    border: 1px solid #353f5e;
+  }
+  .u-name { font-weight: bold; }
+  .u-green { color: var(--green); }
+  .u-red { color: var(--red); }
+  .u-desc { color: var(--muted); font-size: 11px; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    vertical-align: -1px;
+    margin-right: 4px;
+    border: 1px solid #555;
+  }
+  .hint {
+    margin-top: 10px;
+    padding: 8px;
+    background: #0f1320;
+    border: 1px solid #232a3e;
+    border-radius: 4px;
+    font-size: 11px;
+    color: #b7c2da;
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="title-block">
+    <h1>ADVENTURES OF NOVA: EPISODE 0</h1>
+    <small>MSX2 V9938 SCREEN 5 (256x212 / 16-Color RGB333 / 7x5 Board, 32x32 Crests)</small>
+  </div>
+  <div class="controls">
+    <select id="modeSelect" title="Game Mode">
+      <option value="p1_green">1P (GREEN NOVA) vs CPU</option>
+      <option value="p1_red">1P (RED NORA) vs CPU</option>
+      <option value="p2">2P VERSUS (HOTSEAT)</option>
+      <option value="cpu_cpu">CPU vs CPU (WATCH)</option>
+    </select>
+    <button id="btnReset">NEW GAME</button>
+    <button id="btnUndo">UNDO (U)</button>
+    <button id="btnScale">SCALE: 3x</button>
+    <button id="btnMono">MONO: OFF</button>
+    <button id="btnSound" class="active">SE: ON</button>
+  </div>
+</header>
+
+<div class="main-wrap">
+  <div class="screen-frame">
+    <canvas id="msx" width="256" height="212"></canvas>
+    <div class="status-bar">
+      <span class="badge-ok">MSX2 SCREEN 5: 256x212 / 16-COLOR RGB333</span>
+      <span>MOUSE or ARROWS + SPACE / Z:CANCEL / U:UNDO</span>
+    </div>
+    <div class="legend">
+      <span><i class="swatch" style="background:#496dff"></i>MOVE</span>
+      <span><i class="swatch" style="background:#ff6d6d"></i>ATTACK / BREATH</span>
+      <span><i class="swatch" style="background:#49ffff"></i>LEADER SWAP</span>
+      <span><i class="swatch" style="background:#ffff6d"></i>AWAKEN ORB</span>
+    </div>
+  </div>
+
+  <aside class="side-panel">
+    <h2>UNIT REFERENCE (7x5 POINT-SYMMETRIC)</h2>
+    <div id="unitList"></div>
+    <div class="hint">
+      <b>RULES:</b> 1 action per turn. Defeat the rival Leader (NOVA or NORA) to win.<br>
+      <b>AWAKENING:</b> Only Ace units (<b>HAWK</b> / <b>GARGOYLE</b>) awaken into Crowned Phantom Beasts by stepping on an <b>ORB</b> or reaching the rival's back 2 columns (X=5..6 for Green, X=0..1 for Red). Normal units can stand on Orbs to block rival awakening.
+    </div>
+  </aside>
+</div>
+
+<script>
+(() => {
+  // =========================================================================
+  // 1. MSX2 V9938 SCREEN 5 CUSTOM 16-COLOR RGB333 PALETTE
+  // =========================================================================
+  const rgb333 = (r, g, b) => [Math.round(r * 255 / 7), Math.round(g * 255 / 7), Math.round(b * 255 / 7)];
+  const PAL = {
+    0:  rgb333(0, 0, 0),  // Pure Black
+    1:  rgb333(1, 1, 2),  // Dark Temple Slate
+    2:  rgb333(2, 2, 3),  // Stone Shadow / Grid
+    3:  rgb333(5, 5, 6),  // Stone Highlight / UI
+    4:  rgb333(0, 3, 1),  // NOVA Dark Green
+    5:  rgb333(1, 5, 2),  // NOVA Mid Green
+    6:  rgb333(3, 7, 4),  // NOVA Bright Green
+    7:  rgb333(4, 0, 0),  // NORA Dark Red
+    8:  rgb333(6, 1, 1),  // NORA Mid Red
+    9:  rgb333(7, 3, 3),  // NORA Bright Red
+    10: rgb333(4, 3, 0),  // Dark Gold
+    11: rgb333(6, 5, 1),  // Mid Gold
+    12: rgb333(7, 7, 3),  // Bright Yellow
+    13: rgb333(2, 7, 7),  // Cyan (Swap)
+    14: rgb333(2, 3, 7),  // Blue (Move)
+    15: rgb333(7, 7, 7),  // Pure White
+  };
+
+  const FONT = {
+    ' ': [0,0,0,0,0,0,0],
+    'A': [0x0E,0x11,0x11,0x1F,0x11,0x11,0x11],
+    'B': [0x1E,0x11,0x11,0x1E,0x11,0x11,0x1E],
+    'C': [0x0E,0x11,0x10,0x10,0x10,0x11,0x0E],
+    'D': [0x1C,0x12,0x11,0x11,0x11,0x12,0x1C],
+    'E': [0x1F,0x10,0x10,0x1E,0x10,0x10,0x1F],
+    'F': [0x1F,0x10,0x10,0x1E,0x10,0x10,0x10],
+    'G': [0x0E,0x11,0x10,0x17,0x11,0x11,0x0F],
+    'H': [0x11,0x11,0x11,0x1F,0x11,0x11,0x11],
+    'I': [0x0E,0x04,0x04,0x04,0x04,0x04,0x0E],
+    'J': [0x07,0x02,0x02,0x02,0x12,0x12,0x0C],
+    'K': [0x11,0x12,0x14,0x18,0x14,0x12,0x11],
+    'L': [0x10,0x10,0x10,0x10,0x10,0x10,0x1F],
+    'M': [0x11,0x1B,0x15,0x15,0x11,0x11,0x11],
+    'N': [0x11,0x19,0x15,0x13,0x11,0x11,0x11],
+    'O': [0x0E,0x11,0x11,0x11,0x11,0x11,0x0E],
+    'P': [0x1E,0x11,0x11,0x1E,0x10,0x10,0x10],
+    'Q': [0x0E,0x11,0x11,0x11,0x15,0x12,0x0D],
+    'R': [0x1E,0x11,0x11,0x1E,0x14,0x12,0x11],
+    'S': [0x0F,0x10,0x10,0x0E,0x01,0x01,0x1E],
+    'T': [0x1F,0x04,0x04,0x04,0x04,0x04,0x04],
+    'U': [0x11,0x11,0x11,0x11,0x11,0x11,0x0E],
+    'V': [0x11,0x11,0x11,0x11,0x11,0x0A,0x04],
+    'W': [0x11,0x11,0x11,0x15,0x15,0x1B,0x11],
+    'X': [0x11,0x11,0x0A,0x04,0x0A,0x11,0x11],
+    'Y': [0x11,0x11,0x0A,0x04,0x04,0x04,0x04],
+    'Z': [0x1F,0x01,0x02,0x04,0x08,0x10,0x1F],
+    '0': [0x0E,0x11,0x13,0x15,0x19,0x11,0x0E],
+    '1': [0x04,0x0C,0x04,0x04,0x04,0x04,0x0E],
+    '2': [0x0E,0x11,0x01,0x06,0x08,0x10,0x1F],
+    '3': [0x1E,0x01,0x01,0x0E,0x01,0x01,0x1E],
+    '4': [0x02,0x06,0x0A,0x12,0x1F,0x02,0x02],
+    '5': [0x1F,0x10,0x1E,0x01,0x01,0x11,0x0E],
+    '6': [0x0E,0x10,0x10,0x1E,0x11,0x11,0x0E],
+    '7': [0x1F,0x01,0x02,0x04,0x08,0x08,0x08],
+    '8': [0x0E,0x11,0x11,0x0E,0x11,0x11,0x0E],
+    '9': [0x0E,0x11,0x11,0x0F,0x01,0x01,0x0E],
+    ':': [0x00,0x04,0x04,0x00,0x04,0x04,0x00],
+    '.': [0x00,0x00,0x00,0x00,0x00,0x04,0x04],
+    '!': [0x04,0x04,0x04,0x04,0x04,0x00,0x04],
+    '-': [0x00,0x00,0x00,0x1F,0x00,0x00,0x00],
+    '+': [0x00,0x04,0x04,0x1F,0x04,0x04,0x00],
+    '/': [0x01,0x02,0x02,0x04,0x08,0x08,0x10],
+    '[': [0x0E,0x08,0x08,0x08,0x08,0x08,0x0E],
+    ']': [0x0E,0x02,0x02,0x02,0x02,0x02,0x0E],
+    '>': [0x10,0x08,0x04,0x02,0x04,0x08,0x10],
+    ',': [0x00,0x00,0x00,0x00,0x04,0x04,0x08],
+    "'": [0x04,0x04,0x08,0x00,0x00,0x00,0x00],
+  };
+
+  // =========================================================================
+  // 2. 32x32 NO-SHIELD 3-SHADE HEROIC MSX2 SCREEN 5 CRESTS & LEADERS (F3 / B1)
+  // =========================================================================
+  const SPR_32 = {"leader_f3": ["................................", "................................", "............bbbbbbbb............", "..........bbmmmmmmmmbb..........", ".........bmmmmmmmmmmmmb.........", "........bmmmmmddddmmmmmb........", ".......bmmmdd000000ddmmmb.......", "......bmmmd0000000000dmmmb......", ".....bmmmd000000000000dmmmb.....", ".....bmmd00000000000000dmmb.....", ".....bmmd00000000000000dmmb.....", ".....bmmd00000000000000dmmb.....", ".....bmmd0yY00000000Yy0dmmb.....", ".....bmmd00YW000000WY00dmmb.....", ".....bmmd00000000000000dmmb.....", ".....bmmd00000000000000dmmb.....", ".....bmmmd000000000000dmmmb.....", "......bmmmd0000000000dmmmb......", ".......bmmdd00000000ddmmb.......", "........bmmddd0yy0dddmmb........", "......bbmmmmddYWWYddmmmmbb......", "....bbmmmmmmmddyyddmmmmmmmbb....", "...bmmmmmd0mmmmmmmmmm0dmmmmmb...", "..bmmmmmdd0mmmmmmmmmm0ddmmmmmb..", "...bmmmmdd0mmmmmmmmmm0ddmmmmb...", "....bmmmdd0mmmmmmmmmm0ddmmmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", ".......bmmmmmmddddmmmmmmb.......", ".........bmmmddddddmmmb.........", "............dddddddd............", "................................", "................................"], "leader_b1": ["................................", "..........bbbbbb.........Y......", "........bbmmmmmmbb......YWY.....", ".......bmmmmmmmmmmb.....yYy.....", "......bmmmdd00ddmmmb.....g......", ".....bmmmd000000dmmmb....y......", ".....bmmd00000000dmmb....y......", ".....bmmd0yY00Yydmmmb....y......", ".....bmmd00W00W0dmmmb....y......", ".....bmmd00000000dmmb....y......", ".....bmmmd000000dmmmb....y......", "......bmmmddddddmmmb.....y......", ".....bbbmmmmmmmmmmbbb....y......", "....bmmmmmmmmmmmmmmmmb...y......", "...bmmmmmmddmmddmmmmmmb..y......", "...bmmmd0dmmmmmd0dmmmmb.yW......", "..bmmmd00bmmmmmb00dmmmb.yy......", "..bmmd000bmmmmmb000dmmb..y......", "..bmd0000bmmmmmb0000dmb..y......", ".........bmmmmmb.........y......", "........bmmmmmmmb........y......", "........bmmmmmmmb........y......", ".......bmmmmmmmmmb.......y......", ".......bmmmdmmmdmb.......y......", ".......bmmmdmmmdmb.......y......", "......bmmmmdmmmmdmb......y......", "......bmmmmdmmmmdmb......y......", "......bmmmd000dmmmb......y......", ".......ddd00000ddd.......g......", ".......ddd00000ddd.......g......", "................................", "................................"], "wolf": ["................................", "..b..........................b..", "..bb........................bb..", "..bmb......................bmb..", "..bmmb....................bmmb..", "..bm0mb..................bm0mb..", "...bm0mb................bm0mb...", "...bmm0mb..bbbbbbbbbb..bm0mmb...", "....bmm0mbbmmmmmmmmmmbbm0mmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", "....bmmmmmmmmmmmmmmmmmmmmmmb....", "...bmmmmmmmddmmmmmmddmmmmmmmb...", "..bmmmmmdd000dmmmmd000ddmmmmmb..", ".bmmmmmd000000dmmd000000dmmmmmb.", "..bmmmmd0yWW000mm000WWy0dmmmmb..", "...bmmmmd00yW0dmmd0Wy00dmmmmb...", "..bmmmmmmdd00dmmmmd00ddmmmmmmb..", "...bmmmmmmmmmmmmmmmmmmmmmmmmb...", "....bmmmmmmmmddmmddmmmmmmmmb....", ".....bmmmmmmddmmmmddmmmmmmb.....", "......bmmmmddmmmmmmddmmmmb......", ".......bmmmdmmmmmmmmdmmmb.......", "........bmmmmmmmmmmmmmmb........", "........bmmm00000000mmmb........", ".........bmm00000000mmb.........", "..........bm00000000mb..........", "..........bmm00mm00mmb..........", "...........bmmmddmmmb...........", "............bmddddmb............", ".............dddddd.............", "................................", "................................"], "minotaur": ["................................", ".W............................W.", ".WW..........................WW.", ".WWb........................bWW.", ".Wbbb......................bbbW.", "..bbmb....................bmbb..", "..bbmmb..................bmmbb..", "...bmmmb....bbbbbbbb....bmmmb...", "....bmmmbbbmmmmmmmmmmbbbmmmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", "......bmmmmmmmmmmmmmmmmmmb......", ".....bmmmmmmmddmmddmmmmmmmb.....", ".....bmmmmmdd000000ddmmmmmb.....", "....bmmmmmd0000000000dmmmmmb....", "....bmmmmmd0yW0000Wy0dmmmmmb....", ".....bmmmmmd00000000dmmmmmb.....", "......bmmmmmmddddddmmmmmmb......", "......bmmmmmmmmmmmmmmmmmmb......", ".......bmmmmmmddddmmmmmmb.......", ".......bmmmmddmmmmddmmmmb.......", "........bmmddmmmmmmddmmb........", "........bmm00mmmmmm00mmb........", "........bmmmmmmmmmmmmmmb........", ".........bmyYmmmmmmYymb.........", ".........bmY00mmmm00Ymb.........", "..........by000mm000yb..........", "...........gyYYyyYYyg...........", "............bmddddmb............", ".............dddddd.............", "................................", "................................", "................................"], "dragon": ["................................", "....W......................W....", "....Wb....................bW....", ".....bmb................bmb.....", "......bmmb............bmmb......", ".......bmmb..bbbbbb..bmmb.......", "..b.....bmmbbmmmmmmbbmmb.....b..", "..bb....bmmmmmmmmmmmmmmb....bb..", "...bmb..bmmmmmmmmmmmmmmb..bmb...", "...bmmbbmmmmmmddddmmmmmmbbmmb...", "....bmmmmmmmdd0000ddmmmmmmmb....", "....bmmmmmdd00000000ddmmmmmb....", ".....bmmmd00yW0000Wy00dmmmb.....", ".....bmmmmd00yW00Wy00dmmmmb.....", "....bmmmmmmdd000000ddmmmmmmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", "......bmmmmmmmddddmmmmmmmb......", ".......bmmmmmddmmddmmmmmb.......", ".......bmmmm00000000mmmmb.......", "........bmm0W00WW00W0mmb........", "........bmm0000000000mmb........", ".........bm00W0000W00mb.........", ".........bmmmmmmmmmmmmb.........", "..........bmmmmddmmmmb..........", "...........bmmmddmmmb...........", "............bmddddmb............", "............bmddddmb............", ".............dddddd.............", ".............dddddd.............", "..............dddd..............", "................................", "................................"], "hawk": ["................................", "................................", ".............bbbbbb.............", ".b..........bmmmmmmb..........b.", ".bb........bmm0000mmb........bb.", ".bmb......bmm0yWWy0mmb......bmb.", ".bmmb.....bmm000000mmb.....bmmb.", ".bmmmb.....bmmmmmmmmb.....bmmmb.", ".bmmmmb....bmmmmmmmmb....bmmmmb.", ".bmmmmmb...bmmmmmmmmb...bmmmmmb.", ".bmmmmmbb..bmmmmmmmmb..bbmmmmmb.", "..bmmmmmmb.bmmmmmmmmb.bmmmmmmb..", "..bmmmmmdd.bmmmmmmmmb.ddmmmmmb..", "...bmmmmmd.bmmmmmmmmb.dmmmmmb...", "...bmmmmdd.bmmmmmmmmb.ddmmmmb...", "....bmmmmd..bmmmmmmb..dmmmmb....", "....bmmmdd..bmmmmmmb..ddmmmb....", ".....bmmmd..bmmmmmmb..dmmmb.....", "......bmm...bmmmmmmb...mmb......", "...........bmmmmmmmmb...........", "..........bmmmmmmmmmmb..........", ".........bmmmm0mm0mmmmb.........", "........bmmmm00mm00mmmmb........", ".......bmmm000mmmm000mmmb.......", "........bmm000mmmm000mmb........", ".........bm000mmmm000mb.........", "..........b000mmmm000b..........", ".............bmmmmb.............", "..............dddd..............", "................................", "................................", "................................"], "phoenix": ["...............YY...............", ".Y..........Y.YYYY.Y..........Y.", ".Yb........gYWWYYWWYg........bY.", ".Ybb.......gyYYyyYYyg.......bbY.", ".bbmb......ggyyyyyygg......bmbb.", ".bmmmb.....bbbbbbbbbb.....bmmmb.", ".bmmmmb...bmmmmmmmmmmb...bmmmmb.", ".bmmmmmb..bmm000000mmb..bmmmmmb.", ".bmmmmmbb.bm0YW00WY0mb.bbmmmmmb.", ".bmmmmmmb..00WW00WW00..bmmmmmmb.", "..bmmmmmbb.bmmmmmmmmb.bbmmmmmb..", "..bmmmmmmb.bmmmmmmmmb.bmmmmmmb..", "...bmmmmmd.bmmmmmmmmb.dmmmmmb...", "...bmmmmdd.bmmmmmmmmb.ddmmmmb...", "....bmmmmd..bmmmmmmb..dmmmmb....", "....bmmmdd..bmmmmmmb..ddmmmb....", ".....bmmmd..bmmmmmmb..dmmmb.....", "......bmm...bmmmmmmb...mmb......", "...........bmmmmmmmmb...........", "..........bmmmmmmmmmmb..........", ".........bmmmm0mm0mmmmb.........", "........bmmmm00mm00mmmmb........", ".......bmmm000mmmm000mmmb.......", "......bmmm0000mmmm0000mmmb......", ".......bmm0000mmmm0000mmb.......", "........bm0000mmmm0000mb........", ".........b0000mmmm0000b.........", ".............bmmmmb.............", "..............dddd..............", "................................", "................................", "................................"], "gargoyle": ["................................", "................................", ".....b....................b.....", ".....bb..................bb.....", ".....bmb....bbbbbbbb....bmb.....", "..b..bmmbbbmmmmmmmmmmbbbmmb..b..", "..bb.bmmmmmmmmmmmmmmmmmmmmb.bb..", "..bmb.bmmmmmmmddddmmmmmmmb.bmb..", "..bmmb.bmmmmdd0000ddmmmmb.bmmb..", "..bmmmb.bmmd00000000dmmb.bmmmb..", "...bmmmbmmd00yYYYYy00dmmbmmmb...", "...bmmmmmd00yYWWWWYy00dmmmmmb...", "....bmmmmd00yY0000Yy00dmmmmb....", "....bmmmmd00yYWWWWYy00dmmmmb....", ".....bmmmmd00yYYYYy00dmmmmb.....", ".....bmmmmmd00000000dmmmmmb.....", "......bmmmmmmddddddmmmmmmb......", ".......bmmmmmmmmmmmmmmmmb.......", ".......bmmmmddmmmmddmmmmb.......", "........bmm0000mm0000mmb........", "........bm0W0W0mm0W0W0mb........", "........bmmmmmmmmmmmmmmb........", ".........bmmmmmmmmmmmmb.........", "..........bmmmmddmmmmb..........", "...........bmmmddmmmb...........", "............bmddddmb............", ".............dddddd.............", "................................", "................................", "................................", "................................", "................................"], "balrog": [".W.............YY.............W.", ".Wb.........Y.YYYY.Y.........bW.", ".bbm.......gYWWYYWWYg.......mbb.", ".bmmb......gyYYyyYYyg......bmmb.", "..bmmb.....ggyyyyyygg.....bmmb..", "..bmmmb....bbbbbbbbbb....bmmmb..", "...bmmmb..bmmmmmmmmmmb..bmmmb...", "....bmmmbbmmmmmmmmmmmmbbmmmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", ".....bmmmmmmmmddddmmmmmmmmb.....", "....bmmmmmdd00000000ddmmmmmb....", "....bmmmm00000000000000mmmmb....", "...bmmmm00yYW000000WYy00mmmmb...", "...bmmmm000YW000000WY000mmmmb...", "....bmmm0000000000000000mmmb....", "....bmmmm0000mmmmmm0000mmmmb....", ".....bmmmmmmmmmmmmmmmmmmmmb.....", ".....bmmmmmmmddddddmmmmmmmb.....", "......bmmmm0000000000mmmmb......", "......bmmm0W0W0WW0W0W0mmmb......", ".......bmm000000000000mmb.......", ".......bmm0W0W0WW0W0W0mmb.......", "........bmmmmmmmmmmmmmmb........", ".........bmmmmmmmmmmmmb.........", "..........bmmmmddmmmmb..........", "...........bmmmddmmmb...........", "............bmddddmb............", ".............dddddd.............", "................................", "................................", "................................", "................................"], "orb": ["................................", "................................", "................................", "................................", "...............YY...............", "...............YY...............", "..............yYYy..............", ".............gyyyyg.............", "...........ggyyyyyygg...........", "..........gyyyYYYYyyyg..........", ".........gyyYWWYYWWYyyg.........", "........gyyYWWYYYYWWYyyg........", "........gyyYYYYyyYYYYyyg........", ".......ggyyYYYYyyYYYYyygg.......", ".......gyyyyYYyggyYYyyyyg.......", "....Yyg.yyyyyyyggyyyyyyy.gyY....", "....Yyg.yyyyyyyggyyyyyyy.gyY....", ".......gyyyyyyyggyyyyyyyg.......", ".......ggyyyyyggggyyyyygg.......", "........ggyyyyggggyyyygg........", "........ggyyyyggggyyyygg........", ".........ggyyggggggyygg.........", "..........gggggggggggg..........", "...........gggggggggg...........", ".............gggggg.............", "..............gggg..............", "...............yy...............", "...............YY...............", "................................", "................................", "................................", "................................"]};
+
+  function addBlackOutline(grid) {
+    const out = grid.map(r => Int8Array.from(r));
+    for (let y = 0; y < 32; y++) {
+      for (let x = 0; x < 32; x++) {
+        if (grid[y][x] >= 0) continue;
+        for (const [dy, dx] of [[-1,0],[1,0],[0,-1],[0,1]]) {
+          const ny = y + dy, nx = x + dx;
+          if (ny >= 0 && ny < 32 && nx >= 0 && nx < 32 && grid[ny][nx] > 0) {
+            out[y][x] = 0;
+            break;
+          }
+        }
+      }
+    }
+    return out;
+  }
+
+  function compose32(key, faction) {
+    const rows = SPR_32[key];
+    const cmap = faction === 'G'
+      ? { '0': 0, 'd': 4, 'm': 5, 'b': 6, 'g': 10, 'y': 11, 'Y': 12, 'W': 15 }
+      : { '0': 0, 'd': 7, 'm': 8, 'b': 9, 'g': 10, 'y': 11, 'Y': 12, 'W': 15 };
+    const grid = [];
+    for (let y = 0; y < 32; y++) {
+      const row = new Int8Array(32).fill(-1);
+      for (let x = 0; x < 32; x++) {
+        const ch = rows[y][x];
+        if (ch !== '.') row[x] = cmap[ch];
+      }
+      grid.push(row);
+    }
+    return addBlackOutline(grid);
+  }
+
+  const SPRITE_CACHE = {};
+  for (const k of Object.keys(SPR_32)) {
+    SPRITE_CACHE[`${k}_G`] = compose32(k, 'G');
+    SPRITE_CACHE[`${k}_R`] = compose32(k, 'R');
+  }
+
+  // =========================================================================
+  // 3. PSG-STYLE WEB AUDIO SE
+  // =========================================================================
+  let audioCtx = null;
+  let soundOn = true;
+  function playTone(freqs, dur = 0.06, type = 'square', vol = 0.08) {
+    if (!soundOn) return;
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      const now = audioCtx.currentTime;
+      freqs.forEach((f, i) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(f, now + i * dur);
+        gain.gain.setValueAtTime(vol, now + i * dur);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + (i + 1) * dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now + i * dur);
+        osc.stop(now + (i + 1) * dur);
+      });
+    } catch (_) {}
+  }
+  const SFX = {
+    select: () => playTone([660], 0.04),
+    move:   () => playTone([440, 587], 0.045),
+    swap:   () => playTone([523, 659, 784], 0.04),
+    attack: () => playTone([260, 180, 120], 0.055, 'sawtooth', 0.1),
+    breath: () => playTone([880, 660, 440, 220], 0.045, 'sawtooth', 0.09),
+    awaken: () => playTone([523, 659, 784, 1046, 1318], 0.07, 'square', 0.1),
+    win:    () => playTone([523, 659, 784, 1046, 784, 1046], 0.09, 'square', 0.1),
+  };
+
+  // =========================================================================
+  // 4. GAME STATE & CORE RULES (7x5 POINT-SYMMETRIC, 1 ACTION/TURN)
+  // =========================================================================
+  const W = 7, H = 5;
+  const BX = 16, BY = 16; // 7*32=224 (X=16..239), 5*32=160 (Y=16..175)
+  const FACTION = { GREEN: 'GREEN', RED: 'RED' };
+
+  const UNIT_META = {
+    leader:   { label: 'LEADER',   desc: '8-dir 1-step (no atk) / Adjacent SWAP' },
+    minotaur: { label: 'MINOTAUR', desc: 'Ortho 1-step / RANGED IMMUNE wall' },
+    wolf:     { label: 'WOLF',     desc: 'Ortho 2-step direct striker' },
+    dragon:   { label: 'DRAGON',   desc: 'Ortho 1-step OR 2-tile RANGED BREATH' },
+    hawk:     { label: 'HAWK',     desc: 'Diag 2 + Ortho 1 / Awaken -> PHOENIX' },
+    phoenix:  { label: 'PHOENIX',  desc: '8-dir 2-step + JUMP OVER UNITS!' },
+    gargoyle: { label: 'GARGOYLE', desc: 'Ortho 2 + RANGED IMMUNE / -> BALROG' },
+    balrog:   { label: 'BALROG',   desc: '8-dir 2 + RANGED IMMUNE + KNOCKBACK!' },
+  };
+
+  const isRangedImmune = (u) => u.type === 'minotaur' || u.type === 'gargoyle' || u.type === 'balrog';
+  const isAce = (u) => u.type === 'hawk' || u.type === 'gargoyle';
+  const unitDisplayName = (u) => u.type === 'leader' ? (u.faction === FACTION.GREEN ? 'NOVA' : 'NORA') : UNIT_META[u.type].label;
+
+  let state = null;
+  let history = [];
+  let cursor = { x: 0, y: 2 };
+  let selectedId = null;
+  let legalActions = [];
+  let fxList = [];
+  let animTick = 0;
+  let cpuTimer = null;
+
+  function createInitialState() {
+    let uid = 1;
+    const mk = (faction, type, x, y) => ({ id: uid++, faction, type, x, y });
+    const units = [
+      // GREEN NOVA (Left)
+      mk(FACTION.GREEN, 'hawk',     0, 0),
+      mk(FACTION.GREEN, 'wolf',     0, 1),
+      mk(FACTION.GREEN, 'leader',   0, 2),
+      mk(FACTION.GREEN, 'dragon',   0, 3),
+      mk(FACTION.GREEN, 'dragon',   0, 4),
+      mk(FACTION.GREEN, 'minotaur', 2, 1),
+      mk(FACTION.GREEN, 'minotaur', 2, 2),
+      mk(FACTION.GREEN, 'minotaur', 2, 3),
+      // RED NORA (Right — exact 180-deg point-symmetric on 7x5!)
+      mk(FACTION.RED, 'dragon',   6, 0),
+      mk(FACTION.RED, 'dragon',   6, 1),
+      mk(FACTION.RED, 'leader',   6, 2),
+      mk(FACTION.RED, 'wolf',     6, 3),
+      mk(FACTION.RED, 'gargoyle', 6, 4),
+      mk(FACTION.RED, 'minotaur', 4, 1),
+      mk(FACTION.RED, 'minotaur', 4, 2),
+      mk(FACTION.RED, 'minotaur', 4, 3),
+    ];
+    return {
+      units,
+      orbs: [{ x: 3, y: 1 }, { x: 3, y: 3 }],
+      turn: FACTION.GREEN,
+      turnNum: 1,
+      winner: null,
+      talkSpeaker: FACTION.GREEN,
+      talkLines: [
+        "NOVA'S TURN. SELECT A UNIT.",
+        "AWAKEN ACE ON ORB OR RIVAL BACK-2!",
+      ],
+    };
+  }
+
+  function cloneState(s) {
+    return {
+      units: s.units.map(u => ({ ...u })),
+      orbs: s.orbs.map(o => ({ ...o })),
+      turn: s.turn,
+      turnNum: s.turnNum,
+      winner: s.winner,
+      talkSpeaker: s.talkSpeaker,
+      talkLines: [...s.talkLines],
+    };
+  }
+
+  const unitAt = (s, x, y) => s.units.find(u => u.x === x && u.y === y) || null;
+  const inBounds = (x, y) => x >= 0 && x < W && y >= 0 && y < H;
+
+  function getLegalActions(s, u) {
+    const acts = [];
+    const dirs4 = [[1,0],[-1,0],[0,1],[0,-1]];
+    const dirsDiag = [[1,1],[1,-1],[-1,1],[-1,-1]];
+    const dirs8 = [...dirs4, ...dirsDiag];
+
+    const addRay = (dirs, maxDist, canAttack, canJump) => {
+      for (const [dx, dy] of dirs) {
+        for (let step = 1; step <= maxDist; step++) {
+          const nx = u.x + dx * step, ny = u.y + dy * step;
+          if (!inBounds(nx, ny)) break;
+          const occ = unitAt(s, nx, ny);
+          if (!occ) {
+            acts.push({ kind: 'move', uid: u.id, x: nx, y: ny });
+          } else {
+            if (canAttack && occ.faction !== u.faction) {
+              acts.push({ kind: 'attack', uid: u.id, x: nx, y: ny, targetId: occ.id });
+            }
+            if (!canJump) break;
+          }
+        }
+      }
+    };
+
+    if (u.type === 'leader') {
+      addRay(dirs8, 1, false, false);
+      for (const [dx, dy] of dirs4) {
+        const nx = u.x + dx, ny = u.y + dy;
+        if (!inBounds(nx, ny)) continue;
+        const occ = unitAt(s, nx, ny);
+        if (occ && occ.faction === u.faction) {
+          acts.push({ kind: 'swap', uid: u.id, x: nx, y: ny, targetId: occ.id });
+        }
+      }
+    } else if (u.type === 'minotaur') {
+      addRay(dirs4, 1, true, false);
+    } else if (u.type === 'wolf') {
+      addRay(dirs4, 2, true, false);
+    } else if (u.type === 'dragon') {
+      addRay(dirs4, 1, false, false);
+      for (const [dx, dy] of dirs4) {
+        for (let step = 1; step <= 2; step++) {
+          const nx = u.x + dx * step, ny = u.y + dy * step;
+          if (!inBounds(nx, ny)) break;
+          const occ = unitAt(s, nx, ny);
+          if (occ) {
+            if (occ.faction !== u.faction && !isRangedImmune(occ)) {
+              acts.push({ kind: 'breath', uid: u.id, x: nx, y: ny, targetId: occ.id });
+            }
+            break;
+          }
+        }
+      }
+    } else if (u.type === 'hawk') {
+      addRay(dirsDiag, 2, true, false);
+      addRay(dirs4, 1, true, false);
+    } else if (u.type === 'phoenix') {
+      addRay(dirs8, 2, true, true);
+    } else if (u.type === 'gargoyle') {
+      addRay(dirs4, 2, true, false);
+    } else if (u.type === 'balrog') {
+      addRay(dirs8, 2, true, false);
+    }
+    return acts;
+  }
+
+  function applyAction(s, act, emitEffects = false) {
+    const ns = cloneState(s);
+    const u = ns.units.find(x => x.id === act.uid);
+    if (!u) return ns;
+
+    const enemyFaction = u.faction === FACTION.GREEN ? FACTION.RED : FACTION.GREEN;
+    let msg1 = '', msg2 = '';
+
+    function checkAwaken(st, unit) {
+      if (!isAce(unit)) return false;
+      const orbIdx = st.orbs.findIndex(o => o.x === unit.x && o.y === unit.y);
+      const inBack2 = (unit.faction === FACTION.GREEN && unit.x >= 5) ||
+                      (unit.faction === FACTION.RED && unit.x <= 1);
+      if (orbIdx !== -1 || inBack2) {
+        if (orbIdx !== -1) st.orbs.splice(orbIdx, 1);
+        unit.type = unit.type === 'hawk' ? 'phoenix' : 'balrog';
+        msg2 = `AWAKENED INTO ${unitDisplayName(unit)}!`;
+        if (emitEffects) {
+          SFX.awaken();
+          fxList.push({ x: unit.x, y: unit.y, col: 15, ttl: 22 });
+        }
+        return true;
+      }
+      return false;
+    }
+
+    if (act.kind === 'move') {
+      u.x = act.x; u.y = act.y;
+      msg1 = `${unitDisplayName(u)} MOVED.`;
+      if (emitEffects) SFX.move();
+    } else if (act.kind === 'swap') {
+      const ally = ns.units.find(x => x.id === act.targetId);
+      const tx = u.x, ty = u.y;
+      u.x = ally.x; u.y = ally.y;
+      ally.x = tx; ally.y = ty;
+      msg1 = `${unitDisplayName(u)} SWAPPED WITH ${unitDisplayName(ally)}!`;
+      if (emitEffects) SFX.swap();
+      checkAwaken(ns, ally);
+    } else if (act.kind === 'breath') {
+      const tgt = ns.units.find(x => x.id === act.targetId);
+      ns.units = ns.units.filter(x => x.id !== tgt.id);
+      msg1 = `DRAGON BREATH DEFEATED ${unitDisplayName(tgt)}!`;
+      if (emitEffects) {
+        SFX.breath();
+        fxList.push({ x: act.x, y: act.y, col: 12, ttl: 14 });
+      }
+    } else if (act.kind === 'attack') {
+      const tgt = ns.units.find(x => x.id === act.targetId);
+      const dx = Math.sign(act.x - u.x), dy = Math.sign(act.y - u.y);
+      ns.units = ns.units.filter(x => x.id !== tgt.id);
+      u.x = act.x; u.y = act.y;
+      msg1 = `${unitDisplayName(u)} DEFEATED ${unitDisplayName(tgt)}!`;
+      if (emitEffects) {
+        SFX.attack();
+        fxList.push({ x: act.x, y: act.y, col: 9, ttl: 14 });
+      }
+      if (u.type === 'balrog') {
+        const bx = act.x + dx, by = act.y + dy;
+        if (inBounds(bx, by)) {
+          const behind = unitAt(ns, bx, by);
+          if (behind && behind.faction !== u.faction) {
+            const px = bx + dx, py = by + dy;
+            if (!inBounds(px, py) || unitAt(ns, px, py)) {
+              ns.units = ns.units.filter(x => x.id !== behind.id);
+              msg2 = `SHOCKWAVE CRUSHED ${unitDisplayName(behind)}!`;
+              if (emitEffects) fxList.push({ x: bx, y: by, col: 12, ttl: 16 });
+            } else {
+              behind.x = px; behind.y = py;
+              msg2 = `SHOCKWAVE PUSHED ${unitDisplayName(behind)}!`;
+              if (emitEffects) fxList.push({ x: px, y: py, col: 12, ttl: 14 });
+            }
+          }
+        }
+      }
+    }
+
+    checkAwaken(ns, u);
+
+    const enemyLeader = ns.units.find(x => x.faction === enemyFaction && x.type === 'leader');
+    if (!enemyLeader) {
+      ns.winner = u.faction;
+      ns.talkSpeaker = u.faction;
+      ns.talkLines = [`${u.faction === FACTION.GREEN ? 'GREEN NOVA' : 'RED NORA'} WINS!`, msg2 || msg1];
+      if (emitEffects) SFX.win();
+      return ns;
+    }
+
+    ns.turn = enemyFaction;
+    ns.turnNum += 1;
+    ns.talkSpeaker = ns.turn;
+    const inCheck = isLeaderThreatened(ns, ns.turn);
+    if (!msg2) {
+      msg2 = inCheck
+        ? `WARNING: ${ns.turn === FACTION.GREEN ? 'NOVA' : 'NORA'} IN DANGER!`
+        : `${ns.turn === FACTION.GREEN ? 'NOVA' : 'NORA'}'S TURN. SELECT UNIT.`;
+    }
+    ns.talkLines = [msg1, msg2];
+    return ns;
+  }
+
+  function isLeaderThreatened(s, defenderFaction) {
+    const leader = s.units.find(u => u.faction === defenderFaction && u.type === 'leader');
+    if (!leader) return false;
+    const attacker = defenderFaction === FACTION.GREEN ? FACTION.RED : FACTION.GREEN;
+    for (const u of s.units) {
+      if (u.faction !== attacker) continue;
+      if (getLegalActions(s, u).some(a => (a.kind === 'attack' || a.kind === 'breath') && a.targetId === leader.id)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  // =========================================================================
+  // 5. CPU AI (2-PLY MINIMAX + ALPHA-BETA)
+  // =========================================================================
+  const PIECE_VAL = {
+    leader: 10000, phoenix: 225, balrog: 225,
+    hawk: 125, gargoyle: 125, dragon: 92, wolf: 85, minotaur: 65,
+  };
+
+  function evaluateState(s, aiFaction) {
+    if (s.winner === aiFaction) return 90000 - s.turnNum;
+    if (s.winner && s.winner !== aiFaction) return -90000 + s.turnNum;
+    let score = 0;
+    for (const u of s.units) {
+      const sign = u.faction === aiFaction ? 1 : -1;
+      let val = PIECE_VAL[u.type] || 50;
+      val += (3 - Math.abs(3 - u.x)) * 3 + (2 - Math.abs(2 - u.y)) * 1.5;
+      if (isAce(u)) {
+        let bestDist = u.faction === FACTION.GREEN ? Math.max(0, 5 - u.x) : Math.max(0, u.x - 1);
+        for (const o of s.orbs) {
+          const d = Math.abs(o.x - u.x) + Math.abs(o.y - u.y);
+          if (d < bestDist) bestDist = d;
+        }
+        val += (6 - bestDist) * 9;
+      }
+      const oppAce = s.units.find(x => x.faction !== u.faction && isAce(x));
+      if (oppAce && !isAce(u) && s.orbs.some(o => o.x === u.x && o.y === u.y)) val += 18;
+      if (u.type === 'leader') {
+        const homeX = u.faction === FACTION.GREEN ? 0 : 6;
+        val -= Math.abs(u.x - homeX) * 6;
+      }
+      score += sign * val;
+    }
+    if (isLeaderThreatened(s, aiFaction)) score -= 65;
+    const opp = aiFaction === FACTION.GREEN ? FACTION.RED : FACTION.GREEN;
+    if (isLeaderThreatened(s, opp)) score += 45;
+    return score;
+  }
+
+  function allFactionActions(s, faction) {
+    const out = [];
+    for (const u of s.units) {
+      if (u.faction !== faction) continue;
+      for (const a of getLegalActions(s, u)) out.push(a);
+    }
+    out.sort((a, b) => ((b.kind === 'attack' || b.kind === 'breath') ? 1 : 0) - ((a.kind === 'attack' || a.kind === 'breath') ? 1 : 0));
+    return out;
+  }
+
+  function minimax(s, depth, alpha, beta, maximizing, aiFaction) {
+    if (depth === 0 || s.winner) return evaluateState(s, aiFaction);
+    const acts = allFactionActions(s, s.turn);
+    if (acts.length === 0) return evaluateState(s, aiFaction);
+    if (maximizing) {
+      let best = -Infinity;
+      for (const a of acts) {
+        const v = minimax(applyAction(s, a, false), depth - 1, alpha, beta, false, aiFaction);
+        if (v > best) best = v;
+        if (best > alpha) alpha = best;
+        if (beta <= alpha) break;
+      }
+      return best;
+    } else {
+      let best = Infinity;
+      for (const a of acts) {
+        const v = minimax(applyAction(s, a, false), depth - 1, alpha, beta, true, aiFaction);
+        if (v < best) best = v;
+        if (best < beta) beta = best;
+        if (beta <= alpha) break;
+      }
+      return best;
+    }
+  }
+
+  function chooseBestCpuMove(s) {
+    const aiFaction = s.turn;
+    const acts = allFactionActions(s, aiFaction);
+    if (acts.length === 0) return null;
+    let bestScore = -Infinity, bestMoves = [];
+    for (const a of acts) {
+      const ns = applyAction(s, a, false);
+      if (ns.winner === aiFaction) return a;
+      const score = minimax(ns, 1, -Infinity, Infinity, false, aiFaction);
+      if (score > bestScore + 0.5) { bestScore = score; bestMoves = [a]; }
+      else if (Math.abs(score - bestScore) <= 0.5) bestMoves.push(a);
+    }
+    return bestMoves[Math.floor(Math.random() * bestMoves.length)];
+  }
+
+  function isHumanTurn() {
+    if (state.winner) return false;
+    const mode = document.getElementById('modeSelect').value;
+    if (mode === 'p2') return true;
+    if (mode === 'cpu_cpu') return false;
+    return mode === 'p1_green' ? state.turn === FACTION.GREEN : state.turn === FACTION.RED;
+  }
+
+  function scheduleCpuIfNeeded() {
+    if (cpuTimer) { clearTimeout(cpuTimer); cpuTimer = null; }
+    if (state.winner || isHumanTurn()) return;
+    const mode = document.getElementById('modeSelect').value;
+    cpuTimer = setTimeout(() => {
+      cpuTimer = null;
+      if (state.winner || isHumanTurn()) return;
+      const move = chooseBestCpuMove(state);
+      if (!move) return;
+      history.push(cloneState(state));
+      state = applyAction(state, move, true);
+      cursor = { x: move.x, y: move.y };
+      selectedId = null;
+      legalActions = [];
+      scheduleCpuIfNeeded();
+    }, mode === 'cpu_cpu' ? 420 : 380);
+  }
+
+  // =========================================================================
+  // 6. MSX2 SCREEN 5 (256x212) RENDERER
+  // =========================================================================
+  const canvas = document.getElementById('msx');
+  const ctx = canvas.getContext('2d');
+  const imgData = ctx.createImageData(256, 212);
+  let scale = 3;
+  let monochrome = false;
+
+  function applyScale() {
+    canvas.style.width = `${256 * scale}px`;
+    canvas.style.height = `${212 * scale}px`;
+    document.getElementById('btnScale').textContent = `SCALE: ${scale}x`;
+  }
+
+  function setPx(x, y, colIdx) {
+    if (x < 0 || x >= 256 || y < 0 || y >= 212) return;
+    let rgb = PAL[colIdx] || PAL[0];
+    if (monochrome) {
+      const lum = Math.round(rgb[0] * 0.299 + rgb[1] * 0.587 + rgb[2] * 0.114);
+      rgb = [lum, lum, lum];
+    }
+    const i = (y * 256 + x) * 4;
+    imgData.data[i] = rgb[0];
+    imgData.data[i + 1] = rgb[1];
+    imgData.data[i + 2] = rgb[2];
+    imgData.data[i + 3] = 255;
+  }
+
+  function fillRect(x, y, w, h, col) {
+    for (let yy = y; yy < y + h; yy++)
+      for (let xx = x; xx < x + w; xx++) setPx(xx, yy, col);
+  }
+
+  function drawRect(x, y, w, h, col) {
+    for (let xx = x; xx < x + w; xx++) { setPx(xx, y, col); setPx(xx, y + h - 1, col); }
+    for (let yy = y; yy < y + h; yy++) { setPx(x, yy, col); setPx(x + w - 1, yy, col); }
+  }
+
+  function drawText(x, y, str, col) {
+    const up = str.toUpperCase();
+    for (let i = 0; i < up.length; i++) {
+      const glyph = FONT[up[i]] || FONT[' '];
+      for (let r = 0; r < 7; r++) {
+        const bits = glyph[r];
+        for (let c = 0; c < 5; c++) {
+          if (bits & (1 << (4 - c))) setPx(x + i * 6 + c, y + r, col);
+        }
+      }
+    }
+  }
+
+  function blit32(grid, ox, oy) {
+    for (let y = 0; y < 32; y++) {
+      const row = grid[y];
+      for (let x = 0; x < 32; x++) {
+        const c = row[x];
+        if (c >= 0) setPx(ox + x, oy + y, c);
+      }
+    }
+  }
+
+  function render() {
+    animTick++;
+    fillRect(0, 0, 256, 212, 0);
+
+    // Top HUD (Y=0..15)
+    drawText(6, 4, 'NOVA EP0', 6);
+    const turnStr = state.winner
+      ? `${state.winner === FACTION.GREEN ? 'GREEN NOVA' : 'RED NORA'} WINS!`
+      : `${state.turn === FACTION.GREEN ? 'GREEN NOVA' : 'RED NORA'} TURN`;
+    const turnCol = state.winner
+      ? (state.winner === FACTION.GREEN ? 6 : 9)
+      : (state.turn === FACTION.GREEN ? 6 : 9);
+    drawText(76, 4, turnStr, turnCol);
+    drawText(212, 4, `T:${String(state.turnNum).padStart(2, '0')}`, 3);
+    fillRect(16, 14, 224, 1, 3);
+    fillRect(16, 15, 224, 1, 2);
+
+    // Temple 3-shade stone pillars
+    for (let y = BY; y < BY + H * 32; y++) {
+      for (const base of [2, 242]) {
+        for (let lx = 0; lx < 12; lx++) {
+          const brick = (y % 8 === 0) ||
+            ((lx === 0 || lx === 6) && ((y >> 3) % 2 === 0)) ||
+            ((lx === 3 || lx === 9) && ((y >> 3) % 2 === 1));
+          const c = brick ? 0 : (lx <= 2 ? 3 : (lx >= 9 ? 1 : 2));
+          setPx(base + lx, y, c);
+        }
+      }
+    }
+
+    // 7x5 Dark Slate Board
+    for (let gy = 0; gy < H; gy++) {
+      for (let gx = 0; gx < W; gx++) {
+        const cx = BX + gx * 32, cy = BY + gy * 32;
+        fillRect(cx + 1, cy + 1, 30, 30, 1);
+        const borderCol = gx <= 1 ? 4 : (gx >= 5 ? 7 : 2);
+        drawRect(cx, cy, 32, 32, borderCol);
+      }
+    }
+
+    // Orbs
+    for (const o of state.orbs) {
+      if (!unitAt(state, o.x, o.y)) {
+        const ox = BX + o.x * 32, oy = BY + o.y * 32;
+        blit32(SPRITE_CACHE['orb_G'], ox, oy);
+        if ((animTick >> 4) % 2 === 0) {
+          setPx(ox + 15, oy + 3, 15);
+          setPx(ox + 16, oy + 3, 15);
+        }
+      }
+    }
+
+    // Legal action highlights
+    for (const a of legalActions) {
+      const ax = BX + a.x * 32, ay = BY + a.y * 32;
+      const col = a.kind === 'move' ? 14 : (a.kind === 'swap' ? 13 : (a.kind === 'breath' ? 12 : 9));
+      drawRect(ax + 1, ay + 1, 30, 30, col);
+      if ((animTick >> 3) % 2 === 0) drawRect(ax + 2, ay + 2, 28, 28, col);
+    }
+
+    // Units
+    for (const u of state.units) {
+      const sprKey = u.type === 'leader' ? 'leader_f3' : u.type;
+      const tag = u.faction === FACTION.GREEN ? 'G' : 'R';
+      blit32(SPRITE_CACHE[`${sprKey}_${tag}`], BX + u.x * 32, BY + u.y * 32);
+    }
+
+    // Selection & Cursor
+    if (selectedId !== null) {
+      const su = state.units.find(x => x.id === selectedId);
+      if (su) drawRect(BX + su.x * 32, BY + su.y * 32, 32, 32, 15);
+    }
+    if (inBounds(cursor.x, cursor.y)) {
+      const cx = BX + cursor.x * 32, cy = BY + cursor.y * 32;
+      const cCol = (animTick >> 4) % 2 === 0 ? 15 : 12;
+      for (let i = 0; i < 6; i++) {
+        setPx(cx + i, cy, cCol); setPx(cx, cy + i, cCol);
+        setPx(cx + 31 - i, cy, cCol); setPx(cx + 31, cy + i, cCol);
+        setPx(cx + i, cy + 31, cCol); setPx(cx, cy + 31 - i, cCol);
+        setPx(cx + 31 - i, cy + 31, cCol); setPx(cx + 31, cy + 31 - i, cCol);
+      }
+    }
+
+    // Flash FX
+    for (let i = fxList.length - 1; i >= 0; i--) {
+      const f = fxList[i];
+      if (f.ttl % 2 === 0) drawRect(BX + f.x * 32 + 3, BY + f.y * 32 + 3, 26, 26, f.col);
+      f.ttl--;
+      if (f.ttl <= 0) fxList.splice(i, 1);
+    }
+
+    // Bottom Talk Box (Y=177..210) with Full 32x32 3-shade B1 Leader!
+    drawRect(4, 177, 248, 34, 3);
+    const speakerTag = state.talkSpeaker === FACTION.GREEN ? 'G' : 'R';
+    blit32(SPRITE_CACHE[`leader_b1_${speakerTag}`], 7, 178);
+
+    const hoverUnit = selectedId !== null
+      ? state.units.find(x => x.id === selectedId)
+      : unitAt(state, cursor.x, cursor.y);
+
+    if (hoverUnit && !state.winner) {
+      const hCol = hoverUnit.faction === FACTION.GREEN ? 6 : 9;
+      const roleTag = isAce(hoverUnit) ? ' [ACE]' : ((hoverUnit.type === 'phoenix' || hoverUnit.type === 'balrog') ? ' [AWAKENED]' : '');
+      drawText(44, 181, `${unitDisplayName(hoverUnit)}${roleTag}`, hCol);
+      drawText(44, 191, UNIT_META[hoverUnit.type].desc.slice(0, 34), 15);
+      drawText(44, 201, (state.talkLines[0] || '').slice(0, 34), 12);
+    } else {
+      drawText(44, 183, (state.talkLines[0] || '').slice(0, 34), state.talkSpeaker === FACTION.GREEN ? 6 : 9);
+      drawText(44, 196, (state.talkLines[1] || '').slice(0, 34), 15);
+    }
+
+    ctx.putImageData(imgData, 0, 0);
+    requestAnimationFrame(render);
+  }
+
+  // =========================================================================
+  // 7. INPUT HANDLING & CONTROLS
+  // =========================================================================
+  function handleTileActivate(gx, gy) {
+    if (!isHumanTurn() || !inBounds(gx, gy)) return;
+    cursor = { x: gx, y: gy };
+    if (selectedId !== null) {
+      const act = legalActions.find(a => a.x === gx && a.y === gy);
+      if (act) {
+        history.push(cloneState(state));
+        state = applyAction(state, act, true);
+        selectedId = null;
+        legalActions = [];
+        scheduleCpuIfNeeded();
+        return;
+      }
+    }
+    const u = unitAt(state, gx, gy);
+    if (u && u.faction === state.turn) {
+      selectedId = u.id;
+      legalActions = getLegalActions(state, u);
+      SFX.select();
+    } else {
+      selectedId = null;
+      legalActions = [];
+    }
+  }
+
+  canvas.addEventListener('mousemove', (e) => {
+    const r = canvas.getBoundingClientRect();
+    const mx = Math.floor((e.clientX - r.left) * 256 / r.width);
+    const my = Math.floor((e.clientY - r.top) * 212 / r.height);
+    const gx = Math.floor((mx - BX) / 32);
+    const gy = Math.floor((my - BY) / 32);
+    if (inBounds(gx, gy)) cursor = { x: gx, y: gy };
+  });
+
+  canvas.addEventListener('click', (e) => {
+    const r = canvas.getBoundingClientRect();
+    const mx = Math.floor((e.clientX - r.left) * 256 / r.width);
+    const my = Math.floor((e.clientY - r.top) * 212 / r.height);
+    const gx = Math.floor((mx - BX) / 32);
+    const gy = Math.floor((my - BY) / 32);
+    handleTileActivate(gx, gy);
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft')  { cursor.x = Math.max(0, cursor.x - 1); e.preventDefault(); }
+    if (e.key === 'ArrowRight') { cursor.x = Math.min(W - 1, cursor.x + 1); e.preventDefault(); }
+    if (e.key === 'ArrowUp')    { cursor.y = Math.max(0, cursor.y - 1); e.preventDefault(); }
+    if (e.key === 'ArrowDown')  { cursor.y = Math.min(H - 1, cursor.y + 1); e.preventDefault(); }
+    if (e.key === ' ' || e.key === 'Enter') { handleTileActivate(cursor.x, cursor.y); e.preventDefault(); }
+    if (e.key === 'z' || e.key === 'Z' || e.key === 'Escape') { selectedId = null; legalActions = []; }
+    if (e.key === 'u' || e.key === 'U') doUndo();
+  });
+
+  function doUndo() {
+    if (history.length === 0) return;
+    if (cpuTimer) { clearTimeout(cpuTimer); cpuTimer = null; }
+    const mode = document.getElementById('modeSelect').value;
+    state = history.pop();
+    if ((mode === 'p1_green' || mode === 'p1_red') && !isHumanTurn() && history.length > 0) state = history.pop();
+    selectedId = null; legalActions = [];
+    scheduleCpuIfNeeded();
+  }
+
+  function resetGame() {
+    if (cpuTimer) { clearTimeout(cpuTimer); cpuTimer = null; }
+    state = createInitialState();
+    history = [];
+    selectedId = null; legalActions = [];
+    cursor = { x: 0, y: 2 };
+    scheduleCpuIfNeeded();
+  }
+
+  document.getElementById('btnReset').onclick = resetGame;
+  document.getElementById('btnUndo').onclick = doUndo;
+  document.getElementById('modeSelect').onchange = resetGame;
+  document.getElementById('btnScale').onclick = () => { scale = scale === 3 ? 2 : (scale === 2 ? 1 : 3); applyScale(); };
+  document.getElementById('btnMono').onclick = (e) => {
+    monochrome = !monochrome;
+    e.target.textContent = `MONO: ${monochrome ? 'ON' : 'OFF'}`;
+    e.target.classList.toggle('active', monochrome);
+  };
+  document.getElementById('btnSound').onclick = (e) => {
+    soundOn = !soundOn;
+    e.target.textContent = `SE: ${soundOn ? 'ON' : 'OFF'}`;
+    e.target.classList.toggle('active', soundOn);
+  };
+
+  function buildUnitGallery() {
+    const items = [
+      ['leader_f3', 'G', 'NOVA / NORA (Leader)', '8-dir 1-step (no atk) / Adjacent ally SWAP.', 'u-green'],
+      ['minotaur',  'G', 'MINOTAUR x3 (Wall)',   'Ortho 1-step. RANGED IMMUNE frontline wall.', ''],
+      ['wolf',      'G', 'WOLF x1 (Striker)',    'Ortho 2-step direct attack.', ''],
+      ['dragon',    'R', 'DRAGON x2 (Ranged)',   'Ortho 1-step OR 2-tile RANGED BREATH.', ''],
+      ['hawk',      'G', 'HAWK (NOVA Ace)',      'Diag 2 + Ortho 1. Awakens Orb / X>=5.', 'u-green'],
+      ['phoenix',   'G', 'PHOENIX (Awakened)',   '8-dir 2-step + JUMPS OVER 1 UNIT!', 'u-green'],
+      ['gargoyle',  'R', 'GARGOYLE (NORA Ace)',  'Ortho 2 + RANGED IMMUNE. Orb / X<=1.', 'u-red'],
+      ['balrog',    'R', 'BALROG (Awakened)',    '8-dir 2 + RANGED IMMUNE + KNOCKBACK!', 'u-red'],
+    ];
+    const box = document.getElementById('unitList');
+    for (const [key, tag, title, desc, cls] of items) {
+      const row = document.createElement('div');
+      row.className = 'unit-ref';
+      const c = document.createElement('canvas');
+      c.width = 32; c.height = 32;
+      c.style.width = '40px'; c.style.height = '40px';
+      const cctx = c.getContext('2d');
+      const id = cctx.createImageData(32, 32);
+      const grid = SPRITE_CACHE[`${key}_${tag}`];
+      for (let y = 0; y < 32; y++) {
+        for (let x = 0; x < 32; x++) {
+          const cIdx = grid[y][x];
+          const rgb = cIdx >= 0 ? PAL[cIdx] : PAL[1];
+          const p = (y * 32 + x) * 4;
+          id.data[p] = rgb[0]; id.data[p+1] = rgb[1]; id.data[p+2] = rgb[2]; id.data[p+3] = 255;
+        }
+      }
+      cctx.putImageData(id, 0, 0);
+      const info = document.createElement('div');
+      info.innerHTML = `<div class="u-name ${cls}">${title}</div><div class="u-desc">${desc}</div>`;
+      row.appendChild(c);
+      row.appendChild(info);
+      box.appendChild(row);
+    }
+  }
+
+  buildUnitGallery();
+  applyScale();
+  resetGame();
+  requestAnimationFrame(render);
+})();
+</script>
+</body>
+</html>
